@@ -1,1 +1,45 @@
-Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started).
+*Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started).*
+
+## 1. Setup
+* Install [Node.js](https://nodejs.org/en/) (preferably version 9+)
+* Clone the repository: `git clone https://github.com/Koenkk/xiaomi-zb2mqtt.git`
+* Modify `data/configuration` according to your situation, everything in `user` will override `default`, E.G.
+```yaml
+default: 
+  mqtt: 
+    server: "mqtt://localhost"
+    base_topic: xiaomi
+  serial: 
+    port: /dev/ttyACM0
+  allowJoin: true
+ 
+# User specific configuration
+user: 
+  serial:
+    # Port of my CC2531 USB sniffer
+    port: /dev/tty.usbmodem1421
+  mqtt: 
+    # Location of MQTT server
+    server: "mqtt://192.168.1.3"
+```
+* Install dependencies: `npm install`
+* Start gateway: `node index.js`
+
+## 2. Pairing devices
+*Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
+
+Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT** Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**
+
+Once you see E.G. `Detected new device: 0x00128d0001d9e1d2 16089` in the log your device is paired.
+
+When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml`.
+
+## 3. (Optional) Giving friendly names to devices
+By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
+To give more meaningful names edit `configuration.yaml`:
+
+``` yaml
+devices: 
+  "0x00158d0001d8e1d2": 
+    friendly_name: switch_bedroom
+```
