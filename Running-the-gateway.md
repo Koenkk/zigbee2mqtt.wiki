@@ -1,1 +1,1 @@
-:)
+Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started).
