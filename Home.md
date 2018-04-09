@@ -1,1 +1,5 @@
 Welcome to the xiaomi-zb2mqtt wiki!
+
+### Index
+* [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started)
+* [Running the gateway](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Running-the-gateway)
