@@ -19,3 +19,6 @@ The CC2531 USB stick needs to be flashed with a different firmware.
 4. Download the firmware [CC2531ZNP-Pro-Secure_LinkKeyJoin.hex](https://github.com/Koenkk/xiaomi-zb2mqtt/tree/master/firmware)
 5. Start SmartRF Flash Programmer, setup as shown below and press `Perform actions`.
 ![SmartRF Flash Programmer](images/smartrf.png)
+
+# 3. Done!
+Continue with [Running the gateway](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Running-the-gateway).
