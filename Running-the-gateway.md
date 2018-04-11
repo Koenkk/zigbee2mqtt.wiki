@@ -43,3 +43,5 @@ devices:
   "0x00159d0001d8e1d2": 
     friendly_name: switch_bedroom
 ```
+
+Once finished, restart gateway.
