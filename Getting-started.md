@@ -10,7 +10,7 @@ In order to run the xiaomi-xb2mqtt gateway we need the following hardware:
 | PC or Raspberry Pi to run gateway | - | ![Raspberry Pi](images/pi.jpg) |
 
 # 2. Flashing the CC2531 USB stick
-The CC2531 USB stick needs to be flashed with a different firmware.
+The CC2531 USB stick needs to be flashed with a custom firmware.
 
 1. Install [SmartRF Flash programmer](http://www.ti.com/tool/FLASH-PROGRAMMER) (**NOT V2**) and the [CC debugger driver](http://www.ti.com/general/docs/lit/getliterature.tsp?baseLiteratureNumber=swrc212&fileType=zip) on your PC (Windows only).
 2. Connect `CC debugger --> Downloader cable CC2531 --> CC2531 USB sniffer`. 
