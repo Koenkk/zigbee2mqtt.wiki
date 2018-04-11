@@ -1,4 +1,4 @@
-In case your device is listed here, please create an issue at: https://github.com/Koenkk/xiaomi-zb2mqtt/issues
+In case your device is **NOT** listed here, please create an issue at: https://github.com/Koenkk/xiaomi-zb2mqtt/issues
 
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
