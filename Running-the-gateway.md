@@ -23,7 +23,7 @@ user:
     server: "mqtt://192.168.1.3"
 ```
 * Install dependencies: `npm install`
-* Start gateway: `node index.js`
+* Start gateway: `npm start`
 
 ## 2. Pairing devices
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
