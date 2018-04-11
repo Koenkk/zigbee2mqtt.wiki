@@ -28,11 +28,11 @@ user:
 ## 2. Pairing devices
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
 
-Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT** Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**
+Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**
 
-Once you see E.G. `Detected new device: 0x00128d0001d9e1d2 16089` in the log your device is paired.
+Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
-When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml`.
+When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the gateway.
 
 ## 3. (Optional) Giving friendly names to devices
 By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
@@ -40,6 +40,6 @@ To give more meaningful names edit `configuration.yaml`:
 
 ``` yaml
 devices: 
-  "0x00158d0001d8e1d2": 
+  "0x00159d0001d8e1d2": 
     friendly_name: switch_bedroom
 ```
