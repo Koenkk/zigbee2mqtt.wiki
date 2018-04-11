@@ -40,8 +40,10 @@ To give more meaningful names edit `configuration.yaml`:
 
 ``` yaml
 devices: 
-  "0x00159d0001d8e1d2": 
+  "0x00158d0001d8e1d2": 
     friendly_name: switch_bedroom
+  "0x00158d0001b79111": 
+    friendly_name: temp_bedroom
 ```
 
 Once finished, restart gateway.
