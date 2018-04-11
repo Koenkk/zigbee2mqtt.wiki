@@ -43,7 +43,7 @@ devices:
   "0x00158d0001d8e1d2": 
     friendly_name: switch_bedroom
   "0x00158d0001b79111": 
-    friendly_name: temp_bedroom
+    friendly_name: sensor_bedroom
 ```
 
 Once finished, restart gateway.
