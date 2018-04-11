@@ -21,6 +21,9 @@ user:
   mqtt: 
     # Location of MQTT server
     server: "mqtt://192.168.1.3"
+    # Optional: user and password are only required when your MQTT server requires authentication.
+    user: my_mosquitto_user
+    password: my_mosquitto_password
 ```
 * Install dependencies: `npm install`
 * Start gateway: `npm start`
