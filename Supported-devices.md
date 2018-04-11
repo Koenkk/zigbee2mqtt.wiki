@@ -1,6 +1,8 @@
 In case your device is listed here, please create an issue at: https://github.com/Koenkk/xiaomi-zb2mqtt/issues
 
-| ID            | Description   | Remark| Picture|
-| ------------- | ------------- | ----- | -------------------------- |
-| WXKG01LM | Round button | Supports single, double, triple, quadruple, many (more than four) clicks and long press | <img src="https://xiaomi.eu/store/images/detailed/0/xiaomi-mi-jia-smart-switch-lozenge-syle.jpg" width="150"> |
-
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| WXKG01LM | MiJia wireless switch | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WSDCGQ01LM | MiJia temperature & humidity sensor  | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
+| RTCGQ01LM | MiJia human body movement sensor | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
+| MCCGQ01LM | MiJia door & window contact sensor | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
