@@ -36,3 +36,12 @@ sensor:
     availability_topic: "xiaomi/bridge/state"
     unit_of_measurement: '%'
 ```
+
+### WXKG01LM
+```yaml
+automation:
+  trigger:
+    platform: mqtt
+    topic: 'xiaomi/0x00158d0001d8e1d2/switch'
+    payload: 'single' # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+```
