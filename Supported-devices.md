@@ -8,3 +8,25 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | WSDCGQ01LM | MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
 | RTCGQ01LM | MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
 | MCCGQ01LM | MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
+
+### Planned to support
+Devices listed below are **NOT** supported but are planned to be.
+
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| WXKG11LM | Aqara wireless switch (-) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
+| WSDCGQ11LM | Aqara temperature & humidity sensor (-) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
+| MCCGQ11LM | Aqara door & window contact sensor (-) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
+| RTCGQ11LM | Aqara human body movement and illuminance sensor (-) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
+| SJCGQ11LM | Aqara water leak sensor (-) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
+| MFKZQ01LM | Mi magic cube controller (-) | ![MFKZQ01LM](images/devices/MFKZQ01LM.jpg) |
+| WXKG03LM | Aqara single key wireless wall switch (-) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
+| WXKG02LM | Aqara double key wireless wall switch (-) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
+| QBKG11LM | Aqara single key wired wall switch (-) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
+| QBKG03LM | Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
+| QBKG03LM | Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
+| ZNCZ02LM | Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
+| QBCZ11LM | Aqara wall socket (-) | ![QBCZ11LM](images/devices/QBCZ11LM.jpg) |
+| JTYJ-GD-01LM/BW | MiJia Honeywell smoke detector (-) | ![JTYJ-GD-01LM/BW](images/devices/JTYJ-GD-01LM/BW.jpg) |
+| KTBL01LM | Aqara air conditioning companion (-) | ![KTBL01LM](images/devices/KTBL01LM.jpg) |
+| KTBL02LM | Aqara air conditioning companion 2 (-) | ![KTBL02LM](images/devices/KTBL02LM.jpg) |
