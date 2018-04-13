@@ -24,7 +24,7 @@ Devices listed below are **NOT** supported but are planned to be.
 | WXKG02LM | Aqara double key wireless wall switch (-) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | QBKG11LM | Aqara single key wired wall switch (-) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
 | QBKG03LM | Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
-| ZNCZ02LM | Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
+| ZNCZ02LM | Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM..jpg) |
 | QBCZ11LM | Aqara wall socket (-) | ![QBCZ11LM](images/devices/QBCZ11LM.jpg) |
 | JTYJ-GD-01LM/BW | MiJia Honeywell smoke detector (-) | ![JTYJ-GD-01LM/BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
 | KTBL01LM | Aqara air conditioning companion (-) | ![KTBL01LM](images/devices/KTBL01LM.jpg) |
