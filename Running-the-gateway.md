@@ -9,7 +9,6 @@ default:
   mqtt: 
     server: "mqtt://localhost"
     base_topic: xiaomi
-    retain: false
   serial: 
     port: /dev/ttyACM0
   allowJoin: true
@@ -39,16 +38,19 @@ Once you see something like `New device with address 0x00159d00016da0c8 connecte
 
 When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the gateway.
 
-## 3. (Optional) Giving friendly names to devices
+## 3. (Optional) Device specific configuration
 By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
-To give more meaningful names edit `configuration.yaml`:
+To give more meaningful names edit `configuration.yaml`.
+Here you can also configure if the MQTT messages from a device will be retained.
 
 ``` yaml
 devices: 
   "0x00158d0001d8e1d2": 
     friendly_name: switch_bedroom
+    retain: false
   "0x00158d0001b79111": 
     friendly_name: sensor_bedroom
+    retain: false
 ```
 
 Once finished, restart gateway.
