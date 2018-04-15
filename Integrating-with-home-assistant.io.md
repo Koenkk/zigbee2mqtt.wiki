@@ -6,42 +6,72 @@ See [Supported devices](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Supported-
 ```yaml
 binary_sensor:
   - platform: mqtt
-    state_topic: "xiaomi/0x00158d00016da0c8/occupancy"
+    state_topic: "xiaomi/0x00158d00016da0c8"
     payload_on: "motion"
     payload_off: "no_motion"
     availability_topic: "xiaomi/bridge/state"
     device_class: motion
+    value_template: '{{ value_json.occupancy }}'
+    json_attributes:
+      - battery
 ```
 
 ### MCCGQ01LM
 ```yaml
 binary_sensor:
   - platform: mqtt
-    state_topic: "xiaomi/0x00158d0001c0e5af/state"
+    state_topic: "xiaomi/0x00158d00016da0c8"
     payload_on: "open"
     payload_off: "closed"
     availability_topic: "xiaomi/bridge/state"
-    device_class: opening
+    device_class: door
+    value_template: '{{ value_json.state }}'
+    json_attributes:
+      - battery
 ```
 
 ### WSDCGQ01LM
 ```yaml
 sensor:
   - platform: mqtt
-    state_topic: 'xiaomi/0x00158d0001b79111/temperature'
-    availability_topic: "xiaomi/bridge/state"
+    state_topic: 'xiaomi/0x00158d0001b79111'
     unit_of_measurement: '°C'
-  - platform: mqtt
-    state_topic: 'xiaomi/0x00158d0001b79111/humidity'
+    icon: mdi:temperature-celsius
+    value_template: '{{ value_json.temperature }}'
     availability_topic: "xiaomi/bridge/state"
+    json_attributes:
+      - battery
+  - platform: mqtt
+    state_topic: 'xiaomi/0x00158d0001b79111'
     unit_of_measurement: '%'
+    icon: mdi:water-percent
+    value_template: '{{ value_json.humidity }}'
+    availability_topic: "xiaomi/bridge/state"
+    json_attributes:
+      - battery
 ```
 
 ### WXKG01LM
 ```yaml
+sensor:
+  - platform: mqtt
+    state_topic: "xiaomi/0x00158d0001b79111"
+    icon: mdi:toggle-switch
+    value_template: '{{ value_json.click }}'
+    availability_topic: "xiaomi/bridge/state"
+    json_attributes:
+      - battery
+
 automation:
-  trigger:
-    platform: mqtt
-    topic: 'xiaomi/0x00158d0001d8e1d2/switch'
-    payload: 'single' # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+  - alias: Respond to WXKG01LM events
+    trigger:
+      platform: mqtt
+      topic: 'xiaomi/0x00158d0001b79111'
+    condition: 
+      condition: template
+      # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+      value_template: "{{ 'single' == trigger.payload_json.click }}"
+    action:
+      service: light.turn_off
+      entity_id: group.all_lights
 ```
