@@ -65,13 +65,12 @@ sensor:
 automation:
   - alias: Respond to WXKG01LM events
     trigger:
-      platform: state
-      entity_id: sensor.bedroom_button
-    condition:
-      - condition: state
-        entity_id: sensor.bedroom_button
-        # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
-        state: 'single'
+      platform: mqtt
+      topic: 'xiaomi/0x00158d0001b79111'
+    condition: 
+      condition: template
+      # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+      value_template: "{{ 'single' == trigger.payload_json.click }}"
     action:
       service: light.turn_off
       entity_id: group.all_lights
