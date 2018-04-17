@@ -1,12 +1,12 @@
 # 1. Hardware requirements
-In order to run the xiaomi-xb2mqtt gateway we need the following hardware:
+In order to run the zigbee2mqtt gateway we need the following hardware:
 
 | Name | Price | Picture | 
 | ------------- | ------------- | ------------- |
 | CC debugger | +-10$ on AliExpress | ![CC debugger](images/cc_debugger.jpg) |
 | CC2531 USB sniffer | +-10$ on AliExpress | ![CC2531 USB sniffer](images/cc2531.jpg) |
 | Downloader cable CC2531 | +-3.50$ on AliExpress | ![Downloader cable CC2531](images/downloader_cable.png) |
-| [Supported Xiaomi Zigbee device(s)](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Supported-devices) | +-10$ per device | ![Xiaomi sensors](images/xiaomi_sensors.jpg) |
+| [Supported Zigbee device(s)](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) | +-10$ per device | ![Zigbee devices](images/xiaomi_sensors.jpg) |
 | PC or Raspberry Pi to run gateway | - | ![Raspberry Pi](images/pi.jpg) |
 
 # 2. Flashing the CC2531 USB stick
@@ -16,9 +16,9 @@ The CC2531 USB stick needs to be flashed with a custom firmware.
 2. Connect `CC debugger --> Downloader cable CC2531 --> CC2531 USB sniffer`. 
 3. Connect **BOTH** the `CC2531 USB sniffer` and the `CC debugger` to your PC using USB.
 3. If the light on the CC debugger is RED press set reset button on the CC debugger. The light on the CC debugger should now turn GREEN. If not use [CC debugger user guide](http://www.ti.com/lit/ug/swru197h/swru197h.pdf) to troubleshoot your problem.
-4. Download the firmware [CC2531ZNP-Pro-Secure_LinkKeyJoin.hex](https://github.com/Koenkk/xiaomi-zb2mqtt/tree/master/firmware)
+4. Download the firmware [CC2531ZNP-Pro-Secure_LinkKeyJoin.hex](https://github.com/Koenkk/zigbee2mqtt/tree/master/firmware)
 5. Start SmartRF Flash Programmer, setup as shown below and press `Perform actions`.
 ![SmartRF Flash Programmer](images/smartrf.png)
 
 # 3. Done!
-Continue with [Running the gateway](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Running-the-gateway).
+Continue with [Running the gateway](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-gateway).
