@@ -1,5 +1,5 @@
 # 1. Hardware requirements
-In order to run the zigbee2mqtt gateway we need the following hardware:
+In order to run the zigbee2mqtt bridge we need the following hardware:
 
 | Name | Price | Picture | 
 | ------------- | ------------- | ------------- |
@@ -7,7 +7,7 @@ In order to run the zigbee2mqtt gateway we need the following hardware:
 | CC2531 USB sniffer | +-10$ on AliExpress | ![CC2531 USB sniffer](images/cc2531.jpg) |
 | Downloader cable CC2531 | +-3.50$ on AliExpress | ![Downloader cable CC2531](images/downloader_cable.png) |
 | [Supported Zigbee device(s)](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) | - | ![Zigbee devices](images/xiaomi_sensors.jpg) |
-| PC or Raspberry Pi to run gateway | - | ![Raspberry Pi](images/pi.jpg) |
+| PC or Raspberry Pi to run bridge | - | ![Raspberry Pi](images/pi.jpg) |
 
 # 2. Flashing the CC2531 USB stick
 The CC2531 USB stick needs to be flashed with a custom firmware.
@@ -21,4 +21,4 @@ The CC2531 USB stick needs to be flashed with a custom firmware.
 ![SmartRF Flash Programmer](images/smartrf.png)
 
 # 3. Done!
-Continue with [Running the gateway](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-gateway).
+Continue with [Running the bridge](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge).
