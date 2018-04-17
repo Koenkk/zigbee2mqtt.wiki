@@ -1,4 +1,4 @@
-This page provides examples on how to integrate zigbee2mqtt gateway with home-assistant.io.
+This page provides examples on how to integrate zigbee2mqtt bridge with home-assistant.io.
 
 See [Supported devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) to find the model of your Zigbee device.
 
