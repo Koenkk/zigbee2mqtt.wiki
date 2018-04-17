@@ -27,7 +27,7 @@ user:
     password: my_mosquitto_password
 ```
 * Install dependencies: `npm install`
-* Start gateway: `npm start`
+* Start bridge: `npm start`
 
 ## 2. Pairing devices
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
@@ -40,7 +40,7 @@ Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continu
 
 Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
-When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the gateway.
+When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the bridge.
 
 ## 3. (Optional) Device specific configuration
 By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
@@ -57,9 +57,9 @@ devices:
     retain: false
 ```
 
-Once finished, restart gateway.
+Once finished, restart bridge.
 
-The gateway will log these names on startup, E.G.:
+The bridge will log these names on startup, E.G.:
 ```
 Currently 2 devices are joined:
 switch_bedroom (0x00159d0001d8e1d2): WXKG01LM - MiJia wireless switch
