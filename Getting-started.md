@@ -6,7 +6,7 @@ In order to run the zigbee2mqtt gateway we need the following hardware:
 | CC debugger | +-10$ on AliExpress | ![CC debugger](images/cc_debugger.jpg) |
 | CC2531 USB sniffer | +-10$ on AliExpress | ![CC2531 USB sniffer](images/cc2531.jpg) |
 | Downloader cable CC2531 | +-3.50$ on AliExpress | ![Downloader cable CC2531](images/downloader_cable.png) |
-| [Supported Zigbee device(s)](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) | +-10$ per device | ![Zigbee devices](images/xiaomi_sensors.jpg) |
+| [Supported Zigbee device(s)](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) | - | ![Zigbee devices](images/xiaomi_sensors.jpg) |
 | PC or Raspberry Pi to run gateway | - | ![Raspberry Pi](images/pi.jpg) |
 
 # 2. Flashing the CC2531 USB stick
