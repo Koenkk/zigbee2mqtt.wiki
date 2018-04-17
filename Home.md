@@ -1,4 +1,4 @@
-Welcome to the xiaomi-zb2mqtt wiki!
+Welcome to the zigbee2mqtt wiki!
 
 ### Index
 * [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started)
