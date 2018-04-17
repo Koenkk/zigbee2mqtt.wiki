@@ -1,14 +1,14 @@
-*Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Getting-started).*
+*Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started).*
 
 ## 1. Setup
 * Install [Node.js](https://nodejs.org/en/) (preferably version 9+)
-* Clone the repository: `git clone https://github.com/Koenkk/xiaomi-zb2mqtt.git`
+* Clone the repository: `git clone https://github.com/Koenkk/zigbee2mqtt.git`
 * Modify `data/configuration` according to your situation, everything in `user` will override `default`, E.G.
 ```yaml
 default: 
   mqtt: 
     server: "mqtt://localhost"
-    base_topic: xiaomi
+    base_topic: zigbee2mqtt
   serial: 
     port: /dev/ttyACM0
   allowJoin: true
