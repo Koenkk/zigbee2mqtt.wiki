@@ -58,7 +58,7 @@ sensor:
     state_topic: "zigbee2mqtt/0x00158d0001b79111"
     icon: mdi:toggle-switch
     value_template: '{{ value_json.click }}'
-    availability_topic: "xiaomi/bridge/state"
+    availability_topic: "zigbee2mqtt/bridge/state"
     json_attributes:
       - battery
 
