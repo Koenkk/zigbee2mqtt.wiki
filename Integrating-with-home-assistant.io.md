@@ -1,15 +1,15 @@
-This page provides examples on how to integrate xiaomi-zb2mqtt with home-assistant.io.
+This page provides examples on how to integrate zigbee2mqtt gateway with home-assistant.io.
 
-See [Supported devices](https://github.com/Koenkk/xiaomi-zb2mqtt/wiki/Supported-devices) to find the model of your Xiaomi device.
+See [Supported devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices) to find the model of your Zigbee device.
 
 ### RTCGQ01LM
 ```yaml
 binary_sensor:
   - platform: mqtt
-    state_topic: "xiaomi/0x00158d00016da0c8"
+    state_topic: "zigbee2mqtt/0x00158d00016da0c8"
     payload_on: "motion"
     payload_off: "no_motion"
-    availability_topic: "xiaomi/bridge/state"
+    availability_topic: "zigbee2mqtt/bridge/state"
     device_class: motion
     value_template: '{{ value_json.occupancy }}'
     json_attributes:
@@ -20,10 +20,10 @@ binary_sensor:
 ```yaml
 binary_sensor:
   - platform: mqtt
-    state_topic: "xiaomi/0x00158d00016da0c8"
+    state_topic: "zigbee2mqtt/0x00158d00016da0c8"
     payload_on: "open"
     payload_off: "closed"
-    availability_topic: "xiaomi/bridge/state"
+    availability_topic: "zigbee2mqtt/bridge/state"
     device_class: door
     value_template: '{{ value_json.state }}'
     json_attributes:
@@ -34,19 +34,19 @@ binary_sensor:
 ```yaml
 sensor:
   - platform: mqtt
-    state_topic: 'xiaomi/0x00158d0001b79111'
+    state_topic: 'zigbee2mqtt/0x00158d0001b79111'
     unit_of_measurement: '°C'
     icon: mdi:temperature-celsius
     value_template: '{{ value_json.temperature }}'
-    availability_topic: "xiaomi/bridge/state"
+    availability_topic: "zigbee2mqtt/bridge/state"
     json_attributes:
       - battery
   - platform: mqtt
-    state_topic: 'xiaomi/0x00158d0001b79111'
+    state_topic: 'zigbee2mqtt/0x00158d0001b79111'
     unit_of_measurement: '%'
     icon: mdi:water-percent
     value_template: '{{ value_json.humidity }}'
-    availability_topic: "xiaomi/bridge/state"
+    availability_topic: "zigbee2mqtt/bridge/state"
     json_attributes:
       - battery
 ```
@@ -55,7 +55,7 @@ sensor:
 ```yaml
 sensor:
   - platform: mqtt
-    state_topic: "xiaomi/0x00158d0001b79111"
+    state_topic: "zigbee2mqtt/0x00158d0001b79111"
     icon: mdi:toggle-switch
     value_template: '{{ value_json.click }}'
     availability_topic: "xiaomi/bridge/state"
@@ -66,7 +66,7 @@ automation:
   - alias: Respond to WXKG01LM events
     trigger:
       platform: mqtt
-      topic: 'xiaomi/0x00158d0001b79111'
+      topic: 'zigbee2mqtt/0x00158d0001b79111'
     condition: 
       condition: template
       # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
