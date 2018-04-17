@@ -32,10 +32,10 @@ user:
 ## 2. Pairing devices
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
 
-**Xiaomi** 
+#### Xiaomi
 Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**
 
-**IKEA TRADFRI** 
+#### IKEA TRADFRI
 Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
 
 Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
