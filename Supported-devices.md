@@ -9,6 +9,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
 | LED1545G12 | IKEA TRADFRI LED bulb E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
+| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color rgb) | ![7146060PH](images/devices/7146060PH.jpg) |
 
 ### Planned to support
 Devices listed below are **NOT** supported but are planned to be.
