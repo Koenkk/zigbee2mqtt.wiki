@@ -75,3 +75,14 @@ automation:
       service: light.turn_off
       entity_id: group.all_lights
 ```
+
+### LED1545G12
+```yaml
+light:
+  - platform: mqtt_json
+    command_topic: "zigbee2mqtt/0x00158d0001b79111/set"
+    brightness: true
+    color_temp: true
+    state_topic: "zigbee2mqtt/0x00158d0001b79111"
+    availability_topic: "zigbee2mqtt/bridge/state"
+```
