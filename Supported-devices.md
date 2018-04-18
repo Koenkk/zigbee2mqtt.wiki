@@ -2,14 +2,6 @@
 
 In case your device is **NOT** listed here, please create an issue at: https://github.com/Koenkk/zigbee2mqtt/issues
 
-### Xiaomi
-| Model | Description | Picture |
-| ------------- | ------------- | -------------------------- |
-| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
-| WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
-| RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
-| MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
-
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -19,6 +11,14 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color rgb) | ![7146060PH](images/devices/7146060PH.jpg) |
+
+### Xiaomi
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
+| RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
+| MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
 
 ### Planned to support
 Devices listed below are **NOT** supported but are planned to be.
