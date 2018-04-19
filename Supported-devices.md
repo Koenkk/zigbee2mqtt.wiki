@@ -16,6 +16,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
 | WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
 | RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
@@ -25,7 +26,6 @@ Devices listed below are **NOT** supported but are planned to be.
 
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| WXKG11LM | Xiaomi Aqara wireless switch (-) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
 | WSDCGQ11LM | Xiaomi Aqara temperature & humidity sensor (-) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
 | MCCGQ11LM | Xiaomi Aqara door & window contact sensor (-) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
 | RTCGQ11LM | Xiaomi Aqara human body movement and illuminance sensor (-) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
