@@ -16,7 +16,7 @@ binary_sensor:
       - battery
 ```
 
-### MCCGQ01LM
+### MCCGQ01LM, MCCGQ11LM
 ```yaml
 binary_sensor:
   - platform: mqtt
