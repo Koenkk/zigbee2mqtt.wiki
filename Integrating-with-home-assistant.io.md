@@ -51,7 +51,7 @@ sensor:
       - battery
 ```
 
-### WXKG01LM
+### WXKG01LM, WXKG11LM
 ```yaml
 sensor:
   - platform: mqtt
@@ -63,13 +63,14 @@ sensor:
       - battery
 
 automation:
-  - alias: Respond to WXKG01LM events
+  - alias: Respond to WXKG01LM or WXKG11LM events
     trigger:
       platform: mqtt
       topic: 'zigbee2mqtt/0x00158d0001b79111'
     condition: 
       condition: template
-      # Supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+      # WXKG01LM supports: 'single', 'double', 'triple', 'quadruple', 'many' and 'long'
+      # WXKG11LM supports: 'single', 'double', 'triple' and 'quadruple'
       value_template: "{{ 'single' == trigger.payload_json.click }}"
     action:
       service: light.turn_off
