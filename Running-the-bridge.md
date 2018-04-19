@@ -62,6 +62,6 @@ Once finished, restart bridge.
 The bridge will log these names on startup, E.G.:
 ```
 Currently 2 devices are joined:
-switch_bedroom (0x00159d0001d8e1d2): WXKG01LM - MiJia wireless switch
-temp_bedroom (0x00159d0001b79111): WSDCGQ01LM - MiJia temperature & humidity sensor 
+switch_bedroom (0x00158d0001d8e1d2): WXKG01LM - Xiaomi MiJia wireless switch
+sensor_bedroom (0x00158d0001b79111): WSDCGQ01LM - Xiaomi MiJia temperature & humidity sensor 
 ```
