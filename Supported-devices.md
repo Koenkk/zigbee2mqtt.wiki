@@ -10,7 +10,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 ### Philips
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color rgb) | ![7146060PH](images/devices/7146060PH.jpg) |
+| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 
 ### Xiaomi
 | Model | Description | Picture |
