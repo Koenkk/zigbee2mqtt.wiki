@@ -23,6 +23,18 @@ automation:
 ```
 In case you **dont** want to use home assistants MQTT discovery you can use the configuration below.
 
+### WXKG01LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:toggle-switch"
+    value_template: "{{ value_json.click }}"
+    json_attributes: 
+      - "battery"
+```
+
 ### WXKG11LM
 ```yaml
 sensor:
@@ -43,6 +55,29 @@ sensor:
     availability_topic: "zigbee2mqtt/bridge/state"
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
+    json_attributes: 
+      - "battery"
+```
+
+### WSDCGQ01LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    unit_of_measurement: "°C"
+    icon: "mdi:temperature-celsius"
+    value_template: "{{ value_json.temperature }}"
+    json_attributes: 
+      - "battery"
+
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    unit_of_measurement: "%"
+    icon: "mdi:water-percent"
+    value_template: "{{ value_json.humidity }}"
     json_attributes: 
       - "battery"
 ```
@@ -114,6 +149,20 @@ sensor:
     unit_of_measurement: "lx"
     icon: "mdi:theme-light-dark"
     value_template: "{{ value_json.illuminance }}"
+    json_attributes: 
+      - "battery"
+```
+
+### MCCGQ01LM
+```yaml
+binary_sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_on: "open"
+    payload_off: "closed"
+    value_template: "{{ value_json.state }}"
+    device_class: "door"
     json_attributes: 
       - "battery"
 ```
