@@ -126,7 +126,7 @@ light:
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
     color_temp: true
-    command_topic: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
 ### LED1537R6
@@ -137,7 +137,7 @@ light:
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
     color_temp: true
-    command_topic: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
 ### 7146060PH
@@ -149,6 +149,6 @@ light:
     brightness: true
     color_temp: true
     xy: true
-    command_topic: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
