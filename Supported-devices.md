@@ -17,6 +17,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | ------------- | ------------- | -------------------------- |
 | WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
 | WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
+| WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
 | WSDCGQ11LM | Xiaomi Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
 | RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
@@ -32,7 +33,6 @@ Devices listed below are **NOT** supported but are planned to be.
 | SJCGQ11LM | Xiaomi Aqara water leak sensor (-) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
 | MFKZQ01LM | Xiaomi Mi magic cube controller (-) | ![MFKZQ01LM](images/devices/MFKZQ01LM.jpg) |
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (-) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
-| WXKG02LM | Xiaomi Aqara double key wireless wall switch (-) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | QBKG11LM | Xiaomi Aqara single key wired wall switch (-) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
 | QBKG03LM | Xiaomi Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
 | ZNCZ02LM | Xiaomi Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
