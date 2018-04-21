@@ -38,6 +38,9 @@ Press the reset button on the device for +- 5 seconds (until the blue light star
 #### IKEA TRADFRI
 Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
 
+#### Philips Hue
+Factory reset the light bulb ([HOWTO: Factory reset a Hue bulb](https://github.com/mozilla-iot/wiki/wiki/HOWTO:-Factory-reset-a-Hue-bulb#method-1---use-a-philips-hue-dimmer-switch)). After resetting the bulb will automatically connect.
+
 Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
 When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the bridge.
@@ -62,6 +65,6 @@ Once finished, restart bridge.
 The bridge will log these names on startup, E.G.:
 ```
 Currently 2 devices are joined:
-switch_bedroom (0x00159d0001d8e1d2): WXKG01LM - MiJia wireless switch
-temp_bedroom (0x00159d0001b79111): WSDCGQ01LM - MiJia temperature & humidity sensor 
+switch_bedroom (0x00158d0001d8e1d2): WXKG01LM - Xiaomi MiJia wireless switch
+sensor_bedroom (0x00158d0001b79111): WSDCGQ01LM - Xiaomi MiJia temperature & humidity sensor 
 ```

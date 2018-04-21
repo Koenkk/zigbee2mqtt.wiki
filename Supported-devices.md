@@ -2,28 +2,38 @@
 
 In case your device is **NOT** listed here, please create an issue at: https://github.com/Koenkk/zigbee2mqtt/issues
 
+### IKEA
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| LED1545G12 | IKEA TRADFRI LED bulb E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
+| LED1537R6 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) | ![LED1537R6](images/devices/LED1537R6.jpg) |
+
+### Philips
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
+
+### Xiaomi
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
+| WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
-| RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy, motion and no motion) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
+| WSDCGQ11LM | Xiaomi Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
+| RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
+| RTCGQ11LM | Xiaomi Aqara human body movement and illuminance sensor (occupancy and illuminance) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
-| LED1545G12 | IKEA TRADFRI LED bulb E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
-| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color rgb) | ![7146060PH](images/devices/7146060PH.jpg) |
+| MCCGQ11LM | Xiaomi Aqara door & window contact sensor (open and closed state) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
 
 ### Planned to support
 Devices listed below are **NOT** supported but are planned to be.
 
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| WXKG11LM | Xiaomi Aqara wireless switch (-) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
-| WSDCGQ11LM | Xiaomi Aqara temperature & humidity sensor (-) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
-| MCCGQ11LM | Xiaomi Aqara door & window contact sensor (-) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
-| RTCGQ11LM | Xiaomi Aqara human body movement and illuminance sensor (-) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
 | SJCGQ11LM | Xiaomi Aqara water leak sensor (-) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
 | MFKZQ01LM | Xiaomi Mi magic cube controller (-) | ![MFKZQ01LM](images/devices/MFKZQ01LM.jpg) |
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (-) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
-| WXKG02LM | Xiaomi Aqara double key wireless wall switch (-) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | QBKG11LM | Xiaomi Aqara single key wired wall switch (-) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
 | QBKG03LM | Xiaomi Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
 | ZNCZ02LM | Xiaomi Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
