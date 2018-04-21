@@ -7,6 +7,20 @@ mqtt:
 ```
 
 
+To respond to button clicks you can use the following home assistant configuration:
+```yaml
+automation:
+  - alias: Respond to button clicks
+    trigger:
+      platform: mqtt
+      topic: 'zigbee2mqtt/<FRIENDLY_NAME'
+    condition:
+      condition: template
+      value_template: "{{ 'single' == trigger.payload_json.click }}"
+    action:
+      entity_id: light.bedroom
+      service: light.toggle
+```
 In case you **dont** want to use home assistants MQTT discovery you can use the configuration below.
 
 ### WXKG11LM
