@@ -26,18 +26,3 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
 | MCCGQ11LM | Xiaomi Aqara door & window contact sensor (open and closed state) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
 
-### Planned to support
-Devices listed below are **NOT** supported but are planned to be.
-
-| Model | Description | Picture |
-| ------------- | ------------- | -------------------------- |
-| SJCGQ11LM | Xiaomi Aqara water leak sensor (-) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
-| MFKZQ01LM | Xiaomi Mi magic cube controller (-) | ![MFKZQ01LM](images/devices/MFKZQ01LM.jpg) |
-| WXKG03LM | Xiaomi Aqara single key wireless wall switch (-) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
-| QBKG11LM | Xiaomi Aqara single key wired wall switch (-) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
-| QBKG03LM | Xiaomi Aqara double key wired wall switch (-) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
-| ZNCZ02LM | Xiaomi Mi power plug ZigBee (-) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
-| QBCZ11LM | Xiaomi Aqara wall socket (-) | ![QBCZ11LM](images/devices/QBCZ11LM.jpg) |
-| JTYJ-GD-01LM/BW | Xiaomi MiJia Honeywell smoke detector (-) | ![JTYJ-GD-01LM/BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
-| KTBL01LM | Xiaomi Aqara air conditioning companion (-) | ![KTBL01LM](images/devices/KTBL01LM.jpg) |
-| KTBL02LM | Xiaomi Aqara air conditioning companion 2 (-) | ![KTBL02LM](images/devices/KTBL02LM.jpg) |
