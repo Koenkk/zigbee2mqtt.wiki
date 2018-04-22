@@ -18,6 +18,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | ------------- | ------------- | -------------------------- |
 | WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
 | WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
+| WXKG03LM | Xiaomi Aqara single key wireless wall switch (single click) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
 | WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
 | WSDCGQ11LM | Xiaomi Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
