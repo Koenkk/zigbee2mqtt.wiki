@@ -25,4 +25,5 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | RTCGQ11LM | Xiaomi Aqara human body movement and illuminance sensor (occupancy and illuminance) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
 | MCCGQ11LM | Xiaomi Aqara door & window contact sensor (open and closed state) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
+| SJCGQ11LM | Xiaomi Aqara water leak sensor (water leak true/false) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
 
