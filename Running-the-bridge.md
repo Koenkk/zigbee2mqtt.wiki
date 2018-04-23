@@ -38,8 +38,8 @@ When you finished pairing all your devices set `allowJoin: false` in `configurat
 
 #### Xiaomi
 Different devices require different pairing methods. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` you should try a different pairing method.
-* Mostly MiJia: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
-* Mostly Aqara: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
+* Most MiJia: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
+* Most Aqara: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
 * Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 
 #### IKEA TRADFRI
