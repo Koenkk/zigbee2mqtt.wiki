@@ -33,7 +33,10 @@ user:
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
 
 #### Xiaomi
-Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` try only holding the reset button for +- 5 seconds or +- 10 seconds (not pressing the reset buttons afterwards). For some devices this is needed.
+Different devices require different pairing methods. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` you should try a different pairing method.
+* Mostly MiJia: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
+* Mostly Aqara: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
+* Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 
 #### IKEA TRADFRI
 Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
