@@ -32,6 +32,10 @@ user:
 ## 2. Pairing devices
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
 
+Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
+
+When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the bridge.
+
 #### Xiaomi
 Different devices require different pairing methods. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` you should try a different pairing method.
 * Mostly MiJia: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
@@ -43,10 +47,6 @@ Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continu
 
 #### Philips Hue
 Factory reset the light bulb ([HOWTO: Factory reset a Hue bulb](https://github.com/mozilla-iot/wiki/wiki/HOWTO:-Factory-reset-a-Hue-bulb#method-1---use-a-philips-hue-dimmer-switch)). After resetting the bulb will automatically connect.
-
-Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
-
-When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the bridge.
 
 ## 3. (Optional) Device specific configuration
 By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
