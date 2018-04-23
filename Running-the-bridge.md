@@ -33,7 +33,7 @@ user:
 *Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
 
 #### Xiaomi
-Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**
+Press the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` try only holding the reset button for +- 5 seconds or +- 10 seconds (not pressing the reset buttons afterwards). For some devices this is needed.
 
 #### IKEA TRADFRI
 Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
