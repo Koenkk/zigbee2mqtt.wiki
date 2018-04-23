@@ -24,7 +24,7 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | WSDCGQ11LM | Xiaomi Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
 | RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
 | RTCGQ11LM | Xiaomi Aqara human body movement and illuminance sensor (occupancy and illuminance) | ![RTCGQ11LM](images/devices/RTCGQ11LM.jpg) |
-| MCCGQ01LM | Xiaomi MiJia door & window contact sensor (open and closed state) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
-| MCCGQ11LM | Xiaomi Aqara door & window contact sensor (open and closed state) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
+| MCCGQ01LM | Xiaomi MiJia door & window contact sensor (contact) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
+| MCCGQ11LM | Xiaomi Aqara door & window contact sensor (contact) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
 | SJCGQ11LM | Xiaomi Aqara water leak sensor (water leak true/false) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
 

@@ -133,8 +133,8 @@ binary_sensor:
   - platform: "mqtt"
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
-    payload_on: "motion"
-    payload_off: "no_motion"
+    payload_on: true
+    payload_off: false
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
@@ -147,8 +147,8 @@ binary_sensor:
   - platform: "mqtt"
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
-    payload_on: "motion"
-    payload_off: "no_motion"
+    payload_on: true
+    payload_off: false
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
@@ -171,9 +171,9 @@ binary_sensor:
   - platform: "mqtt"
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
-    payload_on: "open"
-    payload_off: "closed"
-    value_template: "{{ value_json.state }}"
+    payload_on: false
+    payload_off: true
+    value_template: "{{ value_json.contact }}"
     device_class: "door"
     json_attributes: 
       - "battery"
@@ -185,9 +185,9 @@ binary_sensor:
   - platform: "mqtt"
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
-    payload_on: "open"
-    payload_off: "closed"
-    value_template: "{{ value_json.state }}"
+    payload_on: false
+    payload_off: true
+    value_template: "{{ value_json.contact }}"
     device_class: "door"
     json_attributes: 
       - "battery"
