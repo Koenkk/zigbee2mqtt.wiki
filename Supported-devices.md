@@ -27,4 +27,5 @@ In case your device is **NOT** listed here, please create an issue at: https://g
 | MCCGQ01LM | Xiaomi MiJia door & window contact sensor (contact) | ![MCCGQ01LM](images/devices/MCCGQ01LM.jpg) |
 | MCCGQ11LM | Xiaomi Aqara door & window contact sensor (contact) | ![MCCGQ11LM](images/devices/MCCGQ11LM.jpg) |
 | SJCGQ11LM | Xiaomi Aqara water leak sensor (water leak true/false) | ![SJCGQ11LM](images/devices/SJCGQ11LM.jpg) |
+| ZNCZ02LM | Xiaomi Mi power plug ZigBee (on/off, power measurement) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
 
