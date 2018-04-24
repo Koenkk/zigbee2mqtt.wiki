@@ -1,4 +1,4 @@
-Welcome to the zigbee2mqtt wiki!
+Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 
 ### Index
 * [Getting started](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started)
