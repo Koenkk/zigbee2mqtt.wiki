@@ -1,3 +1,6 @@
+*In case you are using Home Assistant you are advised to skip this page and use Home Assistant MQTT discovery, see [Integrating with Home Assistant
+](https://github.com/Koenkk/zigbee2mqtt/wiki/Integrating-with-Home-Assistant)*.
+
 This page describes which MQTT topics are used by zigbee2mqtt. Note that the base topic (by default `zigbee2mqtt`) is configurable in the zigbee2mqtt `configuration.yaml`.
 
 ### `zigbee2mqtt/bridge/state`
