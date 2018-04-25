@@ -3,43 +3,21 @@
 ## 1. Setup
 * Install [Node.js](https://nodejs.org/en/) (preferably version 9+)
 * Clone the repository: `git clone https://github.com/Koenkk/zigbee2mqtt.git`
-* Modify `data/configuration` according to your situation, everything in `user` will override `default`, E.G.
-```yaml
-default: 
-  mqtt: 
-    server: "mqtt://localhost"
-    base_topic: zigbee2mqtt
-  serial: 
-    port: /dev/ttyACM0
-  allowJoin: true
- 
-# User specific configuration
-user: 
-  serial:
-    # Port of my CC2531 USB sniffer
-    port: /dev/tty.usbmodem1421
-  mqtt: 
-    # Location of MQTT server
-    server: "mqtt://192.168.1.3"
-    # Optional: user and password are only required 
-    # when your MQTT server requires authentication.
-    user: my_mosquitto_user
-    password: my_mosquitto_password
-```
+* Modify `data/configuration.yaml` according to your situation
 * Install dependencies: `npm install`
 * Start bridge: `npm start`
 
 ## 2. Pairing devices
-*Make sure that `allowJoin: true` in `configuration.yaml` otherwise new devices cannot join the network.*
+*Make sure that `permit_join: true` is set in `configuration.yaml` otherwise new devices cannot join the network!*
 
 Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
-When you finished pairing all your devices set `allowJoin: false` in `configuration.yaml` and restart the bridge.
+When you finished pairing all your devices set `permit_join: false` in `configuration.yaml` and restart the bridge.
 
 #### Xiaomi
 Different devices require different pairing methods. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` you should try a different pairing method.
-* Most MiJia: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
-* Most Aqara: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
+* Most MiJia devices: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
+* Most Aqara devices: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
 * Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 
 #### IKEA TRADFRI
