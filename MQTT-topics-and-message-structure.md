@@ -64,5 +64,5 @@ Publishing messages to this topic allows you to control your Zigbee devices via 
 
 Remove attributes which are not supported for your device. E.G. in case of a Xiaomi Mi power plug ZigBee (ZNCZ02LM) only send the `"state"` attribute.
 
-### `homeassistant/sensor/<DEVICE_ID>/temperature/config`
+### `homeassistant/<DEVICE_TYPE>/<DEVICE_ID>/<OBJECT_ID>/config`
 Only used when `homeassistant: true` in `configuration.yaml`. Required for [Home Assistant MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/).
