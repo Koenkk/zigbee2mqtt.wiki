@@ -33,11 +33,11 @@ Here you can also configure if the MQTT messages from a device will be retained.
 
 ``` yaml
 devices: 
-  "0x00158d0001d8e1d2": 
-    friendly_name: switch_bedroom
+  '0x00158d0001d8e1d2': 
+    friendly_name: 'switch_bedroom'
     retain: false
-  "0x00158d0001b79111": 
-    friendly_name: sensor_bedroom
+  '0x00158d0001b79111': 
+    friendly_name: 'sensor_bedroom'
     retain: false
 ```
 
