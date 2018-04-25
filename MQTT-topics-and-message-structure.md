@@ -11,7 +11,7 @@ Allows you to permit joining of new devices via MQTT. This is not persistent (wi
 * `false`: disable joining of new devices
 
 ### `zigbee2mqtt/<DEVICE_ID>`
-Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published by zigbee2mqtt are *always* in a JSON format. Each device produces a different JSON message, **some** examples:
+Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published to this topic are **always** in a JSON format. Each device produces a different JSON message, **some** examples:
 
 **Xiaomi MiJia temperature & humidity sensor (WSDCGQ01LM)**
 ```json
@@ -35,8 +35,31 @@ Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published by zigbee2mq
 }
 ```
 
-**Philips Hue Go (7146060PH)**
+**IKEA TRADFRI LED bulb E27 980 lumen, dimmable, white spectrum, opal white (LED1545G12)**
 ```json
+{
+  "state": "ON",
+  "brightness": 215,
+  "color_temp": 325
+}
 ```
-Temperature/
- 
+
+### `zigbee2mqtt/<DEVICE_ID>/set`
+Publishing messages to this topic allows you to control your Zigbee devices via MQTT. Only accepts JSON messages. An example to control a Philips Hue Go (7146060PH).
+
+```json
+{
+  "state": "ON",
+  "brightness": 255,
+  "color_temp": 155,
+  "color": {
+    "x": 0.123,
+    "y": 0.123
+  }
+}
+```
+
+Remove attributes which are not supported for your device. E.G. in case of a Xiaomi Mi power plug ZigBee (ZNCZ02LM) only send the `"state"` attribute.
+
+### `homeassistant/sensor/<DEVICE_ID>/temperature/config`
+Only used when `homeassistant: true` in `configuration.yaml`. Required for [Home Assistant MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/).
