@@ -5,13 +5,13 @@ This page describes which MQTT topics are used by zigbee2mqtt. Note that the bas
 
 ### `zigbee2mqtt/bridge/state`
 zigbee2mqtt publishes the bridge state to this topic. Possible message are:
-* `online`: published when the bridge is running (on startup)
-* `offline`: published right before the bridge stops
+* `"online"`: published when the bridge is running (on startup)
+* `"offline"`: published right before the bridge stops
 
 ### `zigbee2mqtt/bridge/config/permit_join`
 Allows you to permit joining of new devices via MQTT. This is not persistent (will not be saved to `configuration.yaml`). Possible messages are:
-* `true`: permit joining of new devices
-* `false`: disable joining of new devices
+* `"true"`: permit joining of new devices
+* `"false"`: disable joining of new devices
 
 ### `zigbee2mqtt/<DEVICE_ID>`
 Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published to this topic are **always** in a JSON format. Each device produces a different JSON message, **some** examples:
