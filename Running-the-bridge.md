@@ -1,6 +1,7 @@
 *Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started).*
 
 ## 1. Setup
+*NOTE: In case you want to run zigbee2mqtt in a Docker container see [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)*
 * Install [Node.js](https://nodejs.org/en/) (preferably version 9+)
 * Clone the repository: `git clone https://github.com/Koenkk/zigbee2mqtt.git`
 * Modify `data/configuration.yaml` according to your situation
