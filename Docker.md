@@ -16,7 +16,7 @@ docker run \
    koenkk/zigbee2mqtt
 ```
 
-### armv7hf
+### armv7hf (E.G. Raspberry Pi)
 ```bash
 docker run \
    -it \
