@@ -16,7 +16,7 @@ In case you own a Zigbee device which is **NOT** listed here, please create an i
 ### Xiaomi
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click sponsored by travis) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
 | WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (single click) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
 | WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
