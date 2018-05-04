@@ -1,7 +1,7 @@
 # 1. Hardware requirements
 In order to run the zigbee2mqtt bridge we need the following hardware:
 
-| Name | Price | Picture | 
+| Name | Price | Picture |
 | ------------- | ------------- | ------------- |
 | CC debugger | +-10$ on AliExpress | ![CC debugger](images/cc_debugger.jpg) |
 | CC2531 USB sniffer | +-10$ on AliExpress | ![CC2531 USB sniffer](images/cc2531.jpg) |
@@ -13,9 +13,10 @@ In order to run the zigbee2mqtt bridge we need the following hardware:
 The CC2531 USB stick needs to be flashed with a custom firmware.
 
 1. Install [SmartRF Flash programmer](http://www.ti.com/tool/FLASH-PROGRAMMER) (**NOT V2**) and the [CC debugger driver](http://www.ti.com/general/docs/lit/getliterature.tsp?baseLiteratureNumber=swrc212&fileType=zip) on your PC (Windows only).
-2. Connect `CC debugger --> Downloader cable CC2531 --> CC2531 USB sniffer`. 
+2. Connect `CC debugger --> Downloader cable CC2531 --> CC2531 USB sniffer`.
 3. Connect **BOTH** the `CC2531 USB sniffer` and the `CC debugger` to your PC using USB.
 3. If the light on the CC debugger is RED press set reset button on the CC debugger. The light on the CC debugger should now turn GREEN. If not use [CC debugger user guide](http://www.ti.com/lit/ug/swru197h/swru197h.pdf) to troubleshoot your problem.
+![How to connect](images/connected.jpg)
 4. Download the firmware [CC2531ZNP-Pro-Secure_LinkKeyJoin.hex](https://github.com/Koenkk/zigbee2mqtt/tree/master/firmware)
 5. Start SmartRF Flash Programmer, setup as shown below and press `Perform actions`.
 ![SmartRF Flash Programmer](images/smartrf.png)
