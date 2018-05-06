@@ -49,6 +49,16 @@ You would add to `lib/converters/zigbee2mqtt.js`:
 },
 ```
 
+To find out the structure of the message and which attributes you need to grab from the message you could first start with:
+```js
+{
+    devices: ['WSDCGQ01LM'],
+    cid: 'msTemperatureMeasurement',
+    type: 'attReport',
+    convert: (msg) => console.log(msg.data)
+},
+```
+
 Repeat until your device does not produce any more log messages like:
 ```
 2018-5-1 18:19:41 WARN No converter available for 'WSDCGQ01LM' with cid 'msTemperatureMeasurement' and type 'attReport'
