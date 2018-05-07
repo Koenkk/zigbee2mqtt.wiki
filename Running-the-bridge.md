@@ -2,7 +2,7 @@
 
 ## 1. Setup
 *NOTE: In case you want to run zigbee2mqtt in a Docker container see [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)*
-* Install [Node.js](https://nodejs.org/en/) (preferably version 8)
+* Install [Node.js](https://nodejs.org/en/) (preferably version 8, Nodejs 10 is **NOT** supported)
 * Clone the repository: `git clone https://github.com/Koenkk/zigbee2mqtt.git`
 * Modify `data/configuration.yaml` according to your situation
 * Install dependencies: `npm install`
