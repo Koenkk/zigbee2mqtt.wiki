@@ -6,5 +6,5 @@ To enable debug logging for zigbee-shepherd start zigbee2mqtt with: `DEBUG=zigbe
 ### zigbee2mqtt debug logging
 To enable debug logging for zigbee2mqtt start zigbee2mqtt with `DEBUG=zigbee2mqtt* npm start`. 
 
-### all debug logging
+### All debug logging
 To enable debug logging for both zigbee2mqtt and zigbee-shepherd start zigbee2mqtt with `DEBUG=* npm start`.
