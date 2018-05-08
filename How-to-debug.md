@@ -1,4 +1,4 @@
-In case zigbee2mqtt isn't working as expected the following tips can help you in debugging.
+In case zigbee2mqtt isn't working as expected the following tips can help you in finding the problem.
 
 ### zigbee-shepherd debug logging 
 To enable debug logging for zigbee-shepherd start zigbee2mqtt with: `DEBUG=zigbee-shepherd* npm start`. For more information about zigbee-shepherd debug logging see: [zigbee-shepherd debug messages](https://github.com/zigbeer/zigbee-shepherd/wiki#8-debug-messages).
