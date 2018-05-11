@@ -16,13 +16,21 @@ docker run \
    koenkk/zigbee2mqtt
 ```
 
-### armv7hf (E.G. Raspberry Pi)
+### arm32v6 (E.G. Raspberry Pi)
 ```bash
 docker run \
    -it \
    -v $(pwd)/data:/app/data \
    --device=/dev/ttyACM0 \
-   koenkk/zigbee2mqtt:armv7hf
+   koenkk/zigbee2mqtt:arm32v6
 ```
 
+### arm64v8
+```bash
+docker run \
+   -it \
+   -v $(pwd)/data:/app/data \
+   --device=/dev/ttyACM0 \
+   koenkk/zigbee2mqtt:arm64v8
+```
 
