@@ -242,6 +242,18 @@ binary_sensor:
       - "battery"
 ```
 
+### MFKZQ01LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:cube"
+    value_template: "{{ value_json.action }}"
+    json_attributes: 
+      - "battery"
+```
+
 ### ZNCZ02LM
 ```yaml
 switch:
