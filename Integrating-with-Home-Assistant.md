@@ -338,6 +338,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### LED1536G5
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 7146060PH
 ```yaml
 light:
