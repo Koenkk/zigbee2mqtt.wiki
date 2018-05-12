@@ -27,6 +27,9 @@ Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continu
 #### Philips Hue
 Factory reset the light bulb ([HOWTO: Factory reset a Hue bulb](https://github.com/mozilla-iot/wiki/wiki/HOWTO:-Factory-reset-a-Hue-bulb#method-1---use-a-philips-hue-dimmer-switch)). After resetting the bulb will automatically connect.
 
+#### PLUG EDP RE:DY
+Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
+
 ## 3. (Optional) Device specific configuration
 By default the device ID is used as MQTT topic (e.g. `0x00128d0001d9e1d2`). 
 To give more meaningful names edit `configuration.yaml`.
