@@ -35,6 +35,7 @@ The `configuration.yaml` allows to set device specific configuration. The follow
 * `friendly_name`: Used in the MQTT topic of a device. By default this is the device ID (e.g. `0x00128d0001d9e1d2`).
 * `retain`: Retain MQTT messages of this device.
 * `occupancy_timeout`: Timeout (in seconds) after the `occupancy: false` message is sent, only available for RTCGQ01LM and RTCGQ11LM. If not set, the timeout is 60 seconds.
+* `qos`: QoS level for MQTT messages of this device. [What is QoS?](https://www.npmjs.com/package/mqtt#about-qos)
 
 Example:
 ``` yaml
@@ -43,6 +44,7 @@ devices:
     friendly_name: 'my_occupancy_sensor'
     retain: true
     occupancy_timeout: 20
+    qos: 1
 ```
 
 Once finished, restart bridge.
