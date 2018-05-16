@@ -22,7 +22,7 @@ Different devices require different pairing methods. In case you get an `Error [
 * Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 
 #### IKEA TRADFRI
-Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
+Factory reset the light bulb ([video](https://www.youtube.com/watch?v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
 
 #### Philips Hue
 Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.youtube.com/watch?v=qvlEAELiJKs). After resetting the bulb will automatically connect. 
