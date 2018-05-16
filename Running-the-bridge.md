@@ -25,7 +25,10 @@ Different devices require different pairing methods. In case you get an `Error [
 Factory reset the light bulb ([video](https://www.youtube.com/watch?time_continue=9&v=npxOrPxVfe0)). After resetting the bulb will automatically connect.
 
 #### Philips Hue
-Factory reset the light bulb ([HOWTO: Factory reset a Hue bulb](https://github.com/mozilla-iot/wiki/wiki/HOWTO:-Factory-reset-a-Hue-bulb#method-1---use-a-philips-hue-dimmer-switch)). After resetting the bulb will automatically connect.
+Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.youtube.com/watch?v=qvlEAELiJKs). After resetting the bulb will automatically connect. 
+
+* This is also possible with the [Tradfri Remote Control](https://www.ikea.com/us/en/images/products/tradfri-remote-control__0489469_PE623665_S4.JPG) by pressing and holding the reset button on the bottom of the remote (next to the battery).
+* For the 7146060PH (Philips Hue Go), after the blinking light (Step four in the video), press and keep holding the button on the bottom until the device is paired. While holding the button the Hue Go will give you a nice light show :smile:.
 
 #### PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
