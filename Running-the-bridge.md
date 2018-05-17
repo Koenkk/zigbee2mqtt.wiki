@@ -1,15 +1,41 @@
 *Before you start make sure you have a CC2531 USB sniffer flashed with CC2531ZNP-Pro-Secure_LinkKeyJoin.hex, if not first go to [Getting started](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started).*
 
-## 1. Setup
-*NOTE: In case you want to run zigbee2mqtt in a Docker container see [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)*
-* Install [Node.js](https://nodejs.org/en/) (preferably version 8, Nodejs 10 is **NOT** supported)
-* Clone the repository: `git clone https://github.com/Koenkk/zigbee2mqtt.git`
-* Modify `data/configuration.yaml` according to your situation
-* Install dependencies: `npm install`
-* Start bridge: `npm start`
+For the sake of simplicity this guide assumes running on a Raspberry Pi, but will work on any Linux machine.
 
-## 2. Pairing devices
+## 1. Determine location of CC2531 USB sniffer
+We first need to determine the location of the CC2531 USB sniffer. Connect the CC2531 USB to your Raspberry Pi. Most of the times the location of the CC2531 is `/dev/ttyACM0`. This can be verified by:
+
+```bash
+pi@raspberry:~ $ ls -l /dev/ttyACM0
+crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev/ttyACM0
+```
+## 2. Setup
+*NOTE: In case you want to run zigbee2mqtt in a Docker container see [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)*
+
+```bash
+# Setup Node.js repository
+sudo curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+
+# Install Node.js
+sudo apt-get install nodejs
+
+# Clone zigbee2mqtt repository and install dependencies
+cd /opt
+git clone https://github.com/Koenkk/zigbee2mqtt.git
+cd zigbee2mqtt
+npm install
+
+# Modify configuration.yaml according to your situation
+nano data/configuration.yaml
+
+# Start zigbee2mqtt
+npm start
+```
+
+## 3. Pairing devices
 *Make sure that `permit_join: true` is set in `configuration.yaml` otherwise new devices cannot join the network!*
+
+First check if your device is supported: [Supported devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices).
 
 Once you see something like `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
@@ -36,7 +62,7 @@ Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.y
 #### PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
 
-## 3. (Optional) Device specific configuration
+## 4. (Optional) Device specific configuration
 The `configuration.yaml` allows to set device specific configuration. The following options are available:
 * `friendly_name`: Used in the MQTT topic of a device. By default this is the device ID (e.g. `0x00128d0001d9e1d2`).
 * `retain`: Retain MQTT messages of this device.
