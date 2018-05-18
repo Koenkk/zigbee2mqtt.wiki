@@ -1,3 +1,5 @@
+Start by stopping zigbee2mqtt.
+
 The `configuration.yaml` allows to set device specific configuration. The following options are available:
 * `friendly_name`: Used in the MQTT topic of a device. By default this is the device ID (e.g. `0x00128d0001d9e1d2`).
 * `retain`: Retain MQTT messages of this device.
@@ -14,7 +16,7 @@ devices:
     qos: 1
 ```
 
-Once finished, restart bridge.
+Once finished, start zigbee2mqtt.
 
 The bridge will log the `frienldy_name` on startup, e.g.:
 ```
