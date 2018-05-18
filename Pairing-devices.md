@@ -6,24 +6,24 @@ Make sure that you have [zigbee2mqtt started](https://github.com/Koenkk/zigbee2m
 
 Once you see something similar to `New device with address 0x00159d00016da0c8 connected!` in the log your device is paired.
 
-### Xiaomi
+## Xiaomi
 Different devices require different pairing methods. In case you get an `Error [ERR_UNHANDLED_ERROR]: Unhandled error. (Cannot get the Node Descriptor of the Device: 0x00158d0001720111)` you should try a different pairing method.
 * Most MiJia devices: press and hold the reset button on the device for +- 5 seconds (until the blue light starts blinking). **IMPORTANT**: Release and start pressing the reset button every second. This keeps the device awake, otherwise pairing will **fail!**.
 * Most Aqara devices: press and hold reset button on the device for +- 5 seconds (until the blue light starts blinking), release and wait.
 * Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 
-### Belkin WeMo smart LED bulb
+## Belkin WeMo smart LED bulb
 [Resetting or Restoring the Wemo® Smart LED Bulb, F7C033](http://www.belkin.com/us/support-article?articleNum=116178)
 
-### IKEA TRADFRI
+## IKEA TRADFRI
 Factory reset the light bulb ([video](https://www.youtube.com/watch?v=npxOrPxVfe0)). After resetting the bulb will automatically connect. While pairing, keep the bulb close the the CC2531 USB sniffer.
 
-### Philips Hue
+## Philips Hue
 Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.youtube.com/watch?v=qvlEAELiJKs). After resetting the bulb will automatically connect. 
 
 * This is also possible with the [Tradfri Remote Control](https://www.ikea.com/us/en/images/products/tradfri-remote-control__0489469_PE623665_S4.JPG) by pressing and holding the reset button on the bottom of the remote (next to the battery).
 * For the 7146060PH (Philips Hue Go), after the blinking light (Step four in the video), press and keep holding the button on the bottom until the device is paired. While holding the button the Hue Go will give you a nice light show :smile:.
 
-### PLUG EDP RE:DY
+## PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
 
