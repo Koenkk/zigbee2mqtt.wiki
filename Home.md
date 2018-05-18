@@ -6,6 +6,7 @@ Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 * [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
 
 ### Extra
+* [Device specific configuration](https://github.com/Koenkk/zigbee2mqtt/wiki/Device-specific-configuration)
 * [Supported devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices)
 * [MQTT topics and message structure](https://github.com/Koenkk/zigbee2mqtt/wiki/MQTT-topics-and-message-structure)
 * [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)
