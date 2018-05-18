@@ -111,8 +111,8 @@ Save the file and exit.
 
 ```bash
 # Notify supervisord to read new configuration file
-supervisorctl reread
-supervisorctl update
+sudo supervisorctl reread
+sudo supervisorctl update
 ```
 
 Zigbee2mqtt will now be started in the background and run automatically on boot. You can view the log of zigbee2mqtt by running:
