@@ -86,7 +86,7 @@ When started successfully, you will see:
 Zigbee2mqtt can be stopped by pressing `CTRL + C`.
 
 ## 5. (Optional) Running as a daemon with supervisord
-To run zigbee2mqtt as daemon (in background) and start it automatically on boot we will run zigbee2mqtt with [supervisord](http://supervisord.org/)
+To run zigbee2mqtt as daemon (in background) and start it automatically on boot we will run zigbee2mqtt with [supervisord](http://supervisord.org/).
 
 ```bash
 # Install supervisor
