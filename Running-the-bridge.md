@@ -65,7 +65,7 @@ mqtt:
 
 Save the file and exit.
 
-## 4. Starting zigbee2mqtt.
+## 4. Starting zigbee2mqtt
 Now that we have setup everything correctly we can start zigbee2mqtt.
 
 ```bash
