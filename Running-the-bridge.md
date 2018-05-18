@@ -85,3 +85,5 @@ When started successfully, you will see:
 
 ## 5. TODO: Running as a daemon with supervisord
 
+## 6. Done!
+Continue with [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
