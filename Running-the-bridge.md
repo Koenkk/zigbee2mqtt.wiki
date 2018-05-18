@@ -83,7 +83,44 @@ When started successfully, you will see:
 2018-5-18 20:35:09 INFO Connected to MQTT server
 ```
 
-## 5. TODO: Running as a daemon with supervisord
+Zigbee2mqtt can be stopped by pressing `CTRL + C`.
+
+## 5. (Optional) Running as a daemon with supervisord
+To run zigbee2mqtt as daemon (in background) and start it automatically on boot we will run zigbee2mqtt with [supervisord](http://supervisord.org/)
+
+```bash
+# Install supervisor
+sudo apt-get install -y supervisor
+
+# Create a supervisor configuration file for zigbee2mqtt
+sudo nano /etc/supervisor/conf.d/zigbee2mqtt.conf
+```
+
+Add the following to this file:
+```
+[program:zigbee2mqtt]
+directory=/opt/zigbee2mqtt
+command=npm start
+autostart=true
+autorestart=true
+stderr_logfile=/var/log/zigbee2mqtt.log
+stdout_logfile=/var/log/zigbee2mqtt.log
+```
+
+Save the file and exit.
+
+```bash
+# Notify supervisord to read new configuration file
+supervisorctl reread
+supervisorctl update
+```
+
+zigbee2mqtt will now be started in the background and run automatically on boot. You can view the log of zigbee2mqtt by running:
+```bash
+tail -f /var/log/zigbee2mqtt.log
+```
+
+If everything is setup correctly, output will be similar to that of [Step 4](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#4-starting-zigbee2mqtt).
 
 ## 6. Done!
 Continue with [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
