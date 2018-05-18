@@ -115,7 +115,7 @@ supervisorctl reread
 supervisorctl update
 ```
 
-zigbee2mqtt will now be started in the background and run automatically on boot. You can view the log of zigbee2mqtt by running:
+Zigbee2mqtt will now be started in the background and run automatically on boot. You can view the log of zigbee2mqtt by running:
 ```bash
 tail -f /var/log/zigbee2mqtt.log
 ```
