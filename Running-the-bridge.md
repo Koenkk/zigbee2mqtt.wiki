@@ -123,5 +123,11 @@ tail -f /var/log/zigbee2mqtt.log
 
 If everything is setup correctly, output will be similar to that of [Step 4](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#4-starting-zigbee2mqtt).
 
+It can now be started/stopped with:
+```bash
+sudo supervisorctl stop zigbee2mqtt
+sudo supervisorctl start zigbee2mqtt
+```
+
 ## 6. Done!
 Continue with [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
