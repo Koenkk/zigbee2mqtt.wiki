@@ -105,6 +105,7 @@ autostart=true
 autorestart=true
 stderr_logfile=/var/log/zigbee2mqtt.log
 stdout_logfile=/var/log/zigbee2mqtt.log
+user=pi
 ```
 
 Save the file and exit.
