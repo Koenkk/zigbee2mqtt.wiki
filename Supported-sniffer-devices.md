@@ -1,0 +1,24 @@
+# Zigbee2MQTT Zigbee Sniffer Device Support
+
+Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
+
+## Zigbee Coordinator
+In ZigBee, there are three different types of devices: end device, router, and coordinator. The key difference between these is that an end device can not route traffic, routers can route traffic, and the coordinator, in addition to routing traffic, is responsible for forming the network in the first place. Every network must have one and only one coordinator.
+
+### Supported Devices
+
+| Device| Description | Firmware | Example |
+| --- | --- | --- | --- |
+| **CC2531** | (_Default Option in getting started wiki_). USB connected Zigbee sniffer based on CC2531 with PCB antenna and no RF frontend. A very cheap option but has limited range | [Firmware](https://github.com/Koenkk/zigbee2mqtt/tree/master/firmware) | ![CC2531](https://ae01.alicdn.com/kf/HTB1Httue3vD8KJjSsplq6yIEFXaJ/Wireless-Zigbee-CC2531-Sniffer-Bare-Board-Packet-Protocol-Analyzer-Module-USB-Interface-Dongle-Capture-Packet.jpg_640x640.jpg) |
+| **CC2530** | Serial connected Zigbee sniffer based on CC2530 with either PCB antenna OR external antenna, and no RF frontend. A very cheap option with potentially increased range with external antenna. More difficult to connect unless paired with serial-USB | [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Pro-Secure_LinkKeyJoin.hex) | ![CC2530](http://img.dxcdn.com/productimages/sku_429478_2.jpg) |
+| **CC2530 + CC2591** | Serial connected Zigbee sniffer based on CC2530 with CC2591 RF frontend and external antenna. A more expensive option with increased range and higher sensitivity. More difficult to connect unless paired with serial-USB |  [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Test_for_CC2591.hex) |![CC2530 + CC2591](http://img.dxcdn.com/productimages/sku_429601_2.jpg)|
+| **CC2530 with RFX2401** | Serial connected Zigbee sniffer based on CC2530 with RFX2401 RF frontend and external antenna. A more expensive option with increased range and higher sensitivity. More difficult to connect unless paired with serial-USB (such as the example shown) | [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Test_for_CC2591.hex) | ![CC2530 with RFX2401](https://ae01.alicdn.com/kf/HTB1zAA5QVXXXXahapXXq6xXFXXXu/RF-TO-USB-CC2530-CC2591-RF-switch-USB-transparent-serial-data-transmission-equipment.jpg_640x640.jpg) |
+
+### Unsupported Devices
+* **CC2531 with any RF front end (CC2591 or RFX2401)** Not tested hence cannot be indicated as supported
+
+## Zigbee Router
+
+Zigbee routers can increase the size/distance of the mesh network, acting as repeaters.
+Currently no devices are supported the in role of router as a generic firmware is not available.
+
