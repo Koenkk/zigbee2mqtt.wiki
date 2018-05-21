@@ -14,7 +14,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | LED1623G12 | IKEA TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1623G12](images/devices/LED1623G12.jpg) |
 | LED1537R6 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) | ![LED1537R6](images/devices/LED1537R6.jpg) |
 | LED1650R5 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) | ![LED1650R5](images/devices/LED1650R5.jpg) |
-| LED1536G5 | IKEA TRADFRI LED bulb E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
+| LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
 | LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
 
 ### Philips
