@@ -7,6 +7,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | F7C033 | Belkin WeMo smart LED bulb (on/off, brightness) | ![F7C033](images/devices/F7C033.jpg) |
 
+### EDP
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| PLUG EDP RE:DY | EDP Plug EDP re:dy (on/off, power measurement) | ![PLUG EDP RE:DY](images/devices/PLUG EDP RE:DY.jpg) |
+
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
