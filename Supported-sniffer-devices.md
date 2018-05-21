@@ -1,5 +1,3 @@
-# Zigbee2MQTT Zigbee Sniffer Device Support
-
 Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
 
 ## Zigbee Coordinator
