@@ -274,6 +274,10 @@ sensor:
     unit_of_measurement: "Watt"
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
+    json_attributes: 
+      - "voltage"
+      - "temperature"
+      - "consumption"
 ```
 
 ### QBCZ11LM
@@ -294,6 +298,10 @@ sensor:
     unit_of_measurement: "Watt"
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
+    json_attributes: 
+      - "voltage"
+      - "temperature"
+      - "consumption"
 ```
 
 ### JTYJ-GD-01LM/BW
@@ -414,5 +422,21 @@ light:
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### CC2530.ROUTER
+```yaml
+binary_sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_on: true
+    payload_off: false
+    value_template: "{{ value_json.state }}"
+    device_class: "connectivity"
+    json_attributes: 
+      - "description"
+      - "type"
+      - "rssi"
 ```
 

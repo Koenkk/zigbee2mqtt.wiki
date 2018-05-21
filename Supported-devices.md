@@ -22,6 +22,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 
+### Texas Instruments
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| CC2530.ROUTER | Texas Instruments CC2530 router [link](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
+
 ### Xiaomi
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
