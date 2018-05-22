@@ -10,7 +10,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### EDP
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| PLUG EDP RE:DY | EDP Plug EDP re:dy (on/off, power measurement) | ![PLUG EDP RE:DY](images/devices/PLUG EDP RE:DY.jpg) |
+| PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG EDP RE-DY](images/devices/PLUG EDP RE-DY.jpg) |
 
 ### IKEA
 | Model | Description | Picture |
@@ -30,7 +30,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### Texas Instruments
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| CC2530.ROUTER | Texas Instruments CC2530 router [link](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
+| CC2530.ROUTER | Texas Instruments [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
 
 ### Xiaomi
 | Model | Description | Picture |
@@ -51,5 +51,5 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | MFKZQ01LM | Xiaomi Mi smart home cube (shake, wakeup, fall, tap, slide, flip180, flip90, rotate_left and rotate_right) | ![MFKZQ01LM](images/devices/MFKZQ01LM.jpg) |
 | ZNCZ02LM | Xiaomi Mi power plug ZigBee (on/off, power measurement) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
 | QBCZ11LM | Xiaomi Aqara socket Zigbee (on/off, power measurement) | ![QBCZ11LM](images/devices/QBCZ11LM.jpg) |
-| JTYJ-GD-01LM/BW | Xiaomi MiJia Honeywell smoke detector (smoke) | ![JTYJ-GD-01LM/BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
+| JTYJ-GD-01LM/BW | Xiaomi MiJia Honeywell smoke detector (smoke) | ![JTYJ-GD-01LM-BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
 
