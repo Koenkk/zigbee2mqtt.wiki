@@ -10,7 +10,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### EDP
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG EDP RE-DY](images/devices/PLUG EDP RE-DY.jpg) |
+| PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG-EDP RE-DY](images/devices/PLUG-EDP RE-DY.jpg) |
 
 ### IKEA
 | Model | Description | Picture |
