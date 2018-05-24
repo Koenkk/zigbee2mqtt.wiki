@@ -1,13 +1,15 @@
-Zigbee2mqtt is setup in a way that new devices can be supported easily. This page will guide you through the process. In case your require any help please create an issue [here](https://github.com/Koenkk/zigbee2mqtt/issues).
+Zigbee2mqtt is setup in a way that new devices can be supported easily. This page will guide you through the process. 
+
+In case your require any help feel free create an [issue](https://github.com/Koenkk/zigbee2mqtt/issues).
 
 ## 1. Pairing the device with zigbee2mqtt.
-The first step is to pair the device with zigbee2mqtt. It should be possible to pair your unsupported device out of the box because zigbee2mqtt can pair with any zigbee device. You need to find out how to bring your device into pairing mode, most of the times via a factory reset. For some vendors this is already documented [here](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#xiaomi).
+The first step is to pair the device with zigbee2mqtt. It should be possible to pair your unsupported device out of the box because zigbee2mqtt can pair with any zigbee device. You need to find out how to bring your device into pairing mode, most of the times via a factory reset. For some vendors this is already documented [here](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices).
 
 Once you successfully paired the device you will see something like:
 ```
 2018-5-1 18:06:41 INFO New device with address 0x00158d0001b79111 connected!
 2018-5-1 18:06:42 WARN Device with modelID 'lumi.sens' is not supported.
-2018-5-1 18:06:42 WARN Please create an issue on https://github.com/Koenkk/zigbee2mqtt/issues to add support for your device
+2018-5-1 18:06:42 WARN Please see: https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices
 ```
 
 *NOTE: Make sure that `permit_join: true` is set in `configuration.yaml` otherwise new devices cannot join the network.*
