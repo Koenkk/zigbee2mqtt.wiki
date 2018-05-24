@@ -128,6 +128,14 @@ It can now be started/stopped with:
 sudo supervisorctl stop zigbee2mqtt
 sudo supervisorctl start zigbee2mqtt
 ```
+## 6. (For later) Update zigbee2mqtt to the latest version
+To update zigbee2mqtt to the latest version, execute:
 
-## 6. Done!
+```bash
+git pull
+rm -rf node_modules
+npm install
+```
+
+## 7. Done!
 Continue with [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
