@@ -6,6 +6,7 @@ Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 * [Pairing devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices)
 
 ### Extra
+* [Configuration](https://github.com/Koenkk/zigbee2mqtt/wiki/Configuration)
 * [Device specific configuration](https://github.com/Koenkk/zigbee2mqtt/wiki/Device-specific-configuration)
 * [Supported devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices)
 * [Supported CC sniffer devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-sniffer-devices)
