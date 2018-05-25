@@ -4,7 +4,7 @@ The following configuration options are available in `data/configuration.yaml`.
 # Required: Home Assistant integration (MQTT discovery)
 homeassistant: false
 
-# Required: Allow new devices to join
+# Required: allow new devices to join
 permit_join: true
 
 # Required: MQTT settings
@@ -18,9 +18,9 @@ mqtt:
   # Optional: MQTT server authentication password
   password: my_password
  
-# Required: Serial settings
+# Required: serial settings
 serial:
-  # Required: Location of CC2531 USB sniffer
+  # Required: location of CC2531 USB sniffer
   port: /dev/tty.usbmodem1411
 
 # Optional: advanced settings
