@@ -18,5 +18,8 @@ In ZigBee, there are three different types of devices: end device, router, and c
 ## Zigbee Router
 
 Zigbee routers can increase the size/distance of the mesh network, acting as repeaters.
-Currently no devices are supported the in role of router as a generic firmware is not available.
+
+| Device| Description | Firmware | Example | Link |
+| --- | --- | --- | --- | --- |
+| **CC2531** | USB connected Zigbee sniffer based on CC2531 with PCB antenna and no RF frontend. A very cheap option but has limited range (~30m line of sight) | TBC - will update | ![CC2531](https://ae01.alicdn.com/kf/HTB1Httue3vD8KJjSsplq6yIEFXaJ/Wireless-Zigbee-CC2531-Sniffer-Bare-Board-Packet-Protocol-Analyzer-Module-USB-Interface-Dongle-Capture-Packet.jpg_640x640.jpg) | [Texas Instruments]
 
