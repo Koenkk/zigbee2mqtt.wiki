@@ -464,6 +464,18 @@ binary_sensor:
       - "rssi"
 ```
 
+### AA69697
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AA70155
 ```yaml
 light:
@@ -475,7 +487,7 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
-### AA69697
+### AA70155
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -483,7 +495,6 @@ light:
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
     color_temp: true
-    xy: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
