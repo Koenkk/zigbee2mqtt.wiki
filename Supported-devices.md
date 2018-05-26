@@ -22,6 +22,12 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
 | LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
 
+### OSRAM
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| AA70155 | OSRAM LIGHTIFY LED A19 tunable white (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
+| AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
+
 ### Philips
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
