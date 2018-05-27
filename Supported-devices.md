@@ -12,6 +12,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG-EDP-RE-DY](images/devices/PLUG-EDP-RE-DY.jpg) |
 
+### Hive
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| HALIGHTDIMWWE27 | Hive Active light dimmable (on/off, brightness) | ![HALIGHTDIMWWE27](images/devices/HALIGHTDIMWWE27.jpg) |
+
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
