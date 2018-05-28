@@ -29,7 +29,7 @@ advanced:
   pan_id: 0x1a62
   # Optional: ZigBee channel
   channel: 11
-  # Optional: state caching, 
+  # Optional: state caching 
   # https://github.com/Koenkk/zigbee2mqtt/commit/9396bde1f3b022e0f634487d1a37d2a5127c8cb3#diff-f68567477d803b49930337bf7fe1556bR16
   cache_state: true
 ```
