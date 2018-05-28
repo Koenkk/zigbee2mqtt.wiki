@@ -35,6 +35,7 @@ sensor:
     value_template: "{{ value_json.click }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### WXKG11LM
@@ -47,6 +48,7 @@ sensor:
     value_template: "{{ value_json.click }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### WXKG03LM
@@ -59,6 +61,7 @@ sensor:
     value_template: "{{ value_json.click }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### WXKG02LM
@@ -71,6 +74,7 @@ sensor:
     value_template: "{{ value_json.click }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### QBKG04LM
@@ -119,6 +123,7 @@ sensor:
     value_template: "{{ value_json.temperature }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 
 sensor:
   - platform: "mqtt"
@@ -129,6 +134,7 @@ sensor:
     value_template: "{{ value_json.humidity }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### WSDCGQ11LM
@@ -142,6 +148,7 @@ sensor:
     value_template: "{{ value_json.temperature }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 
 sensor:
   - platform: "mqtt"
@@ -152,6 +159,7 @@ sensor:
     value_template: "{{ value_json.humidity }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 
 sensor:
   - platform: "mqtt"
@@ -162,6 +170,7 @@ sensor:
     value_template: "{{ value_json.pressure }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### RTCGQ01LM
@@ -176,6 +185,7 @@ binary_sensor:
     device_class: "motion"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### RTCGQ11LM
@@ -190,6 +200,7 @@ binary_sensor:
     device_class: "motion"
     json_attributes: 
       - "battery"
+      - "voltage"
 
 sensor:
   - platform: "mqtt"
@@ -200,6 +211,7 @@ sensor:
     value_template: "{{ value_json.illuminance }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### MCCGQ01LM
@@ -214,6 +226,7 @@ binary_sensor:
     device_class: "door"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### MCCGQ11LM
@@ -228,6 +241,7 @@ binary_sensor:
     device_class: "door"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### SJCGQ11LM
@@ -242,6 +256,7 @@ binary_sensor:
     device_class: "moisture"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### MFKZQ01LM
@@ -254,6 +269,7 @@ sensor:
     value_template: "{{ value_json.action }}"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### ZNCZ02LM
@@ -316,6 +332,7 @@ binary_sensor:
     device_class: "smoke"
     json_attributes: 
       - "battery"
+      - "voltage"
 ```
 
 ### LED1545G12
