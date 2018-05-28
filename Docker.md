@@ -34,3 +34,11 @@ docker run \
    koenkk/zigbee2mqtt:arm64v8
 ```
 
+### Updating
+To update to the latest Docker image:
+```bash
+docker rm -f [ZIGBEE2MQTT_CONTAINER_NAME]
+docker rmi -f [ZIGBEE2MQTT_IMAGE_NAME] # e.g. koenkk/zigbee2mqtt:arm32v6 
+# Now run the container again, Docker will automatically pull the latest image.
+```
+
