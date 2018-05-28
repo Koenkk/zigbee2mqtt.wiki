@@ -12,6 +12,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG-EDP-RE-DY](images/devices/PLUG-EDP-RE-DY.jpg) |
 
+### Hive
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| HALIGHTDIMWWE27 | Hive Active light dimmable (on/off, brightness) | ![HALIGHTDIMWWE27](images/devices/HALIGHTDIMWWE27.jpg) |
+
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -27,6 +32,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
+| AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 
 ### Philips
 | Model | Description | Picture |
@@ -41,7 +47,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### Xiaomi
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many and long click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
+| WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
 | WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (single click) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
 | WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
