@@ -131,7 +131,7 @@ sudo supervisorctl start zigbee2mqtt
 ## 6. (For later) Update zigbee2mqtt to the latest version
 To update zigbee2mqtt to the latest version, execute:
 
-```bash
+```sh
 git checkout HEAD -- npm-shrinkwrap.json
 git pull
 rm -rf node_modules
