@@ -36,6 +36,8 @@ sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+      - "action"
+      - "duration"
 ```
 
 ### WXKG11LM
@@ -49,6 +51,38 @@ sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+      - "action"
+      - "duration"
+```
+
+### WXKG12LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:toggle-switch"
+    value_template: "{{ value_json.click }}"
+    json_attributes: 
+      - "battery"
+      - "voltage"
+      - "action"
+      - "duration"
+```
+
+### WXKG12LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:toggle-switch"
+    value_template: "{{ value_json.click }}"
+    json_attributes: 
+      - "battery"
+      - "voltage"
+      - "action"
+      - "duration"
 ```
 
 ### WXKG03LM
@@ -62,6 +96,8 @@ sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+      - "action"
+      - "duration"
 ```
 
 ### WXKG02LM
@@ -75,6 +111,8 @@ sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+      - "action"
+      - "duration"
 ```
 
 ### QBKG04LM
