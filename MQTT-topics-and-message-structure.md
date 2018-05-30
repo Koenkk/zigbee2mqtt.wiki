@@ -8,8 +8,10 @@ zigbee2mqtt publishes the bridge state to this topic. Possible message are:
 * `"online"`: published when the bridge is running (on startup)
 * `"offline"`: published right before the bridge stops
 
-### `zigbee2mqtt/bridge/devices`
-By sending an message to `zigbee2mqtt/bridge/config/devices` (payload doesn't matter), zigbee2mqtt will send a list of all connected devices to this endpoint.
+### `zigbee2mqtt/bridge/log`
+Zigbee2mqtt will output log to this endpoint. Message are always in the form of `{"type":"TYPE","message":"MESSAGE"}`. Possible messages are:
+* `"device_connected"`: send when a new device connects to the network.
+* `"devices"`: a list of all devices, this message can be triggered by sending a message to `zigbee2mqtt/bridge/config/devices` (payload doesn't matter).
 
 ### `zigbee2mqtt/bridge/config/permit_join`
 Allows you to permit joining of new devices via MQTT. This is not persistent (will not be saved to `configuration.yaml`). Possible messages are:
