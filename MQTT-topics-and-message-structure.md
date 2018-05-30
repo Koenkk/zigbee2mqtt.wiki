@@ -60,12 +60,15 @@ Publishing messages to this topic allows you to control your Zigbee devices via 
   "state": "ON",
   "brightness": 255,
   "color_temp": 155,
+  "transition": 3,
   "color": {
     "x": 0.123,
     "y": 0.123
   }
 }
 ```
+
+`transition` specifies the number of seconds the transition to this state takes (0 by default).
 
 Remove attributes which are not supported for your device. E.G. in case of a Xiaomi Mi power plug ZigBee (ZNCZ02LM) only send the `"state"` attribute.
 
