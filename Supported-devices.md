@@ -38,6 +38,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
+| 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
 
 ### Texas Instruments
 | Model | Description | Picture |

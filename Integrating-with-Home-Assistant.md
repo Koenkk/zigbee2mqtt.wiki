@@ -115,6 +115,21 @@ sensor:
       - "duration"
 ```
 
+### WXKG02LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:toggle-switch"
+    value_template: "{{ value_json.click }}"
+    json_attributes: 
+      - "battery"
+      - "voltage"
+      - "action"
+      - "duration"
+```
+
 ### QBKG04LM
 ```yaml
 switch:
@@ -466,6 +481,16 @@ light:
     brightness: true
     color_temp: true
     xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 8718696449691
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
