@@ -9,5 +9,5 @@ To enable debug logging for zigbee2mqtt start zigbee2mqtt with `DEBUG=zigbee2mqt
 ### All debug logging
 To enable debug logging for both zigbee2mqtt and zigbee-shepherd start zigbee2mqtt with `DEBUG=* npm start`.
 
-## Docker
+### Docker
 To enable debug logging in the zigbee2mqtt Docker container add `-e DEBUG=*` to your `docker run` command.
