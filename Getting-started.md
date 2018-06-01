@@ -39,7 +39,7 @@ cd cc-tool
 ./configure
 make
 ```
-3. Download the firmware [CC2531ZNP-Prod.hex](https://github.com/Koenkk/zigbee2mqtt-firmware/tree/master/coordinator/Z-Stack%20Home%201.2.2a.44539/Projects/zstack/ZNP/CC253x/dev)
+3. Download the firmware [CC2531ZNP-Prod.hex](https://github.com/Koenkk/zigbee2mqtt-firmware/tree/master/firmware/stable/coordinator/CC2531)
 4. Flash your firmware
 ```
 sudo ./cc-tool -e -w CC2531ZNP-Prod.hex
