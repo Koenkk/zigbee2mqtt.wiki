@@ -25,12 +25,12 @@ The CC2531 USB stick needs to be flashed with a custom firmware. The following i
 ![SmartRF Flash Programmer](images/smartrf.png)
 
 ## For Linux/MacOS
-Credits to @Frans-Willem for majority of instructions 
+Credits to [@Frans-Willem](https://github.com/frans-Willem) for majority of instructions. 
 
-1. Install prerequisites for [CC-Tool](https://github.com/dashesy/cc-tool)
+1. Install prerequisites for [CC-Tool](https://github.com/dashesy/cc-tool) using a package manager (ex. brew for MacOS)
 > Ubuntu: libusb-1.0, libboost-all-dev  
 > Fedora: boost-devel, libusb1-devel  
-> Mac OS 10.6.7, from ports: libusb boost pkgconfig  
+> Mac OS: libusb boost pkgconfig  
 
 2. Build your cc-tool
 ```
