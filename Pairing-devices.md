@@ -24,6 +24,9 @@ Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.y
 * This is also possible with the [Tradfri Remote Control](https://www.ikea.com/us/en/images/products/tradfri-remote-control__0489469_PE623665_S4.JPG) by pressing and holding the reset button on the bottom of the remote (next to the battery).
 * For the 7146060PH (Philips Hue Go), **the power cord has to be connected**, after the blinking light (**INSTEAD** of step four in the video), press and keep holding the button on the bottom until the device is paired (+- 60 seconds). While holding the button the Hue Go will give you a nice light show :smile:.
 
+## Innr
+Reset using instructions in [this video](https://www.youtube.com/watch?v=4zkpZSv84H4).
+
 ## PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
 
