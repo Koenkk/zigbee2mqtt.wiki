@@ -1,4 +1,4 @@
-# Via Arduino/ESP8266
+## Via Arduino/ESP8266
 Flashing firmware via Arduino is implemented using the project https://github.com/wavesoft/CCLib
 **But with minor improvements!!!**
 
