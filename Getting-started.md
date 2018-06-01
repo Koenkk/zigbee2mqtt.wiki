@@ -12,6 +12,8 @@ In order to run the zigbee2mqtt bridge we need the following hardware:
 # 2. Flashing the CC2531 USB stick
 The CC2531 USB stick needs to be flashed with a custom firmware. The following instructions assume you have a CC Debugger. In case you don't, see [Alternative firmware flashing methods](https://github.com/Koenkk/zigbee2mqtt/wiki/Alternative-firmware-flashing-methods).
 
+## For Windows
+
 1. Install [SmartRF Flash programmer](http://www.ti.com/tool/FLASH-PROGRAMMER) (**NOT V2**). This software is free but requires a Texas Instruments account in order to download.
 2. Install the [CC debugger driver](http://www.ti.com/general/docs/lit/getliterature.tsp?baseLiteratureNumber=swrc212&fileType=zip) on your PC (Windows only). Before continuing, verify that the CC Debugger driver has been installed correctly. See [Figure 1. Verify Correct Driver Installation @ Chapter 5.1](http://www.ti.com/lit/ug/swru197h/swru197h.pdf). In case the CC Debugger is not recognized correctly [install the driver manually](https://www.youtube.com/watch?v=jyKrxxXOvQY).
 2. Connect `CC debugger --> Downloader cable CC2531 --> CC2531 USB sniffer`.
@@ -21,6 +23,27 @@ The CC2531 USB stick needs to be flashed with a custom firmware. The following i
 4. Download the firmware [CC2531ZNP-Prod.hex](https://github.com/Koenkk/zigbee2mqtt-firmware/tree/master/coordinator/Z-Stack%20Home%201.2.2a.44539/Projects/zstack/ZNP/CC253x/dev)
 5. Start SmartRF Flash Programmer, setup as shown below and press `Perform actions`.
 ![SmartRF Flash Programmer](images/smartrf.png)
+
+## For Linux/MacOS
+Credits to [@Frans-Willem](https://github.com/frans-Willem) for majority of instructions. 
+
+1. Install prerequisites for [CC-Tool](https://github.com/dashesy/cc-tool) using a package manager (ex. brew for MacOS)
+> Ubuntu: libusb-1.0, libboost-all-dev  
+> Fedora: boost-devel, libusb1-devel  
+> Mac OS: libusb boost pkgconfig  
+
+2. Build your cc-tool
+```
+git clone https://github.com/dashesy/cc-tool.git
+cd cc-tool
+./configure
+make
+```
+3. Download the firmware [CC2531ZNP-Prod.hex](https://github.com/Koenkk/zigbee2mqtt-firmware/tree/master/coordinator/Z-Stack%20Home%201.2.2a.44539/Projects/zstack/ZNP/CC253x/dev)
+4. Flash your firmware
+```
+sudo ./cc-tool -e -w CC2531ZNP-Prod.hex
+```
 
 # 3. Done!
 Continue with [Running the bridge](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge).
