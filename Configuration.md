@@ -12,7 +12,7 @@ mqtt:
   # Required: MQTT base topic for zigbee2mqtt MQTT messages
   base_topic: zigbee2mqtt
   # Required: MQTT server URL
-  server: 'mqtt://localhost'
+  server: 'mqtt://localhost:1883'
   # Optional: MQTT server authentication user
   user: my_user
   # Optional: MQTT server authentication password
