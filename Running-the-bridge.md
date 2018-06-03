@@ -2,6 +2,8 @@
 
 In case you want to run zigbee2mqtt in a Docker container see [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker).
 
+In case you want to run zigbee2mqtt together with Home Assistant via hassio, see the [hassio-zigbee2mqtt add-on](https://github.com/danielwelch/hassio-zigbee2mqtt).
+
 For the sake of simplicity this guide assumes running on a Raspberry Pi 3 with Raspbian Stretch Lite, but will work on any Linux machine.
 
 ## 1. Determine location of CC2531 USB sniffer
