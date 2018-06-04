@@ -6,7 +6,7 @@ In case you want to run zigbee2mqtt together with Home Assistant via hassio, see
 
 For the sake of simplicity this guide assumes running on a Raspberry Pi 3 with Raspbian Stretch Lite, but will work on any Linux machine. 
 
-*Note: [it is reported that Jessie doesn't work](https://github.com/Koenkk/zigbee2mqtt/issues/67#issuecomment-392574987).*
+*NOTE: [it is reported that Raspbian Jessie doesn't work](https://github.com/Koenkk/zigbee2mqtt/issues/67#issuecomment-392574987).*
 
 ## 1. Determine location of CC2531 USB sniffer
 We first need to determine the location of the CC2531 USB sniffer. Connect the CC2531 USB to your Raspberry Pi. Most of the times the location of the CC2531 is `/dev/ttyACM0`. This can be verified by:
