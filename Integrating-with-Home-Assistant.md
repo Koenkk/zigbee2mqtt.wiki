@@ -152,9 +152,9 @@ switch:
     availability_topic: "zigbee2mqtt/bridge/state"
     payload_off: "OFF"
     payload_on: "ON"
-    value_template: "{{ value_json.state_l1 }}"
+    value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-    command_topic_prefix: "l1"
+    command_topic_prefix: "left"
 
 switch:
   - platform: "mqtt"
@@ -162,9 +162,9 @@ switch:
     availability_topic: "zigbee2mqtt/bridge/state"
     payload_off: "OFF"
     payload_on: "ON"
-    value_template: "{{ value_json.state_l2 }}"
+    value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-    command_topic_prefix: "l2"
+    command_topic_prefix: "right"
 ```
 
 ### WSDCGQ01LM
@@ -325,6 +325,10 @@ sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+      - "angle"
+      - "side"
+      - "from_side"
+      - "to_side"
 ```
 
 ### ZNCZ02LM
