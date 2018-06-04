@@ -71,7 +71,8 @@ xiaomi_temperature: {
 
 Now update your device in `node_modules/zigbee-shepherd-converters/devices.js` with the new converter.
 ```js
-'lumi.sens': {
+{ 
+    zigbeeModel: ['lumi.sens'],
     model: 'WSDCGQ01LM',
     vendor: 'Xiaomi',
     description: 'MiJia temperature & humidity sensor ',
