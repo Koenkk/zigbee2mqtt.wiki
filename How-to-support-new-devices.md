@@ -19,7 +19,8 @@ Once you successfully paired the device you will see something like:
 ## 2. Adding your device
 The next step is the to add an entry of your device to `node_modules/zigbee-shepherd-converters/devices.js`. In order to provide support for E.G. the `lumi.sens` from step 1 you would add:
 ```js
-'lumi.sens': {  // The model ID from: Device with modelID 'lumi.sens' is not supported.
+{ 
+    zigbeeModel: ['lumi.sens'], // The model ID from: Device with modelID 'lumi.sens' is not supported.
     model: 'WSDCGQ01LM', // Vendor model number, look on the device for a model number
     vendor: 'Xiaomi', // Vendor of the device (only used for wiki and startup logging)
     description: 'MiJia temperature & humidity sensor ', // Description of the device, copy from vendor site. (only used for wiki and startup logging)
