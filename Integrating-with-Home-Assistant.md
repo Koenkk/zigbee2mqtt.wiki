@@ -72,37 +72,7 @@ sensor:
       - "duration"
 ```
 
-### WXKG12LM
-```yaml
-sensor:
-  - platform: "mqtt"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    icon: "mdi:toggle-switch"
-    value_template: "{{ value_json.click }}"
-    json_attributes: 
-      - "battery"
-      - "voltage"
-      - "action"
-      - "duration"
-```
-
 ### WXKG03LM
-```yaml
-sensor:
-  - platform: "mqtt"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    icon: "mdi:toggle-switch"
-    value_template: "{{ value_json.click }}"
-    json_attributes: 
-      - "battery"
-      - "voltage"
-      - "action"
-      - "duration"
-```
-
-### WXKG02LM
 ```yaml
 sensor:
   - platform: "mqtt"
@@ -379,30 +349,6 @@ sensor:
       - "consumption"
 ```
 
-### QBCZ11LM
-```yaml
-switch:
-  - platform: "mqtt"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    payload_off: "OFF"
-    payload_on: "ON"
-    value_template: "{{ value_json.state }}"
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-
-sensor:
-  - platform: "mqtt"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    unit_of_measurement: "Watt"
-    icon: "mdi:flash"
-    value_template: "{{ value_json.power }}"
-    json_attributes: 
-      - "voltage"
-      - "temperature"
-      - "consumption"
-```
-
 ### JTYJ-GD-01LM/BW
 ```yaml
 binary_sensor:
@@ -439,16 +385,6 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
-### LED1623G12
-```yaml
-light:
-  - platform: "mqtt_json"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    brightness: true
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-```
-
 ### LED1537R6
 ```yaml
 light:
@@ -467,17 +403,6 @@ light:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-```
-
-### LED1536G5
-```yaml
-light:
-  - platform: "mqtt_json"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    brightness: true
-    color_temp: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
@@ -606,17 +531,6 @@ light:
     brightness: true
     color_temp: true
     xy: true
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-```
-
-### AA70155
-```yaml
-light:
-  - platform: "mqtt_json"
-    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
-    availability_topic: "zigbee2mqtt/bridge/state"
-    brightness: true
-    color_temp: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
