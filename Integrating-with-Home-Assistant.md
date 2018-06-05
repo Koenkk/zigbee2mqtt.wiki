@@ -579,3 +579,35 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 73742
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 73740
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 22670
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+

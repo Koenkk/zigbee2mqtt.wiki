@@ -12,6 +12,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | PLUG EDP RE:DY | EDP re:dy plug (on/off, power measurement) | ![PLUG-EDP-RE-DY](images/devices/PLUG-EDP-RE-DY.jpg) |
 
+### GE
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 22670 | GE Link smart LED light bulb, BR30 soft white (2700K) (on/off, brightness) | ![22670](images/devices/22670.jpg) |
+
 ### Hive
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -46,6 +51,12 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+
+### Sylvania
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 73742 | Sylvania LIGHTIFY LED adjustable white RT 5/6 (on/off, brightness, color temperature) | ![73742](images/devices/73742.jpg) |
+| 73740 | Sylvania LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) | ![73740](images/devices/73740.jpg) |
 
 ### Texas Instruments
 | Model | Description | Picture |
