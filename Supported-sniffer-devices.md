@@ -1,4 +1,5 @@
 Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
+
 CC2350 selection and flashing guide: http://ptvo.info/how-to-select-and-flash-cc2530-144/
 
 ## Zigbee Coordinator
