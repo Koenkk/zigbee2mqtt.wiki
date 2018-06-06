@@ -1,4 +1,5 @@
 Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
+CC2350 selection and flashing guide: http://ptvo.info/how-to-select-and-flash-cc2530-144/
 
 ## Zigbee Coordinator
 In ZigBee, there are three different types of devices: end device, router, and coordinator. The key difference between these is that an end device can not route traffic, routers can route traffic, and the coordinator, in addition to routing traffic, is responsible for forming the network in the first place. Every network must have one and only one coordinator.
