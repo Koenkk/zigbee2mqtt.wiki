@@ -34,6 +34,8 @@ Follow instructions from [How do I reset my Hive Active Light?](https://www.hive
 ## OSRAM
 Follow instruction from [Manual reset](http://belkin.force.com/Articles/articles/en_US/Troubleshooting_and_Tutorials/Resetting-the-OSRAM-LIGHTIFY-Tunable-White-60-Bulb#a). After resetting the bulb will automatically connect.
 
+For the OSRAM Smart+ plug (AB3257001NJ) hold the on/off button until your hear a click (+- 10 seconds).
+
 ## PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
 
