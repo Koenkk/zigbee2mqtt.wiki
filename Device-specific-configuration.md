@@ -18,7 +18,7 @@ devices:
 
 Once finished, start zigbee2mqtt.
 
-The bridge will log the `frienldy_name` on startup, e.g.:
+The bridge will log the `friendly_name` on startup, e.g.:
 ```
 Currently 2 devices are joined:
 switch_bedroom (0x00158d0001d8e1d2): WXKG01LM - Xiaomi MiJia wireless switch (EndDevice)
