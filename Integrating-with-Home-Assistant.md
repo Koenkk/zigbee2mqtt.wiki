@@ -438,6 +438,18 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### ICTC-G-1
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    unit_of_measurement: "brightness"
+    icon: "mdi:brightness-5"
+    value_template: "{{ value_json.brightness }}"
+    json_attributes: []
+```
+
 ### 7146060PH
 ```yaml
 light:

@@ -32,6 +32,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
 | LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
 | LED1624G9 | IKEA TRADFRI LED bulb E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) |
+| ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness (0-255), fast rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
 
 ### Innr
 | Model | Description | Picture |
