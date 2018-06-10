@@ -168,10 +168,18 @@ sudo journalctl -u zigbee2mqtt.service -f
 To update zigbee2mqtt to the latest version, execute:
 
 ```sh
+# Backup configuration
+cp -R data data-backup
+
+# Update
 git checkout HEAD -- npm-shrinkwrap.json
 git pull
 rm -rf node_modules
 npm install
+
+# Restore configuration
+cp -R data-backup/* data
+rm -rf data-backup
 ```
 
 ## 7. Done!
