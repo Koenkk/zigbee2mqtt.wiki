@@ -16,6 +16,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 22670 | GE Link smart LED light bulb, BR30 soft white (2700K) (on/off, brightness) | ![22670](images/devices/22670.jpg) |
+| 45852GE | GE ZigBee plug-in smart dimmer (on/off, brightness) | ![45852GE](images/devices/45852GE.jpg) |
 
 ### Hive
 | Model | Description | Picture |
@@ -32,7 +33,8 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
 | LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
 | LED1624G9 | IKEA TRADFRI LED bulb E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) |
-| ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness (0-255), fast rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
+| ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
+| 603.426.56 | IKEA TRADFRI driver for wireless control (30 watt) (on/off, brightness) | ![603.426.56](images/devices/603.426.56.jpg) |
 
 ### Innr
 | Model | Description | Picture |
@@ -52,6 +54,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+
+### Sengled
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) |
 
 ### Sylvania
 | Model | Description | Picture |
