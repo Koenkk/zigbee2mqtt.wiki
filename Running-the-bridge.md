@@ -89,57 +89,97 @@ When started successfully, you will see:
 
 Zigbee2mqtt can be stopped by pressing `CTRL + C`.
 
-## 5. (Optional) Running as a daemon with supervisord
-To run zigbee2mqtt as daemon (in background) and start it automatically on boot we will run zigbee2mqtt with [supervisord](http://supervisord.org/).
+## 5. (Optional) Running as a daemon with systemctl
+To run zigbee2mqtt as daemon (in background) and start it automatically on boot we will run zigbee2mqtt with systemctl.
 
 ```bash
-# Install supervisor
-sudo apt-get install -y supervisor
-
-# Create a supervisor configuration file for zigbee2mqtt
-sudo nano /etc/supervisor/conf.d/zigbee2mqtt.conf
+# Create a systemctl configuration file for zigbee2mqtt
+sudo nano /etc/systemd/system/zigbee2mqtt.service
 ```
 
 Add the following to this file:
 ```
-[program:zigbee2mqtt]
-directory=/opt/zigbee2mqtt
-command=npm start
-autostart=true
-autorestart=true
-stderr_logfile=/var/log/zigbee2mqtt.log
-stdout_logfile=/var/log/zigbee2mqtt.log
-user=pi
+[Unit]
+Description=zigbee2mqtt
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/npm start
+WorkingDirectory=/opt/zigbee2mqtt
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target
 ```
 
 Save the file and exit.
 
+Verify that the configuration works:
 ```bash
-# Notify supervisord to read new configuration file
-sudo supervisorctl reread
-sudo supervisorctl update
+# Start zigbee2mqtt
+sudo systemctl start zigbee2mqtt
+
+# Show status
+systemctl status zigbee2mqtt.service
 ```
 
-Zigbee2mqtt will now be started in the background and run automatically on boot. You can view the log of zigbee2mqtt by running:
+Output should look like:
 ```bash
-tail -f /var/log/zigbee2mqtt.log
+pi@raspberry:/opt/zigbee2mqtt $ systemctl status zigbee2mqtt.service
+● zigbee2mqtt.service - zigbee2mqtt
+   Loaded: loaded (/etc/systemd/system/zigbee2mqtt.service; disabled; vendor preset: enabled)
+   Active: active (running) since Thu 2018-06-07 20:27:22 BST; 3s ago
+ Main PID: 665 (npm)
+   CGroup: /system.slice/zigbee2mqtt.service
+           ├─665 npm
+           ├─678 sh -c node index.js
+           └─679 node index.js
+
+Jun 07 20:27:22 raspberry systemd[1]: Started zigbee2mqtt.
+Jun 07 20:27:23 raspberry npm[665]: > zigbee2mqtt@0.1.0 start /opt/zigbee2mqtt
+Jun 07 20:27:23 raspberry npm[665]: > node index.js
+Jun 07 20:27:24 raspberry npm[665]: 2018-6-7 20:27:24 INFO Starting zigbee-shepherd
+Jun 07 20:27:25 raspberry npm[665]: 2018-6-7 20:27:25 INFO zigbee-shepherd started
 ```
 
-If everything is setup correctly, output will be similar to that of [Step 4](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#4-starting-zigbee2mqtt).
-
-It can now be started/stopped with:
+Now that everything works, we want systemctl to start zigbee2mqtt automatically on boot, this can be done by executing:
 ```bash
-sudo supervisorctl stop zigbee2mqtt
-sudo supervisorctl start zigbee2mqtt
+sudo systemctl enable zigbee2mqtt.service
 ```
+
+Done! :smile: 
+
+Some tips that can be handy later:
+```bash
+# Stopping zigbee2mqtt
+sudo systemctl stop zigbee2mqtt
+
+# Starting zigbee2mqtt
+sudo systemctl start zigbee2mqtt
+
+# View the log of zigbee2mqtt
+sudo journalctl -u zigbee2mqtt.service -f
+```
+
 ## 6. (For later) Update zigbee2mqtt to the latest version
 To update zigbee2mqtt to the latest version, execute:
 
 ```sh
+# Backup configuration
+cp -R data data-backup
+
+# Update
 git checkout HEAD -- npm-shrinkwrap.json
 git pull
 rm -rf node_modules
 npm install
+
+# Restore configuration
+cp -R data-backup/* data
+rm -rf data-backup
 ```
 
 ## 7. Done!

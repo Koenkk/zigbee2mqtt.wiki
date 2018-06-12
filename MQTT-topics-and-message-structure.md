@@ -12,12 +12,16 @@ zigbee2mqtt publishes the bridge state to this topic. Possible message are:
 zigbee2mqtt will output log to this endpoint. Message are always in the form of `{"type":"TYPE","message":"MESSAGE"}`. Possible message types are:
 * `"pairing"`: logging when device is connecting to the network.
 * `"device_connected"`: send when a new device connects to the network.
+* `"device_removed"`: send when a device is removed from the network.
 * `"devices"`: a list of all devices, this message can be triggered by sending a message to `zigbee2mqtt/bridge/config/devices` (payload doesn't matter).
 
 ### `zigbee2mqtt/bridge/config/permit_join`
 Allows you to permit joining of new devices via MQTT. This is not persistent (will not be saved to `configuration.yaml`). Possible messages are:
 * `"true"`: permit joining of new devices
 * `"false"`: disable joining of new devices
+
+### `zigbee2mqtt/bridge/config/remove`
+Allows you to remove devices from the network. Payload should be the `friendly_name`, e.g. `0x00158d0001b79111`. On successful remove a [`device_removed`](https://github.com/Koenkk/zigbee2mqtt/wiki/MQTT-topics-and-message-structure#zigbee2mqttbridgelog) message is send.
 
 ### `zigbee2mqtt/<DEVICE_ID>`
 Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published to this topic are **always** in a JSON format. Each device produces a different JSON message, **some** examples:
