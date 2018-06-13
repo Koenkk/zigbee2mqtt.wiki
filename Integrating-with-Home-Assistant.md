@@ -20,7 +20,7 @@ mqtt:
     payload: 'offline'
 ```
 
-To respond to button clicks you can use the following Home Assistant configuration:
+To respond to button clicks (e.g. WXKG01LM) you can use the following Home Assistant configuration:
 ```yaml
 automation:
   - alias: Respond to button clicks
