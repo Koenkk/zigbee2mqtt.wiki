@@ -7,7 +7,17 @@ The easiest way to integrate zigbee2mqtt with Home Assistant is by using [MQTT d
 To achieve the best possible integration (including MQTT discovery):
 - In your **zigbee2mqtt** `configuration.yaml` set `homeassistant: true`
 - In your **Home Assistant** `configuration.yaml`:
-```yamlmqtt:  discovery: true  broker: [YOUR MQTT BROKER]  birth_message:    topic: 'hass/status'    payload: 'online'  will_message:    topic: 'hass/status'    payload: 'offline'```
+```yaml
+mqtt:
+  discovery: true
+  broker: [YOUR MQTT BROKER]
+  birth_message:
+    topic: 'hass/status'
+    payload: 'online'
+  will_message:
+    topic: 'hass/status'
+    payload: 'offline'
+```
 
 To respond to button clicks (e.g. WXKG01LM) you can use the following Home Assistant configuration:
 ```yaml
