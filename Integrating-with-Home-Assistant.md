@@ -2,12 +2,23 @@
 
 If you're hosting zigbee2mqtt using [this hassio addon-on](https://github.com/danielwelch/hassio-zigbee2mqtt) use their documentation on how to configure.
 
-The easiest way to integrate zigbee2mqtt with Home Assistant is by using [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/). To enable MQTT discovery set `homeassistant: true` in your zigbee2mqtt `configuration.yaml` and add the following to your Home Assistant `configuration.yaml`.
+The easiest way to integrate zigbee2mqtt with Home Assistant is by using [MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/). 
+
+To achieve the best possible integration (including MQTT discovery):
+- In your **zigbee2mqtt** `configuration.yaml` set `homeassistant: true`
+- In your **Home Assistant** `configuration.yaml`:
+
 ```yaml
 mqtt:
   discovery: true
+  broker: [YOUR MQTT BROKER]
+  birth_message:
+    topic: 'hass/status'
+    payload: 'online'
+  will_message:
+    topic: 'hass/status'
+    payload: 'offline'
 ```
-
 
 To respond to button clicks you can use the following Home Assistant configuration:
 ```yaml
