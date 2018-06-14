@@ -32,5 +32,5 @@ advanced:
   # Optional: state caching 
   # https://github.com/Koenkk/zigbee2mqtt/commit/9396bde1f3b022e0f634487d1a37d2a5127c8cb3#diff-f68567477d803b49930337bf7fe1556bR16
   cache_state: true
-  log_leve: debug
+  log_level: debug
 ```
