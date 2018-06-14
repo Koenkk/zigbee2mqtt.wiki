@@ -10,7 +10,7 @@ To achieve the best possible integration (including MQTT discovery):
 ```yaml
 mqtt:
   discovery: true
-  broker: [YOUR MQTT BROKER]
+  broker: [YOUR MQTT BROKER]  # Remove if you want to use builtin-in MQTT broker
   birth_message:
     topic: 'hass/status'
     payload: 'online'
