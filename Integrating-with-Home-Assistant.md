@@ -470,6 +470,16 @@ sensor:
     json_attributes: []
 ```
 
+### ICPSHC24-10EU-IL-1
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### ICPSHC24-30EU-IL-1
 ```yaml
 light:
