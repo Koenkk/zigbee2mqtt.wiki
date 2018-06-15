@@ -1,5 +1,7 @@
 In case zigbee2mqtt isn't working as expected the following tips can help you in finding the problem.
 
+Make sure you generated the [hash version](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#31-optional-generate-hash-version). 
+
 ## Change log level on startup
 Using `DEBUG` environment variable will trigger 'debug' level to be applied across all zigbee2mqtt logging as well. 
 
