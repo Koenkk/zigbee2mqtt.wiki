@@ -1,15 +1,5 @@
 In case zigbee2mqtt isn't working as expected the following tips can help you in finding the problem.
 
-Make sure you generated the [hash version](https://github.com/Koenkk/zigbee2mqtt/wiki/Running-the-bridge#31-optional-generate-hash-version). This will allow for identifying exactly which version you are running:
-```
-> zigbee2mqtt@0.1.0 start /Users/ciotlosm/git/zigbee2mqtt
-> node index.js
-
-2018-6-15 14:02:57 INFO Starting ... 0.1.0:3591f4f
-2018-6-15 14:02:57 INFO Starting zigbee-shepherd
-2018-6-15 14:02:57 INFO zigbee-shepherd started
-```
-
 ## Change log level on startup
 Using `DEBUG` environment variable will trigger 'debug' level to be applied across all zigbee2mqtt logging as well. 
 
