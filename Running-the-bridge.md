@@ -66,15 +66,14 @@ mqtt:
   # user: my_user
   # password: my_password
 ```
+Save the file and exit.
 
 ### 3.1. [Optional] Generate hash version
 To help with troubleshooting it's recommended you run:
 ```
 $ ./tag.sh
 ```
-This will generate a hash to create visibility in logs on the exact flavour of `zigbee2mqtt` that you are running
-
-Save the file and exit.
+This will generate a hash to create visibility in logs on the exact flavour of `zigbee2mqtt` that you are running.
 
 ## 4. Starting zigbee2mqtt
 Now that we have setup everything correctly we can start zigbee2mqtt.
