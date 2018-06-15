@@ -14,9 +14,11 @@ mqtt:
   birth_message:
     topic: 'hass/status'
     payload: 'online'
+    retain: true
   will_message:
     topic: 'hass/status'
     payload: 'offline'
+    retain: true
 ```
 
 To respond to button clicks (e.g. WXKG01LM) you can use the following Home Assistant configuration:
