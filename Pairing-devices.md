@@ -13,6 +13,8 @@ Different devices require different pairing methods. In case you get an `Error [
 * Most Aqara wall switches: press and hold the button on the device for +- 10 seconds (until the blue light starts blinking and stops blinking), release and wait.
 * [Video: Pairing Xiaomi Aqara Cube MFKZQ01LM](https://www.youtube.com/watch?v=uhMrcIAdGxg&feature=youtu.be)
 
+*NOTE: When you fail to pair a device, try replacing the battery, this could solve the problem.*
+
 ## Belkin WeMo smart LED bulb
 [Resetting or Restoring the Wemo® Smart LED Bulb, F7C033](http://www.belkin.com/us/support-article?articleNum=116178)
 
