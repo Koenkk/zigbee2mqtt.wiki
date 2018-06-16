@@ -26,7 +26,8 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| LED1545G12 | IKEA TRADFRI LED bulb E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
+| LED1545G12 | IKEA TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
+| LED1546G12 | IKEA TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) | ![LED1546G12](images/devices/LED1546G12.jpg) |
 | LED1623G12 | IKEA TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1623G12](images/devices/LED1623G12.jpg) |
 | LED1537R6 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) | ![LED1537R6](images/devices/LED1537R6.jpg) |
 | LED1650R5 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) | ![LED1650R5](images/devices/LED1650R5.jpg) |
@@ -37,11 +38,26 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
 | ICPSHC24-10EU-IL-1 | IKEA TRADFRI driver for wireless control (10 watt) (on/off, brightness) | ![ICPSHC24-10EU-IL-1](images/devices/ICPSHC24-10EU-IL-1.jpg) |
 | ICPSHC24-30EU-IL-1 | IKEA TRADFRI driver for wireless control (30 watt) (on/off, brightness) | ![ICPSHC24-30EU-IL-1](images/devices/ICPSHC24-30EU-IL-1.jpg) |
+| L1527 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x30 cm) (on/off, brightness, color temperature) | ![L1527](images/devices/L1527.jpg) |
+| L1529 | IKEA FLOALT LED light panel, dimmable, white spectrum (60x60 cm) (on/off, brightness, color temperature) | ![L1529](images/devices/L1529.jpg) |
+| L1528 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) | ![L1528](images/devices/L1528.jpg) |
 
 ### Innr
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | RB 185 C | Innr E27 Bulb RGBW (on/off, brightness, color temperature, color xy) | ![RB-185-C](images/devices/RB-185-C.jpg) |
+| RB 165 | Innr E27 Bulb (on/off, brightness) | ![RB-165](images/devices/RB-165.jpg) |
+| RB 175 W | Innr E27 Bulb warm dimming (on/off, brightness) | ![RB-175-W](images/devices/RB-175-W.jpg) |
+| RS 125 | Innr GU10 Spot (on/off, brightness) | ![RS-125](images/devices/RS-125.jpg) |
+| RB 145 | Innr E14 Candle (on/off, brightness) | ![RB-145](images/devices/RB-145.jpg) |
+| PL 110 | Innr Puck Light (on/off, brightness) | ![PL-110](images/devices/PL-110.jpg) |
+| ST 110 | Innr Strip Light (on/off, brightness) | ![ST-110](images/devices/ST-110.jpg) |
+| UC 110 | Innr Under Cabinet Light (on/off, brightness) | ![UC-110](images/devices/UC-110.jpg) |
+| DL 110 N | Innr Spot narrow (on/off, brightness) | ![DL-110-N](images/devices/DL-110-N.jpg) |
+| DL 110 W | Innr Spot wide (on/off, brightness) | ![DL-110-W](images/devices/DL-110-W.jpg) |
+| SL 110 N | Innr Spot Flex narrow (on/off, brightness) | ![SL-110-N](images/devices/SL-110-N.jpg) |
+| SL 110 M | Innr Spot Flex medium (on/off, brightness) | ![SL-110-M](images/devices/SL-110-M.jpg) |
+| SL 110 W | Innr Spot Flex wide (on/off, brightness) | ![SL-110-W](images/devices/SL-110-W.jpg) |
 
 ### OSRAM
 | Model | Description | Picture |
