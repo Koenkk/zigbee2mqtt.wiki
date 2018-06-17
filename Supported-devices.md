@@ -64,6 +64,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
+| AA68199 | OSRAM LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) | ![AA68199](images/devices/AA68199.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 
 ### Philips
@@ -98,7 +99,9 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (single click) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
 | WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
 | QBKG04LM | Xiaomi Aqara single key wired wall switch (on/off) | ![QBKG04LM](images/devices/QBKG04LM.jpg) |
+| QBKG11LM | Xiaomi Aqara single key wired wall switch (on/off, power measurement) | ![QBKG11LM](images/devices/QBKG11LM.jpg) |
 | QBKG03LM | Xiaomi Aqara double key wired wall switch (left and right on/off) | ![QBKG03LM](images/devices/QBKG03LM.jpg) |
+| QBKG12LM | Xiaomi Aqara double key wired wall switch (left and right on/off, power measurement) | ![QBKG12LM](images/devices/QBKG12LM.jpg) |
 | WSDCGQ01LM | Xiaomi MiJia temperature & humidity sensor  (temperature and humidity) | ![WSDCGQ01LM](images/devices/WSDCGQ01LM.jpg) |
 | WSDCGQ11LM | Xiaomi Aqara temperature, humidity and pressure sensor (temperature, humidity and pressure) | ![WSDCGQ11LM](images/devices/WSDCGQ11LM.jpg) |
 | RTCGQ01LM | Xiaomi MiJia human body movement sensor (occupancy) | ![RTCGQ01LM](images/devices/RTCGQ01LM.jpg) |
