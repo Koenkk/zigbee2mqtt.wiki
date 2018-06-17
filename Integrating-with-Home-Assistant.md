@@ -133,8 +133,7 @@ switch:
     payload_off: "OFF"
     payload_on: "ON"
     value_template: "{{ value_json.state_left }}"
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-    command_topic_prefix: "left"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
 
 switch:
   - platform: "mqtt"
@@ -143,8 +142,7 @@ switch:
     payload_off: "OFF"
     payload_on: "ON"
     value_template: "{{ value_json.state_right }}"
-    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
-    command_topic_prefix: "right"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
 ```
 
 ### WSDCGQ01LM
