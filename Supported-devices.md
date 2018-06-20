@@ -59,6 +59,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | SL 110 M | Innr Spot Flex medium (on/off, brightness) | ![SL-110-M](images/devices/SL-110-M.jpg) |
 | SL 110 W | Innr Spot Flex wide (on/off, brightness) | ![SL-110-W](images/devices/SL-110-W.jpg) |
 
+### JIAWEN
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| K2RGBW01 | JIAWEN Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) | ![K2RGBW01](images/devices/K2RGBW01.jpg) |
+
 ### OSRAM
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
