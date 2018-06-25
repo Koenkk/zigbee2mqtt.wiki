@@ -76,6 +76,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
+| 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
 

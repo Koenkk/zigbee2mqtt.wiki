@@ -601,6 +601,16 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 9290011370
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 8718696449691
 ```yaml
 light:
