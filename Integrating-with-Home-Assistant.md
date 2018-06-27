@@ -683,6 +683,18 @@ binary_sensor:
       - "rssi"
 ```
 
+### DNCKATSW001
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AA69697
 ```yaml
 light:

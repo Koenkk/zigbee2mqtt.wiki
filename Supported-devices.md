@@ -7,6 +7,12 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | F7C033 | Belkin WeMo smart LED bulb (on/off, brightness) | ![F7C033](images/devices/F7C033.jpg) |
 
+### Custom devices (DiY)
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| CC2530.ROUTER | Custom devices (DiY) [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
+| DNCKATSW001 | Custom devices (DiY) [DNCKAT single key wired wall light switch](https://dzungpv.github.io/dnckatsw001/) (on/off) | ![DNCKATSW001](images/devices/DNCKATSW001.jpg) |
+
 ### EDP
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -90,11 +96,6 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | 73742 | Sylvania LIGHTIFY LED adjustable white RT 5/6 (on/off, brightness, color temperature) | ![73742](images/devices/73742.jpg) |
 | 73740 | Sylvania LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) | ![73740](images/devices/73740.jpg) |
-
-### Texas Instruments
-| Model | Description | Picture |
-| ------------- | ------------- | -------------------------- |
-| CC2530.ROUTER | Texas Instruments [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
 
 ### Xiaomi
 | Model | Description | Picture |
