@@ -70,6 +70,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | K2RGBW01 | JIAWEN Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) | ![K2RGBW01](images/devices/K2RGBW01.jpg) |
 
+### Netvox
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| Z809A | Netvox Power socket with power consumption monitoring (on/off, power measurement) | ![Z809A](images/devices/Z809A.jpg) |
+
 ### OSRAM
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
