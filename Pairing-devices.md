@@ -43,3 +43,10 @@ For the OSRAM Smart+ plug (AB3257001NJ) hold the on/off button until your hear a
 ## PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
 
+### Netvox power socket
+Factory reset by: 
+- Press and hold the Binding Key for 15 seconds. The network indicator will flash green 3 times
+(at the 3rd, the 10th, and the 15th second).
+- After releasing the Binding Key, press the Switch Key within 2 seconds. The network indicator
+will rapidly flash green. 
+- After fast flashes, Z809A will reboot, and the restore is completed. The socket will automatically connect now.
