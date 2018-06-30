@@ -70,6 +70,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | K2RGBW01 | JIAWEN Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) | ![K2RGBW01](images/devices/K2RGBW01.jpg) |
 
+### Nanoleaf
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| NL08-0800 | Nanoleaf Smart Ivy Bulb E27 (on/off, brightness) | ![NL08-0800](images/devices/NL08-0800.jpg) |
+
 ### Netvox
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -81,6 +86,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
 | AA68199 | OSRAM LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) | ![AA68199](images/devices/AA68199.jpg) |
+| AB32840 | OSRAM LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) | ![AB32840](images/devices/AB32840.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 
 ### Philips
@@ -89,6 +95,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 | 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
+| 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
 
 ### Sengled
