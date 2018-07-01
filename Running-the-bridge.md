@@ -167,6 +167,10 @@ sudo journalctl -u zigbee2mqtt.service -f
 To update zigbee2mqtt to the latest version, execute:
 
 ```sh
+# Stop zigbee2mqtt and go to directory
+sudo systemctl stop zigbee2mqtt
+cd /opt/zigbee2mqtt
+
 # Backup configuration
 cp -R data data-backup
 
@@ -179,6 +183,9 @@ npm install
 # Restore configuration
 cp -R data-backup/* data
 rm -rf data-backup
+
+# Start zigbee2mqtt
+sudo systemctl start zigbee2mqtt
 ```
 
 ## 7. Done!
