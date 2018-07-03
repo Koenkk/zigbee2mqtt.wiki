@@ -1,8 +1,8 @@
-Zigbee2mqtt uses [zigbee-shepherd-converters](https://github.com/Koenkk/zigbee-shepherd-converters) to parse messages to and from devices. This was originally part of zigbee2mqtt but has been moved to a seperate library so that other projects can also take advantage of this.
+Zigbee2mqtt uses [zigbee-shepherd-converters](https://github.com/Koenkk/zigbee-shepherd-converters) to parse messages to and from devices. This was originally part of zigbee2mqtt but has been moved to a separate library so that other projects can also take advantage of this.
 
 This page will guide you through the process of adding support for new devices to [zigbee-shepherd-converters](https://github.com/Koenkk/zigbee-shepherd-converters).
 
-In case your require any help feel free create an [issue](https://github.com/Koenkk/zigbee2mqtt/issues).
+In case you require any help feel free to create an [issue](https://github.com/Koenkk/zigbee2mqtt/issues).
 
 ## 1. Pairing the device with zigbee2mqtt
 The first step is to pair the device with zigbee2mqtt. It should be possible to pair your unsupported device out of the box because zigbee2mqtt can pair with any zigbee device. You need to find out how to bring your device into pairing mode, most of the times via a factory reset. For some vendors this is already documented [here](https://github.com/Koenkk/zigbee2mqtt/wiki/Pairing-devices).
