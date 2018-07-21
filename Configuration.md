@@ -22,6 +22,8 @@ mqtt:
 serial:
   # Required: location of CC2531 USB sniffer
   port: /dev/tty.usbmodem1411
+  # Optional: disable LED of CC2531 USB sniffer
+  disable_led: false
 
 # Optional: advanced settings
 advanced:
