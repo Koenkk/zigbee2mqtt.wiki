@@ -26,6 +26,10 @@ Allows you to switch the `log_level` during runtime. This is not persistent (wil
 ### `zigbee2mqtt/bridge/config/remove`
 Allows you to remove devices from the network. Payload should be the `friendly_name`, e.g. `0x00158d0001b79111`. On successful remove a [`device_removed`](https://github.com/Koenkk/zigbee2mqtt/wiki/MQTT-topics-and-message-structure#zigbee2mqttbridgelog) message is send.
 
+### `zigbee2mqtt/bridge/config/rename`
+Allows you to change the `friendly_name` of a device on the fly. 
+Format should be: `{"old": "OLD_FRIENDLY_NAME", "new": "NEW_FRIENDLY_NAME"}`
+
 ### `zigbee2mqtt/<DEVICE_ID>`
 Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published to this topic are **always** in a JSON format. Each device produces a different JSON message, **some** examples:
 
