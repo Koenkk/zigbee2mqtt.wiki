@@ -17,6 +17,8 @@ mqtt:
   user: my_user
   # Optional: MQTT server authentication password
   password: my_password
+  # Optional: MQTT client ID
+  client_id: 'MY_CLIENT_ID'
  
 # Required: serial settings
 serial:
