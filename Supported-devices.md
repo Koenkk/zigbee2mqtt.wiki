@@ -24,6 +24,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 22670 | GE Link smart LED light bulb, BR30 soft white (2700K) (on/off, brightness) | ![22670](images/devices/22670.jpg) |
 | 45852GE | GE ZigBee plug-in smart dimmer (on/off, brightness) | ![45852GE](images/devices/45852GE.jpg) |
 
+### Gledopto
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| GL-C-008 | Gledopto Zigbee LED controller RGB + CCT (on/off, brightness, color temperature, color xy) | ![GL-C-008](images/devices/GL-C-008.jpg) |
+
 ### Hive
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -84,30 +89,43 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
+| AC03845 | OSRAM LIGHTIFY LED CLA60 E27 RGBW (on/off, brightness, color temperature, color xy) | ![AC03845](images/devices/AC03845.jpg) |
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
 | AA68199 | OSRAM LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) | ![AA68199](images/devices/AA68199.jpg) |
 | AB32840 | OSRAM LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) | ![AB32840](images/devices/AB32840.jpg) |
+| AC03641 | OSRAM LIGHTIFY LED Classic A60 clear (on/off, brightness) | ![AC03641](images/devices/AC03641.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 
 ### Philips
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
+| 7299760PH | Philips Hue Bloom (on/off, brightness, color xy) | ![7299760PH](images/devices/7299760PH.jpg) |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
 | 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
 | 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+| 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
+| 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
+| 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
 
 ### Sengled
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) |
+| E11-G23 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23](images/devices/E11-G23.jpg) |
+
+### SmartThings
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| STSS-MULT-001 | SmartThings SmartSense multi sensor (contact) | ![STSS-MULT-001](images/devices/STSS-MULT-001.jpg) |
 
 ### Sylvania
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 73742 | Sylvania LIGHTIFY LED adjustable white RT 5/6 (on/off, brightness, color temperature) | ![73742](images/devices/73742.jpg) |
 | 73740 | Sylvania LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) | ![73740](images/devices/73740.jpg) |
+| 73693 | Sylvania LIGHTIFY LED RGBW A19 (on/off, brightness, color temperature, color xy) | ![73693](images/devices/73693.jpg) |
 
 ### Xiaomi
 | Model | Description | Picture |
