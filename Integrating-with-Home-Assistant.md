@@ -160,6 +160,8 @@ switch:
     payload_on: "ON"
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
+    json_attributes: 
+      - "button_left"
 
 switch:
   - platform: "mqtt"
@@ -169,6 +171,8 @@ switch:
     payload_on: "ON"
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
+    json_attributes: 
+      - "button_right"
 ```
 
 ### QBKG12LM
@@ -181,6 +185,8 @@ switch:
     payload_on: "ON"
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
+    json_attributes: 
+      - "button_left"
 
 switch:
   - platform: "mqtt"
@@ -190,6 +196,8 @@ switch:
     payload_on: "ON"
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
+    json_attributes: 
+      - "button_right"
 
 sensor:
   - platform: "mqtt"
@@ -688,6 +696,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 8718696548738
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 324131092621
 ```yaml
 sensor:
@@ -770,6 +789,114 @@ switch:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### DNCKATSW002
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_left }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
+    json_attributes: 
+      - "button_left"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_right }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
+    json_attributes: 
+      - "button_right"
+```
+
+### DNCKATSW003
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_left }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
+    json_attributes: 
+      - "button_left"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_right }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
+    json_attributes: 
+      - "button_right"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_center }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/center/set"
+    json_attributes: 
+      - "button_center"
+```
+
+### DNCKATSW004
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_bottom_left }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/bottom_left/set"
+    json_attributes: 
+      - "button_bottom_left"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_bottom_right }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/bottom_right/set"
+    json_attributes: 
+      - "button_bottom_right"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_top_left }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/top_left/set"
+    json_attributes: 
+      - "button_top_left"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_top_right }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/top_right/set"
+    json_attributes: 
+      - "button_top_right"
+```
+
 ### AA69697
 ```yaml
 light:
@@ -791,6 +918,17 @@ light:
     brightness: true
     color_temp: true
     xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### AC03642
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
@@ -849,6 +987,18 @@ switch:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 4052899926110
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### HALIGHTDIMWWE27
 ```yaml
 light:
@@ -902,6 +1052,16 @@ light:
 ```
 
 ### RB 145
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### BY 165
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1025,6 +1185,18 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 72922-A
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 22670
 ```yaml
 light:
@@ -1056,6 +1228,16 @@ light:
 ```
 
 ### E11-G23
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### Z01-CIA19NAE26
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1113,6 +1295,18 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### FB56+ZSW05HG1.2
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### GL-C-008
 ```yaml
 light:
@@ -1138,5 +1332,15 @@ binary_sensor:
     json_attributes: 
       - "battery"
       - "voltage"
+```
+
+### ZLED-2709
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
