@@ -74,8 +74,16 @@ Publishing messages to this topic allows you to control your Zigbee devices via 
   "color_temp": 155,
   "transition": 3,
   "color": {
+    // XY color
     "x": 0.123,
-    "y": 0.123
+    "y": 0.123,
+
+    // OR 
+
+    // RGB color
+    "r": 46,
+    "g": 102,
+    "b": 193
   }
 }
 ```
