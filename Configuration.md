@@ -38,6 +38,8 @@ advanced:
   cache_state: true
   # Optional: Logging level, options: debug, info, warn, error
   log_level: info
+  # Optional: Location of log directory
+  log_directory: /var/log/
   # Optional: Baudrate for serial port
   baudrate: 115200
   # Optional: RTS / CTS Hardware Flow Control for serial port
