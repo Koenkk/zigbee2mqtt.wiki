@@ -144,7 +144,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### Trust
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| ZLED-2709 | Trust Smart Dimmable LED Bulb  (generic.light_onoff_brightness().supports) | ![ZLED-2709](images/devices/ZLED-2709.jpg) |
+| ZLED-2709 | Trust Smart Dimmable LED Bulb (on/off, brightness) | ![ZLED-2709](images/devices/ZLED-2709.jpg) |
 
 ### Xiaomi
 | Model | Description | Picture |
