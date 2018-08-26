@@ -18,9 +18,9 @@ A coordinator is a special router. In addition to all of the router capabilities
 *Examples: CC2531 USB sniffer flashed with [zigbee2mqtt firmware](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started#2-flashing-the-cc2531-usb-stick)*
 
 ## Network size
-The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started#2-flashing-the-cc2531-usb-stick) has a limit of 35 **direct** children. This means 1 coordinator + 35 end devices and 0 routers.
+The CC2531 USB sniffer [zigbee2mqtt firmware](https://github.com/Koenkk/zigbee2mqtt/wiki/Getting-started#2-flashing-the-cc2531-usb-stick) has a limit of 15 **direct** children. This means 1 coordinator + 15 end devices and 0 routers.
 
-However by adding routers to your network you can overcome the limit of 35 devices. This means that, e.g. a network of 1 coordinator, 1 router and 50 end devices is possible.
+However by adding routers to your network you can overcome the limit of 15 devices. This means that, e.g. a network of 1 coordinator, 4 routers and 50 end devices is possible.
 
 Zigbee2mqtt logs the device type of your devices on startup, e.g.:
 ```
