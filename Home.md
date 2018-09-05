@@ -8,6 +8,7 @@ Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 
 ### Customization
 * [Integrating with Home Assistant](https://github.com/Koenkk/zigbee2mqtt/wiki/Integrating-with-Home-Assistant)
+* [Admin Panel for Node-Red](https://github.com/ben423423n32j14e/zigbee2mqttadminpanel)
 * [Configuration](https://github.com/Koenkk/zigbee2mqtt/wiki/Configuration)
 * [Device specific configuration](https://github.com/Koenkk/zigbee2mqtt/wiki/Device-specific-configuration)
 
