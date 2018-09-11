@@ -17,7 +17,13 @@ Flashing proccess:
 2. Flashing Arduino sketch via Arduino IDE
 CCLib\Arduino\CCLib\Examples\CCLib_proxy\CCLib_proxy.ino
 
-**If flashing via esp8266 (wemos d1 mini), you need change connection (p. 5) and Pinout configuration in Arduino/CCLib/Examples/CCLib_proxy/CCLib_proxy.ino**
+**If flashing via esp8266 (wemos d1 mini), you need change connection (p. 5) and Pinout configuration in Arduino/CCLib/Examples/CCLib_proxy/CCLib_proxy.ino:**
+```
+int CC_RST   = 5;
+int CC_DC    = 4;
+int CC_DD_I  = 14;
+int CC_DD_O  = 12;
+```
 
 3. Install Python 2.7 or later (tested with python 2.7.13), if not installed
 
