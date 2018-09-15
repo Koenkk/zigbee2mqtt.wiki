@@ -18,6 +18,7 @@ Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 * [Alternative firmware flashing methods](https://github.com/Koenkk/zigbee2mqtt/wiki/Alternative-firmware-flashing-methods)
 * [Docker](https://github.com/Koenkk/zigbee2mqtt/wiki/Docker)
 * [ZigBee network](https://github.com/Koenkk/zigbee2mqtt/wiki/ZigBee-network)
+* [3D Case Options](https://github.com/Koenkk/zigbee2mqtt/wiki/3D-case-options)
 
 ### Developing & debugging
 * [How to support new devices](https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices)
