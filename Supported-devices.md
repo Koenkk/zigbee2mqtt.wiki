@@ -7,6 +7,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | F7C033 | Belkin WeMo smart LED bulb (on/off, brightness) | ![F7C033](images/devices/F7C033.jpg) |
 
+### Bitron Home
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| AV2010/22 | Bitron Home Wireless motion detector (occupancy) | ![AV2010-22](images/devices/AV2010-22.jpg) |
+
 ### Custom devices (DiY)
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -74,6 +79,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | SL 110 M | Innr Spot Flex medium (on/off, brightness) | ![SL-110-M](images/devices/SL-110-M.jpg) |
 | SL 110 W | Innr Spot Flex wide (on/off, brightness) | ![SL-110-W](images/devices/SL-110-W.jpg) |
 
+### Iris
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 3210-L | Iris Smart plug (on/off) | ![3210-L](images/devices/3210-L.jpg) |
+
 ### JIAWEN
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -107,19 +117,28 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 | 4052899926110 | OSRAM Flex RGBW (on/off, brightness, color temperature, color xy) | ![4052899926110](images/devices/4052899926110.jpg) |
 
+### Paulmann
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 50045 | Paulmann SmartHome Zigbee LED-stripe (on/off, brightness) | ![50045](images/devices/50045.jpg) |
+
 ### Philips
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 7299760PH | Philips Hue Bloom (on/off, brightness, color xy) | ![7299760PH](images/devices/7299760PH.jpg) |
 | 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
+| 433714 | Philips Hue Lux A19 bulb E27 (on/off, brightness) | ![433714](images/devices/433714.jpg) |
 | 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
+| 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color temperature, color xy) | ![7299355PH](images/devices/7299355PH.jpg) |
 | 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
-| 9290012573A | Philips Hue white and color ambiance E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+| 9290012573A | Philips Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
 | 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
 | 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
 | 8718696548738 | Philips Hue white ambiance E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
+| 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) |
 | 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
+| 9290012607 | Philips Hue motion sensor (occupancy, temperature, illuminance) | ![9290012607](images/devices/9290012607.jpg) |
 
 ### Sengled
 | Model | Description | Picture |
@@ -127,6 +146,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) |
 | E11-G23 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23](images/devices/E11-G23.jpg) |
 | Z01-CIA19NAE26 | Sengled Element Touch (A19) (on/off, brightness) | ![Z01-CIA19NAE26](images/devices/Z01-CIA19NAE26.jpg) |
+| E11-N1EA | Sengled Element Plus Color (A19) (on/off, brightness, color temperature, color xy) | ![E11-N1EA](images/devices/E11-N1EA.jpg) |
 
 ### SmartThings
 | Model | Description | Picture |
@@ -139,6 +159,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 73742 | Sylvania LIGHTIFY LED adjustable white RT 5/6 (on/off, brightness, color temperature) | ![73742](images/devices/73742.jpg) |
 | 73740 | Sylvania LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) | ![73740](images/devices/73740.jpg) |
 | 73693 | Sylvania LIGHTIFY LED RGBW A19 (on/off, brightness, color temperature, color xy) | ![73693](images/devices/73693.jpg) |
+| 74283 | Sylvania LIGHTIFY LED soft white dimmable A19 (on/off, brightness) | ![74283](images/devices/74283.jpg) |
 | 72922-A | Sylvania SMART+ Smart Plug (on/off) | ![72922-A](images/devices/72922-A.jpg) |
 
 ### Trust
@@ -169,4 +190,6 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ZNCZ02LM | Xiaomi Mi power plug ZigBee (on/off, power measurement) | ![ZNCZ02LM](images/devices/ZNCZ02LM.jpg) |
 | QBCZ11LM | Xiaomi Aqara socket Zigbee (on/off, power measurement) | ![QBCZ11LM](images/devices/QBCZ11LM.jpg) |
 | JTYJ-GD-01LM/BW | Xiaomi MiJia Honeywell smoke detector (smoke) | ![JTYJ-GD-01LM-BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
+| JTQJ-BF-01LM/BW | Xiaomi MiJia gas leak detector  (gas) | ![JTQJ-BF-01LM-BW](images/devices/JTQJ-BF-01LM-BW.jpg) |
+| A6121 | Xiaomi Vima Smart Lock (inserted, forgotten, key error) | ![A6121](images/devices/A6121.jpg) |
 
