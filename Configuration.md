@@ -21,6 +21,8 @@ mqtt:
   client_id: 'MY_CLIENT_ID'
   # Disable self-signed SSL certificates
   reject_unauthorized: true
+  # Optional: Include device information to mqtt messages (default: false)
+  include_device_information: true
  
 # Required: serial settings
 serial:
