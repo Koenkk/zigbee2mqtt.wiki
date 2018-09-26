@@ -102,7 +102,7 @@ Only used when `homeassistant: true` in `configuration.yaml`. Required for [Home
 Device specific commands are always send to the topic: `zigbee2mqtt/<DEVICE_ID>/set`. Below you will find the possible payloads.
 
 ### Xiaomi Aqara vibration sensor (DJT11LM)
-Set the sensitivity of the sensor.
+Set the sensitivity of the sensor. **NOTE:** As this device is sleeping most of the time, right before sending this command press the button on the device.
 ```json
 {
   "sensitivity": "medium", // Possible values: 'low', 'medium', 'high'
