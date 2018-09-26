@@ -105,5 +105,21 @@ Device specific commands are always send to the topic: `zigbee2mqtt/<DEVICE_ID>/
 Set the sensitivity of the sensor. **NOTE:** As this device is sleeping most of the time, right before sending this command press the button on the device.
 ```json
 {
-  "sensitivity": "medium", // Possible values: 'low', 'medium', 'high'
+  "sensitivity": "medium" // Possible values: 'low', 'medium', 'high'
 }
+```
+
+### Xiaomi MiJia gas leak detector (JTQJBF01LMBW)
+Set/read the sensitivity of the sensor.
+```json
+{
+  "sensitivity": "medium" // Possible values; to set: 'low', 'medium', 'high'; to read: 'read'
+}
+```
+
+Execute selftest
+```json
+{
+  "sensitivity": ""
+}
+```
