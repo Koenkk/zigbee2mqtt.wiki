@@ -120,6 +120,6 @@ Set/read the sensitivity of the sensor.
 Execute selftest
 ```json
 {
-  "sensitivity": ""
+  "selftest": ""
 }
 ```
