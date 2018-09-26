@@ -98,4 +98,12 @@ Remove attributes which are not supported for your device. E.G. in case of a Xia
 ### `homeassistant/<DEVICE_TYPE>/<DEVICE_ID>/<OBJECT_ID>/config`
 Only used when `homeassistant: true` in `configuration.yaml`. Required for [Home Assistant MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/).
 
-## Device specific commands
+## Device specific
+Device specific commands are always send to the topic: `zigbee2mqtt/<DEVICE_ID>/set`. Below you will find the possible payloads.
+
+### DJT11LM
+Set the sensitivity of the sensor.
+```json
+{
+  "sensitivity": "medium", // Possible values: 'low', 'medium', 'high'
+}
