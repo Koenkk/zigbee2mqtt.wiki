@@ -43,23 +43,23 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | HALIGHTDIMWWE27 | Hive Active light dimmable (on/off, brightness) | ![HALIGHTDIMWWE27](images/devices/HALIGHTDIMWWE27.jpg) |
 
 ### IKEA
-| Model | Description | Picture | Device Type |
-| ------------- | ------------- | -------------------------- | ---------- |
-| LED1545G12 | IKEA TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) ||
-| LED1546G12 | IKEA TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) | ![LED1546G12](images/devices/LED1546G12.jpg) ||
-| LED1623G12 | IKEA TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1623G12](images/devices/LED1623G12.jpg) |Router|
-| LED1537R6 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) | ![LED1537R6](images/devices/LED1537R6.jpg) ||
-| LED1650R5 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) | ![LED1650R5](images/devices/LED1650R5.jpg) ||
-| LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) ||
-| LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) ||
-| LED1624G9 | IKEA TRADFRI LED bulb E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) ||
-| LED1649C5 | IKEA TRADFRI LED bulb E14 400 lumen, dimmable warm white, chandelier opal (on/off, brightness) | ![LED1649C5](images/devices/LED1649C5.jpg) ||
-| ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) ||
-| ICPSHC24-10EU-IL-1 | IKEA TRADFRI driver for wireless control (10 watt) (on/off, brightness) | ![ICPSHC24-10EU-IL-1](images/devices/ICPSHC24-10EU-IL-1.jpg) ||
-| ICPSHC24-30EU-IL-1 | IKEA TRADFRI driver for wireless control (30 watt) (on/off, brightness) | ![ICPSHC24-30EU-IL-1](images/devices/ICPSHC24-30EU-IL-1.jpg) ||
-| L1527 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x30 cm) (on/off, brightness, color temperature) | ![L1527](images/devices/L1527.jpg) ||
-| L1529 | IKEA FLOALT LED light panel, dimmable, white spectrum (60x60 cm) (on/off, brightness, color temperature) | ![L1529](images/devices/L1529.jpg) ||
-| L1528 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) | ![L1528](images/devices/L1528.jpg) ||
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| LED1545G12 | IKEA TRADFRI LED bulb E26/E27 980 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1545G12](images/devices/LED1545G12.jpg) |
+| LED1546G12 | IKEA TRADFRI LED bulb E26/E27 950 lumen, dimmable, white spectrum, clear (on/off, brightness, color temperature) | ![LED1546G12](images/devices/LED1546G12.jpg) |
+| LED1623G12 | IKEA TRADFRI LED bulb E27 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1623G12](images/devices/LED1623G12.jpg) |
+| LED1537R6 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable, white spectrum (on/off, brightness, color temperature) | ![LED1537R6](images/devices/LED1537R6.jpg) |
+| LED1650R5 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) | ![LED1650R5](images/devices/LED1650R5.jpg) |
+| LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
+| LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
+| LED1624G9 | IKEA TRADFRI LED bulb E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) |
+| LED1649C5 | IKEA TRADFRI LED bulb E14 400 lumen, dimmable warm white, chandelier opal (on/off, brightness) | ![LED1649C5](images/devices/LED1649C5.jpg) |
+| ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
+| ICPSHC24-10EU-IL-1 | IKEA TRADFRI driver for wireless control (10 watt) (on/off, brightness) | ![ICPSHC24-10EU-IL-1](images/devices/ICPSHC24-10EU-IL-1.jpg) |
+| ICPSHC24-30EU-IL-1 | IKEA TRADFRI driver for wireless control (30 watt) (on/off, brightness) | ![ICPSHC24-30EU-IL-1](images/devices/ICPSHC24-30EU-IL-1.jpg) |
+| L1527 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x30 cm) (on/off, brightness, color temperature) | ![L1527](images/devices/L1527.jpg) |
+| L1529 | IKEA FLOALT LED light panel, dimmable, white spectrum (60x60 cm) (on/off, brightness, color temperature) | ![L1529](images/devices/L1529.jpg) |
+| L1528 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) | ![L1528](images/devices/L1528.jpg) |
 
 ### Innr
 | Model | Description | Picture |
@@ -123,30 +123,30 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 50045 | Paulmann SmartHome Zigbee LED-stripe (on/off, brightness) | ![50045](images/devices/50045.jpg) |
 
 ### Philips
-| Model | Description | Picture | Device Type |
-| ------------- | ------------- | -------------------------- | -------- |
-| 7299760PH | Philips Hue Bloom (on/off, brightness, color xy) | ![7299760PH](images/devices/7299760PH.jpg) ||
-| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) ||
-| 433714 | Philips Hue Lux A19 bulb E27 (on/off, brightness) | ![433714](images/devices/433714.jpg) ||
-| 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |Router|
-| 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) ||
-| 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color temperature, color xy) | ![7299355PH](images/devices/7299355PH.jpg) ||
-| 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) ||
-| 9290012573A | Philips Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) ||
-| 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) ||
-| 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) ||
-| 8718696548738 | Philips Hue white ambiance E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) ||
-| 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) ||
-| 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) ||
-| 9290012607 | Philips Hue motion sensor (occupancy, temperature, illuminance) | ![9290012607](images/devices/9290012607.jpg) ||
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 7299760PH | Philips Hue Bloom (on/off, brightness, color xy) | ![7299760PH](images/devices/7299760PH.jpg) |
+| 7146060PH | Philips Hue Go (on/off, brightness, color temperature, color xy) | ![7146060PH](images/devices/7146060PH.jpg) |
+| 433714 | Philips Hue Lux A19 bulb E27 (on/off, brightness) | ![433714](images/devices/433714.jpg) |
+| 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
+| 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
+| 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color temperature, color xy) | ![7299355PH](images/devices/7299355PH.jpg) |
+| 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
+| 9290012573A | Philips Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+| 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
+| 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
+| 8718696548738 | Philips Hue white ambiance E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
+| 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) |
+| 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
+| 9290012607 | Philips Hue motion sensor (occupancy, temperature, illuminance) | ![9290012607](images/devices/9290012607.jpg) |
 
 ### Sengled
-| Model | Description | Picture | Device Type |
-| ------------- | ------------- | -------------------------- | ---------- |
-| E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) | EndDevice |
-| E11-G23 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23](images/devices/E11-G23.jpg) ||
-| Z01-CIA19NAE26 | Sengled Element Touch (A19) (on/off, brightness) | ![Z01-CIA19NAE26](images/devices/Z01-CIA19NAE26.jpg) ||
-| E11-N1EA | Sengled Element Plus Color (A19) (on/off, brightness, color temperature, color xy) | ![E11-N1EA](images/devices/E11-N1EA.jpg) ||
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) |
+| E11-G23 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23](images/devices/E11-G23.jpg) |
+| Z01-CIA19NAE26 | Sengled Element Touch (A19) (on/off, brightness) | ![Z01-CIA19NAE26](images/devices/Z01-CIA19NAE26.jpg) |
+| E11-N1EA | Sengled Element Plus Color (A19) (on/off, brightness, color temperature, color xy) | ![E11-N1EA](images/devices/E11-N1EA.jpg) |
 
 ### SmartThings
 | Model | Description | Picture |
