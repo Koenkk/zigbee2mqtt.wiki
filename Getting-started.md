@@ -30,6 +30,7 @@ Credits to [@Frans-Willem](https://github.com/frans-Willem) for majority of inst
 1. Install prerequisites for [CC-Tool](https://github.com/dashesy/cc-tool) using a package manager (ex. brew for MacOS)
 > Ubuntu: libusb-1.0, libboost-all-dev  
 > Fedora: boost-devel, libusb1-devel  
+> Archlinux: libusb boost
 > Mac OS: libusb boost pkgconfig  
 
 2. Build your cc-tool
