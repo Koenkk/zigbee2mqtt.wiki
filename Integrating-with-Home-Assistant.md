@@ -10,7 +10,7 @@ To achieve the best possible integration (including MQTT discovery):
 ```yaml
 mqtt:
   discovery: true
-  broker: [YOUR MQTT BROKER]  # Remove if you want to use builtin-in MQTT broker
+  broker: <YOUR MQTT BROKER>  # Remove if you want to use builtin-in MQTT broker
   birth_message:
     topic: 'hass/status'
     payload: 'online'
@@ -25,7 +25,7 @@ automation:
   - alias: Respond to button clicks
     trigger:
       platform: mqtt
-      topic: 'zigbee2mqtt/<FRIENDLY_NAME'
+      topic: 'zigbee2mqtt/<FRIENDLY_NAME>'
     condition:
       condition: template
       value_template: "{{ 'single' == trigger.payload_json.click }}"
