@@ -15,7 +15,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### Custom devices (DiY)
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| CC2530.ROUTER | Custom devices (DiY) [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
+| CC2530.ROUTER | Custom devices (DiY) [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) or [CC2531 router](http://ptvo.info/cc2531-based-router-firmware-136/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
 | DNCKATSW001 | Custom devices (DiY) [DNCKAT single key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (on/off) | ![DNCKATSW001](images/devices/DNCKATSW001.jpg) |
 | DNCKATSW002 | Custom devices (DiY) [DNCKAT double key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) | ![DNCKATSW002](images/devices/DNCKATSW002.jpg) |
 | DNCKATSW003 | Custom devices (DiY) [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) | ![DNCKATSW003](images/devices/DNCKATSW003.jpg) |
