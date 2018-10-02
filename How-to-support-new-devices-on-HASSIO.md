@@ -10,13 +10,13 @@ https://developers.home-assistant.io/docs/en/hassio_debugging.html
 look for IMAGE dwelch2101/zigbee2mqtt-armhf and its corresponding CONTAINER ID
 example:**622baa375aa1**
 
-Enter the running container (replace the below container id with yours)
+4. Enter the running container (replace the below container id with yours)
 `docker exec -it 622baa375aa1 bash`
 
-You are now inside the zigbee2mqtt container and can edit files following:
+5. You are now inside the zigbee2mqtt container and can edit files following:
 https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices
 
-After making required modifications restart the container for the changes to take effect
+6. After making required modifications restart the container for the changes to take effect
 `exit`
 `docker restart 622baa375aa1`
 
