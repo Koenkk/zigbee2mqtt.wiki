@@ -15,7 +15,6 @@ example:**622baa375aa1**
 
 5. You are now inside the zigbee2mqtt container and can follow the standard guide:
 [https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices](https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices)
-
  The VI editor is installed on the image, if you are not familiar with VI you may want take a look here:
  [https://www.guru99.com/the-vi-editor.html](https://www.guru99.com/the-vi-editor.html)
 
