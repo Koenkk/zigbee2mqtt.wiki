@@ -1,7 +1,7 @@
-1. Enable access to your HASSIO host following these instructions
+1. Enable access to your Hass.io host following these instructions
 https://developers.home-assistant.io/docs/en/hassio_debugging.html
 
-2. Connect to your HASSIO host
+2. Connect to your Hass.io host
 `ssh root@hassio.local -p 22222`
 `logon`
 
