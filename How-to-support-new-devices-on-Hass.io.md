@@ -13,8 +13,11 @@ example:**622baa375aa1**
 4. Enter the running container (replace the below container id with yours)
 `docker exec -it 622baa375aa1 bash`
 
-5. You are now inside the zigbee2mqtt container and can edit files following:
+5. You are now inside the zigbee2mqtt container and can follow the standard guide:
 https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices
+The VI editor is installed on the image, if you are not familiar with the basic commands you may want take a look here:
+https://www.guru99.com/the-vi-editor.html
+
 
 6. After making required modifications restart the container for the changes to take effect
 `exit`
