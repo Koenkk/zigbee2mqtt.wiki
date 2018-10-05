@@ -18,7 +18,7 @@ crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev
 ## 2. Installing
 ```bash
 # Setup Node.js repository
-# Use https://raw.githubusercontent.com/sdesalas/node-pi-zero/master/install-node-v8.10.0.sh for Pi zero
+# For Pi Zero use https://raw.githubusercontent.com/sdesalas/node-pi-zero/master/install-node-v8.10.0.sh
 sudo curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 
 
