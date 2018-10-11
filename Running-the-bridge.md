@@ -8,13 +8,24 @@ For the sake of simplicity this guide assumes running on a Raspberry Pi 3 with R
 
 *NOTE: [it is reported that Raspbian Jessie doesn't work](https://github.com/Koenkk/zigbee2mqtt/issues/67#issuecomment-392574987).*
 
-## 1. Determine location of CC2531 USB sniffer
+## 1. Determine location of CC2531 USB sniffer and checking user permissions
 We first need to determine the location of the CC2531 USB sniffer. Connect the CC2531 USB to your Raspberry Pi. Most of the times the location of the CC2531 is `/dev/ttyACM0`. This can be verified by:
 
 ```bash
 pi@raspberry:~ $ ls -l /dev/ttyACM0
 crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev/ttyACM0
 ```
+Also ensure that the user you want to run zigbee2mqtt as is member of the "dialout" group:
+```bash
+pi@raspberry:~ $ groups
+pi sudo
+```
+If "dialout" is not in the list, add the user to the group:
+```bash
+pi@raspberry:~ $ sudo usermod -a -G dialout pi
+```
+Log out and log back in for the changes to take effect.
+
 ## 2. Installing
 ```bash
 # Setup Node.js repository
