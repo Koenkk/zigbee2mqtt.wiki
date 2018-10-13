@@ -4,6 +4,9 @@
 ## Raspberry Pi
  - Case design for a [Raspberry Pi with hard drive and optional USB stick by Kelvin Shirley on Thingiverse][thingiverse-rpi-owncloud-design].
 
+## CC2531 Zigbee dongle
+ - Case design for a [CC2531 Zigbee dongle][thingiverse-rpi-cc2531-dongle]
+
 ## Alternatives
 A lot of different case designs can be found via the [Thingiverse search][thingiverse-search-rpi]
 
@@ -11,3 +14,4 @@ A lot of different case designs can be found via the [Thingiverse search][thingi
 [thingiverse-jwillmer-design]: https://www.thingiverse.com/thing:3101600
 [thingiverse-search-rpi]: https://www.thingiverse.com/search?q=raspberry+pi+case
 [thingiverse-rpi-owncloud-design]: https://www.thingiverse.com/thing:1357022
+[thingiverse-rpi-cc2531-dongle]: https://www.thingiverse.com/thing:2803664
