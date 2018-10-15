@@ -10,7 +10,7 @@ To achieve the best possible integration (including MQTT discovery):
 ```yaml
 mqtt:
   discovery: true
-  broker: <YOUR MQTT BROKER>  # Remove if you want to use builtin-in MQTT broker
+  broker: [YOUR MQTT BROKER]  # Remove if you want to use builtin-in MQTT broker
   birth_message:
     topic: 'hass/status'
     payload: 'online'
@@ -25,7 +25,7 @@ automation:
   - alias: Respond to button clicks
     trigger:
       platform: mqtt
-      topic: 'zigbee2mqtt/<FRIENDLY_NAME>'
+      topic: 'zigbee2mqtt/<FRIENDLY_NAME'
     condition:
       condition: template
       value_template: "{{ 'single' == trigger.payload_json.click }}"
@@ -382,6 +382,12 @@ sensor:
       - "from_side"
       - "to_side"
       - "brightness"
+      - "angle_x_absolute"
+      - "angle_y_absolute"
+      - "angle_z"
+      - "angle_y"
+      - "angle_x"
+      - "unknown_data"
     force_update: true
 ```
 
@@ -462,7 +468,8 @@ binary_sensor:
     payload_off: false
     value_template: "{{ value_json.gas }}"
     device_class: "gas"
-    json_attributes: []
+    json_attributes: 
+      - "sensitivity"
 ```
 
 ### A6121
@@ -476,6 +483,31 @@ sensor:
     json_attributes: 
       - "forgotten"
       - "keyerror"
+```
+
+### DJT11LM
+```yaml
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    icon: "mdi:gesture-double-tap"
+    value_template: "{{ value_json.action }}"
+    json_attributes: 
+      - "battery"
+      - "voltage"
+      - "angle"
+      - "side"
+      - "from_side"
+      - "to_side"
+      - "brightness"
+      - "angle_x_absolute"
+      - "angle_y_absolute"
+      - "angle_z"
+      - "angle_y"
+      - "angle_x"
+      - "unknown_data"
+    force_update: true
 ```
 
 ### LED1545G12
@@ -638,6 +670,18 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### E1603
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 7299760PH
 ```yaml
 light:
@@ -698,7 +742,6 @@ light:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     brightness: true
-    color_temp: true
     xy: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
@@ -772,6 +815,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 7199960PH
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 324131092621
 ```yaml
 sensor:
@@ -788,6 +842,12 @@ sensor:
       - "from_side"
       - "to_side"
       - "brightness"
+      - "angle_x_absolute"
+      - "angle_y_absolute"
+      - "angle_z"
+      - "angle_y"
+      - "angle_x"
+      - "unknown_data"
     force_update: true
 ```
 
@@ -1000,6 +1060,18 @@ switch:
       - "button_top_right"
 ```
 
+### 4058075816718
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AA69697
 ```yaml
 light:
@@ -1012,7 +1084,7 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
-### AC03845
+### AC03645
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1078,6 +1150,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### AB401130055
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AB3257001NJ
 ```yaml
 switch:
@@ -1091,6 +1174,18 @@ switch:
 ```
 
 ### 4052899926110
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### AB35996
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1298,6 +1393,16 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 74696
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 72922-A
 ```yaml
 switch:
@@ -1307,6 +1412,17 @@ switch:
     payload_off: "OFF"
     payload_on: "ON"
     value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 74282
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
@@ -1321,6 +1437,16 @@ light:
 ```
 
 ### 45852GE
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 45857GE
 ```yaml
 light:
   - platform: "mqtt_json"

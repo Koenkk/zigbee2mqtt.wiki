@@ -15,7 +15,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### Custom devices (DiY)
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
-| CC2530.ROUTER | Custom devices (DiY) [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) or [CC2531 router](http://ptvo.info/cc2531-based-router-firmware-136/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
+| CC2530.ROUTER | Custom devices (DiY) [CC2530 router](http://ptvo.info/cc2530-based-zigbee-coordinator-and-router-112/) (state, description, type, rssi) | ![CC2530.ROUTER](images/devices/CC2530.ROUTER.jpg) |
 | DNCKATSW001 | Custom devices (DiY) [DNCKAT single key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (on/off) | ![DNCKATSW001](images/devices/DNCKATSW001.jpg) |
 | DNCKATSW002 | Custom devices (DiY) [DNCKAT double key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) | ![DNCKATSW002](images/devices/DNCKATSW002.jpg) |
 | DNCKATSW003 | Custom devices (DiY) [DNCKAT triple key wired wall light switch](https://github.com/dzungpv/dnckatsw00x/) (hold/release, on/off) | ![DNCKATSW003](images/devices/DNCKATSW003.jpg) |
@@ -31,6 +31,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | 22670 | GE Link smart LED light bulb, BR30 soft white (2700K) (on/off, brightness) | ![22670](images/devices/22670.jpg) |
 | 45852GE | GE ZigBee plug-in smart dimmer (on/off, brightness) | ![45852GE](images/devices/45852GE.jpg) |
+| 45857GE | GE ZigBee in-wall smart dimmer (on/off, brightness) | ![45857GE](images/devices/45857GE.jpg) |
 
 ### Gledopto
 | Model | Description | Picture |
@@ -60,6 +61,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | L1527 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x30 cm) (on/off, brightness, color temperature) | ![L1527](images/devices/L1527.jpg) |
 | L1529 | IKEA FLOALT LED light panel, dimmable, white spectrum (60x60 cm) (on/off, brightness, color temperature) | ![L1529](images/devices/L1529.jpg) |
 | L1528 | IKEA FLOALT LED light panel, dimmable, white spectrum (30x90 cm) (on/off, brightness, color temperature) | ![L1528](images/devices/L1528.jpg) |
+| E1603 | IKEA TRADFRI control outlet (on/off) | ![E1603](images/devices/E1603.jpg) |
 
 ### Innr
 | Model | Description | Picture |
@@ -107,15 +109,18 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 ### OSRAM
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
+| 4058075816718 | OSRAM SMART+ outdoor wall lantern RGBW (on/off, brightness, color temperature, color xy) | ![4058075816718](images/devices/4058075816718.jpg) |
 | AA69697 | OSRAM Classic A60 RGBW (on/off, brightness, color temperature, color xy) | ![AA69697](images/devices/AA69697.jpg) |
-| AC03845 | OSRAM LIGHTIFY LED CLA60 E27 RGBW (on/off, brightness, color temperature, color xy) | ![AC03845](images/devices/AC03845.jpg) |
+| AC03645 | OSRAM LIGHTIFY LED CLA60 E27 RGBW (on/off, brightness, color temperature, color xy) | ![AC03645](images/devices/AC03645.jpg) |
 | AC03642 | OSRAM SMART+ CLASSIC A 60 TW (on/off, brightness, color temperature) | ![AC03642](images/devices/AC03642.jpg) |
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
 | AA68199 | OSRAM LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) | ![AA68199](images/devices/AA68199.jpg) |
 | AB32840 | OSRAM LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) | ![AB32840](images/devices/AB32840.jpg) |
 | AC03641 | OSRAM LIGHTIFY LED Classic A60 clear (on/off, brightness) | ![AC03641](images/devices/AC03641.jpg) |
+| AB401130055 | OSRAM LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) | ![AB401130055](images/devices/AB401130055.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 | 4052899926110 | OSRAM Flex RGBW (on/off, brightness, color temperature, color xy) | ![4052899926110](images/devices/4052899926110.jpg) |
+| AB35996 | OSRAM Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) | ![AB35996](images/devices/AB35996.jpg) |
 
 ### Paulmann
 | Model | Description | Picture |
@@ -130,13 +135,14 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 433714 | Philips Hue Lux A19 bulb E27 (on/off, brightness) | ![433714](images/devices/433714.jpg) |
 | 9290011370 | Philips Hue white A60 bulb E27 (on/off, brightness) | ![9290011370](images/devices/9290011370.jpg) |
 | 8718696449691 | Philips Hue White Single bulb B22 (on/off, brightness) | ![8718696449691](images/devices/8718696449691.jpg) |
-| 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color temperature, color xy) | ![7299355PH](images/devices/7299355PH.jpg) |
+| 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color xy) | ![7299355PH](images/devices/7299355PH.jpg) |
 | 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
-| 9290012573A | Philips Hue white and color ambiance E26/E27 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+| 9290012573A | Philips Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
 | 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
 | 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
 | 8718696548738 | Philips Hue white ambiance E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
 | 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) |
+| 7199960PH | Philips Hue Iris (on/off, brightness, color xy) | ![7199960PH](images/devices/7199960PH.jpg) |
 | 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
 | 9290012607 | Philips Hue motion sensor (occupancy, temperature, illuminance) | ![9290012607](images/devices/9290012607.jpg) |
 
@@ -160,7 +166,9 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 73740 | Sylvania LIGHTIFY LED adjustable white BR30 (on/off, brightness, color temperature) | ![73740](images/devices/73740.jpg) |
 | 73693 | Sylvania LIGHTIFY LED RGBW A19 (on/off, brightness, color temperature, color xy) | ![73693](images/devices/73693.jpg) |
 | 74283 | Sylvania LIGHTIFY LED soft white dimmable A19 (on/off, brightness) | ![74283](images/devices/74283.jpg) |
+| 74696 | Sylvania LIGHTIFY LED soft white dimmable A19 (on/off, brightness) | ![74696](images/devices/74696.jpg) |
 | 72922-A | Sylvania SMART+ Smart Plug (on/off) | ![72922-A](images/devices/72922-A.jpg) |
+| 74282 | Sylvania Smart Home adjustable white MR16 LED bulb (on/off, brightness, color temperature) | ![74282](images/devices/74282.jpg) |
 
 ### Trust
 | Model | Description | Picture |
@@ -171,7 +179,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | WXKG01LM | Xiaomi MiJia wireless switch (single, double, triple, quadruple, many, long, long_release click) | ![WXKG01LM](images/devices/WXKG01LM.jpg) |
-| WXKG11LM | Xiaomi Aqara wireless switch (single, double, triple, quadruple click) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
+| WXKG11LM | Xiaomi Aqara wireless switch (single, double click (and triple, quadruple, hold, release depending on model)) | ![WXKG11LM](images/devices/WXKG11LM.jpg) |
 | WXKG12LM | Xiaomi Aqara wireless switch (with gyroscope) (single, double, shake, hold, release) | ![WXKG12LM](images/devices/WXKG12LM.jpg) |
 | WXKG03LM | Xiaomi Aqara single key wireless wall switch (single click) | ![WXKG03LM](images/devices/WXKG03LM.jpg) |
 | WXKG02LM | Xiaomi Aqara double key wireless wall switch (left, right and both click) | ![WXKG02LM](images/devices/WXKG02LM.jpg) |
@@ -192,4 +200,5 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | JTYJ-GD-01LM/BW | Xiaomi MiJia Honeywell smoke detector (smoke) | ![JTYJ-GD-01LM-BW](images/devices/JTYJ-GD-01LM-BW.jpg) |
 | JTQJ-BF-01LM/BW | Xiaomi MiJia gas leak detector  (gas) | ![JTQJ-BF-01LM-BW](images/devices/JTQJ-BF-01LM-BW.jpg) |
 | A6121 | Xiaomi Vima Smart Lock (inserted, forgotten, key error) | ![A6121](images/devices/A6121.jpg) |
+| DJT11LM | Xiaomi Aqara vibration sensor (drop, tilt and touch) | ![DJT11LM](images/devices/DJT11LM.jpg) |
 
