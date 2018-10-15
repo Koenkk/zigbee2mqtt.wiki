@@ -48,4 +48,6 @@ advanced:
   baudrate: 115200
   # Optional: RTS / CTS Hardware Flow Control for serial port
   rtscts: true
+  # Optional: soft reset ZNP after timeout (in seconds); 0 is disabled
+  soft_reset_timeout: 0
 ```
