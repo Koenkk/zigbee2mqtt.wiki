@@ -57,7 +57,7 @@ timer:
 #####################################################################
 sensor:
   - platform: mqtt
-    name: Bridge state
+    name: Zigbee2mqtt Bridge state
     state_topic: "zigbee2mqtt/bridge/state"
     icon: mdi:router-wireless
 ####################################################################
