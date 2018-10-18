@@ -16,8 +16,7 @@ pi@raspberry:~ $ ls -l /dev/ttyACM0
 crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev/ttyACM0
 ```
 Alternative
-```
-bash
+```bash
 cd /dev/serial/by-id
 ls -l
 pi@hassbian:/dev/serial/by-id $ ls
