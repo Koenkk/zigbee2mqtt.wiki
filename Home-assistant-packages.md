@@ -18,8 +18,6 @@ group:
       - automation.disable_zigbee_joining_by_timer
       - input_select.zigbee2mqtt_log_level
       - automation.zigbee2mqtt_log_level
-#####################################################################
-#
  ###########################################################
  ## input select
  ###########################################################
