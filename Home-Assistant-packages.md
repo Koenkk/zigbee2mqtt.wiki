@@ -7,7 +7,7 @@ group:
   zigbee_group:
     view: no
     control: hidden
-    name: Zigbee
+    name: Zigbee2mqtt
     entities:
       - input_boolean.zigbee_permit_join
       - timer.zigbee_permit_join
