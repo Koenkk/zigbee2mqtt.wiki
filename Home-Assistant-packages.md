@@ -11,7 +11,7 @@ group:
     entities:
       - input_boolean.zigbee_permit_join
       - timer.zigbee_permit_join
-      - sensor.bridge_state
+      - sensor.zigbee2mqtt_bridge_state
       - switch.zigbee2mqtt_main_join
       - automation.enable_zigbee_joining
       - automation.disable_zigbee_joining
