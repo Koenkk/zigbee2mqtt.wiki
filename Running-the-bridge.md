@@ -20,7 +20,9 @@ Alternative
 cd /dev/serial/by-id
 ls -l
 pi@raspberry:/dev/serial/by-id $ ls
-usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00145288dD9D2E-if00 # <-- CC2531 on /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00145288dD9D2E-if00
+usb-Texas_Instruments_TI_CC2531_USB_CDC___0X0adaddad88dD9D2E-if00 
+ls -l /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X0adaddad88dD9D2E-if00ddad
+lrwxrwxrwx 1 root root 13 Oct  2 09:15 /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X0adaddad88dD9D2E-if00 ttyACM0 # <-- CC2531 on /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X0adaddad88dD9D2E-if00
 ```
 Also ensure that the user you want to run zigbee2mqtt as is member of the "dialout" group:
 ```bash
