@@ -14,7 +14,9 @@ We first need to determine the location of the CC2531 USB sniffer. Connect the C
 ```bash
 pi@raspberry:~ $ ls -l /dev/ttyACM0
 crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev/ttyACM0
+```
 Alternative
+```
 bash
 cd /dev/serial/by-id
 ls -l
