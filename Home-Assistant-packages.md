@@ -1,7 +1,7 @@
 zigbee2mqtt.yaml
 ``` yaml
 ####################################################################
-#group:
+#group
 ####################################################################
 group:
   zigbee_group:
@@ -19,9 +19,9 @@ group:
       - input_select.zigbee2mqtt_log_level
       - automation.zigbee2mqtt_log_level
 ###########################################################
-## input select
+##input_select
 ###########################################################
- #input_select.zigbee2mqtt_debug_level
+#input_select.zigbee2mqtt_debug_level
 input_select:
   zigbee2mqtt_log_level:
     name: Zigbee2mqtt Log Level
@@ -41,7 +41,7 @@ input_boolean:
     initial: off
     icon: mdi:cellphone-wireless
 #####################################################################
-#timer:
+#timer
 #####################################################################
 timer:
   zigbee_permit_join:
@@ -51,7 +51,7 @@ timer:
 #120 sec=2min
 #Updated this to the number of seconds you wish
 #####################################################################
-##sensor:
+##sensor
 #####################################################################
 sensor:
   - platform: mqtt
@@ -59,7 +59,7 @@ sensor:
     state_topic: "zigbee2mqtt/bridge/state"
     icon: mdi:router-wireless
 ####################################################################
-#switch:
+#switch
 #####################################################################
 switch:
 
@@ -71,7 +71,7 @@ switch:
     payload_off: "false"
 #
 ###############################################################
-#automation:
+#automation
 ################################################################
 
 automation:
