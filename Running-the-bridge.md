@@ -15,25 +15,13 @@ We first need to determine the location of the CC2531 USB sniffer. Connect the C
 pi@raspberry:~ $ ls -l /dev/ttyACM0
 crw-rw---- 1 root dialout 166, 0 May 16 19:15 /dev/ttyACM0  # <-- CC2531 on /dev/ttyACM0
 ```
-Alternative:
+
+As an alternative, the device can also be mapped by an ID. This can be handy if you have multiple serial devices connected to your pi. In the example below the device location is: `/dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0018ED3DDF-if00`
 ```bash
-pi@raspberry:/ $ cd /dev/serial/by-id
-pi@raspberry:/dev/serial/by-id $ ls -l
+pi@raspberry:/ $ ls -l /dev/serial/by-id
 total 0
-lrwxrwxrwx 1 root root 13 Oct  2 09:15 usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0014D9DE2E-if00 -> ../../ttyACM0
-pi@raspberry:/dev/serial/by-id $ ls -l /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0014D9DE2E-if00
-lrwxrwxrwx 1 root root 13 Oct  2 09:15 /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0014D9DE2E-if00 # <-- CC2531 on /dev/serial/by-id/usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0014D9DE2E-if00
+lrwxrwxrwx. 1 root root 13 Oct 19 19:26 usb-Texas_Instruments_TI_CC2531_USB_CDC___0X00124B0018ED3DDF-if00 -> ../../ttyACM0
 ```
-Also ensure that the user you want to run zigbee2mqtt as is member of the "dialout" group:
-```bash
-pi@raspberry:~ $ groups
-pi sudo
-```
-If "dialout" is not in the list, add the user to the group:
-```bash
-pi@raspberry:~ $ sudo usermod -a -G dialout pi
-```
-Log out and log back in for the changes to take effect.
 
 ## 2. Installing
 ```bash
