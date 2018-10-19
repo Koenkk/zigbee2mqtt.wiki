@@ -12,6 +12,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | AV2010/22 | Bitron Home Wireless motion detector (occupancy) | ![AV2010-22](images/devices/AV2010-22.jpg) |
 
+### Commercial Electric
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 53170161 | Commercial Electric Matte White Recessed Retrofit Smart Led Downlight - 4 Inch (on/off, brightness, color temperature) | ![53170161](images/devices/53170161.jpg) |
+
 ### Custom devices (DiY)
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -70,6 +75,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | RB 165 | Innr E27 Bulb (on/off, brightness) | ![RB-165](images/devices/RB-165.jpg) |
 | RB 175 W | Innr E27 Bulb warm dimming (on/off, brightness) | ![RB-175-W](images/devices/RB-175-W.jpg) |
 | RS 125 | Innr GU10 Spot (on/off, brightness) | ![RS-125](images/devices/RS-125.jpg) |
+| RS 128 T | Innr GU10 Spot 350 lm, dimmable, white spectrum (on/off, brightness, color temperature) | ![RS-128-T](images/devices/RS-128-T.jpg) |
 | RB 145 | Innr E14 Candle (on/off, brightness) | ![RB-145](images/devices/RB-145.jpg) |
 | BY 165 | Innr B22 Bulb dimmable (on/off, brightness) | ![BY-165](images/devices/BY-165.jpg) |
 | PL 110 | Innr Puck Light (on/off, brightness) | ![PL-110](images/devices/PL-110.jpg) |
@@ -90,6 +96,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | K2RGBW01 | JIAWEN Wireless Bulb E27 9W RGBW (on/off, brightness, color temperature, color xy) | ![K2RGBW01](images/devices/K2RGBW01.jpg) |
+
+### Ksentry Electronics
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| KS-SM001 | Ksentry Electronics [Zigbee OnOff Controller](http://ksentry.manufacturer.globalsources.com/si/6008837134660/pdtl/ZigBee-module/1162731630/zigbee-on-off-controller-modules.htm) (on/off) | ![KS-SM001](images/devices/KS-SM001.jpg) |
 
 ### Nanoleaf
 | Model | Description | Picture |
@@ -120,6 +131,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | AB401130055 | OSRAM LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) | ![AB401130055](images/devices/AB401130055.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 | 4052899926110 | OSRAM Flex RGBW (on/off, brightness, color temperature, color xy) | ![4052899926110](images/devices/4052899926110.jpg) |
+| 4058075036147 | OSRAM Smart+ Gardenpole RGBW (on/off, brightness, color temperature, color xy) | ![4058075036147](images/devices/4058075036147.jpg) |
 | AB35996 | OSRAM Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) | ![AB35996](images/devices/AB35996.jpg) |
 
 ### Paulmann
@@ -139,8 +151,9 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
 | 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
+| 8718696695203 | Philips Hue white ambiance E14 (on/off, brightness, color temperature) | ![8718696695203](images/devices/8718696695203.jpg) |
 | 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
-| 8718696548738 | Philips Hue white ambiance E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
+| 8718696548738 | Philips Hue white ambiance E26/E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
 | 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) |
 | 7199960PH | Philips Hue Iris (on/off, brightness, color xy) | ![7199960PH](images/devices/7199960PH.jpg) |
 | 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
