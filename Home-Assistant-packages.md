@@ -35,7 +35,7 @@ input_select:
     initial: info
     icon: mdi:format-list-bulleted
 #####################################################################
-#input_boolean:
+##input_boolean:
 #####################################################################
 input_boolean:
   zigbee_permit_join:
