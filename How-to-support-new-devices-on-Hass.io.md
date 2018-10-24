@@ -27,19 +27,21 @@ Be aware that changes are not persistent, any changes that recreate the docker c
 
 **Persisting a custom devices.js** 
 
-As of hass.io zigbee2mqtt add-on v0.1.8, there is an option for using a custom `devices.js` 
+As of hass.io zigbee2mqtt add-on v0.1.8, there is an option for using a custom `devices.js`\ 
 While the procedure above is very useful for adding / debugging support for devices, making the updates persistent is now possible with this new option. To use a custom `devices.js` by default, follow these steps:
 
 1. Make sure you're using at least 0.1.8 version of zigbee2mqtt add-on.
 
-2. Edit zigbee2mqtt's config in Hass.io GUI and add this option:
+2. Edit zigbee2mqtt's config in Hass.io GUI and add this option:\
 `"zigbee_shepherd_devices": true`
 
-3. Add custom `devices.js` to the config path of the add-on. This path is `/share/zigbee2mqtt` by default, and controlled with the `data_path` option in the config of the add-on.  
+3. Add custom `devices.js` to the config path of the add-on.\ 
+This path is `/share/zigbee2mqtt` by default, and controlled with the `data_path` option in the config of the add-on.  
 
 4. Restart the add-on.
 
-5. Check the logs of the add-on, it should include the following line:
+5. Check the logs of the add-on, it should include the following line:\
 `[Info] Searching for custom devices file in zigbee2mqtt data path...`
 
-If all goes well, your custom `devices.js` will be copied to the zigbee2mqtt container upon container startup, and it will be used by `zigbee-shepherd`. As the add-on config and the files on config path are permanent, this configuration will persist upon reboots and container updates.
+If all goes well, your custom `devices.js` will be copied to the zigbee2mqtt container upon container startup, and it will be used by `zigbee-shepherd`.\
+As the add-on config and the files on config path are permanent, this configuration will persist upon reboots and container updates.
