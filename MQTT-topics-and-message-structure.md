@@ -123,3 +123,11 @@ Execute selftest
   "selftest": ""
 }
 ```
+
+### SmartThings arrival sensor (STS-PRS-251)
+Let the device beep.
+```json
+{
+  "beep": 5
+}
+```
