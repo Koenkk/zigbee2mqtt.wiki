@@ -19,6 +19,8 @@ mqtt:
     payload: 'offline'
 ```
 
+Zigbee2mqtt is expecting Home Assistant to send it's birth/will messages to `hass/status`.Be sure to add this to your `configuration.yaml` if you want zigbee2mqtt to resend the cached values when Home Assistant restarts
+
 To respond to button clicks (e.g. WXKG01LM) you can use the following Home Assistant configuration:
 ```yaml
 automation:
@@ -46,6 +48,7 @@ sensor:
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "action"
@@ -62,6 +65,7 @@ sensor:
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "action"
@@ -78,6 +82,7 @@ sensor:
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "action"
@@ -94,6 +99,7 @@ sensor:
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "action"
@@ -110,6 +116,7 @@ sensor:
     icon: "mdi:toggle-switch"
     value_template: "{{ value_json.click }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "action"
@@ -148,6 +155,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -166,6 +174,7 @@ switch:
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
     json_attributes: 
+      - "linkquality"
       - "button_left"
 
 switch:
@@ -177,6 +186,7 @@ switch:
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
     json_attributes: 
+      - "linkquality"
       - "button_right"
 ```
 
@@ -191,6 +201,7 @@ switch:
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
     json_attributes: 
+      - "linkquality"
       - "button_left"
 
 switch:
@@ -202,6 +213,7 @@ switch:
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
     json_attributes: 
+      - "linkquality"
       - "button_right"
 
 sensor:
@@ -212,6 +224,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -226,9 +239,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "°C"
-    icon: "mdi:temperature-celsius"
+    device_class: "temperature"
     value_template: "{{ value_json.temperature }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -237,9 +251,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "%"
-    icon: "mdi:water-percent"
+    device_class: "humidity"
     value_template: "{{ value_json.humidity }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -251,9 +266,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "°C"
-    icon: "mdi:temperature-celsius"
+    device_class: "temperature"
     value_template: "{{ value_json.temperature }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -262,9 +278,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "%"
-    icon: "mdi:water-percent"
+    device_class: "humidity"
     value_template: "{{ value_json.humidity }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -272,10 +289,11 @@ sensor:
   - platform: "mqtt"
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
-    unit_of_measurement: "Pa"
-    icon: "mdi:speedometer"
+    unit_of_measurement: "hPa"
+    device_class: "pressure"
     value_template: "{{ value_json.pressure }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -291,6 +309,7 @@ binary_sensor:
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -306,6 +325,7 @@ binary_sensor:
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -314,9 +334,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "lx"
-    icon: "mdi:theme-light-dark"
+    device_class: "illuminance"
     value_template: "{{ value_json.illuminance }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -332,6 +353,7 @@ binary_sensor:
     value_template: "{{ value_json.contact }}"
     device_class: "door"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -347,6 +369,7 @@ binary_sensor:
     value_template: "{{ value_json.contact }}"
     device_class: "door"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -362,6 +385,7 @@ binary_sensor:
     value_template: "{{ value_json.water_leak }}"
     device_class: "moisture"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -375,6 +399,7 @@ sensor:
     icon: "mdi:gesture-double-tap"
     value_template: "{{ value_json.action }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "angle"
@@ -410,6 +435,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -436,6 +462,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -454,6 +481,7 @@ binary_sensor:
     value_template: "{{ value_json.smoke }}"
     device_class: "smoke"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -469,6 +497,7 @@ binary_sensor:
     value_template: "{{ value_json.gas }}"
     device_class: "gas"
     json_attributes: 
+      - "linkquality"
       - "sensitivity"
 ```
 
@@ -481,6 +510,7 @@ sensor:
     icon: "mdi:lock"
     value_template: "{{ value_json.inserted }}"
     json_attributes: 
+      - "linkquality"
       - "forgotten"
       - "keyerror"
 ```
@@ -494,6 +524,7 @@ sensor:
     icon: "mdi:gesture-double-tap"
     value_template: "{{ value_json.action }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "angle"
@@ -614,7 +645,8 @@ sensor:
     unit_of_measurement: "brightness"
     icon: "mdi:brightness-5"
     value_template: "{{ value_json.brightness }}"
-    json_attributes: []
+    json_attributes: 
+      - "linkquality"
 ```
 
 ### ICPSHC24-10EU-IL-1
@@ -770,7 +802,31 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 9290002579A
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 8718696485880
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 915005733701
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -826,6 +882,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 3216331P5
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### 7199960PH
 ```yaml
 light:
@@ -846,6 +913,7 @@ sensor:
     icon: "mdi:gesture-double-tap"
     value_template: "{{ value_json.action }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
       - "angle"
@@ -873,6 +941,7 @@ binary_sensor:
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -881,9 +950,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "°C"
-    icon: "mdi:temperature-celsius"
+    device_class: "temperature"
     value_template: "{{ value_json.temperature }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 
@@ -892,9 +962,10 @@ sensor:
     state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
     availability_topic: "zigbee2mqtt/bridge/state"
     unit_of_measurement: "lx"
-    icon: "mdi:theme-light-dark"
+    device_class: "illuminance"
     value_template: "{{ value_json.illuminance }}"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -928,6 +999,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -946,6 +1018,7 @@ binary_sensor:
     value_template: "{{ value_json.state }}"
     device_class: "connectivity"
     json_attributes: 
+      - "linkquality"
       - "description"
       - "type"
       - "rssi"
@@ -974,6 +1047,7 @@ switch:
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
     json_attributes: 
+      - "linkquality"
       - "button_left"
 
 switch:
@@ -985,6 +1059,7 @@ switch:
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
     json_attributes: 
+      - "linkquality"
       - "button_right"
 ```
 
@@ -999,6 +1074,7 @@ switch:
     value_template: "{{ value_json.state_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
     json_attributes: 
+      - "linkquality"
       - "button_left"
 
 switch:
@@ -1010,6 +1086,7 @@ switch:
     value_template: "{{ value_json.state_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
     json_attributes: 
+      - "linkquality"
       - "button_right"
 
 switch:
@@ -1021,6 +1098,7 @@ switch:
     value_template: "{{ value_json.state_center }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/center/set"
     json_attributes: 
+      - "linkquality"
       - "button_center"
 ```
 
@@ -1035,6 +1113,7 @@ switch:
     value_template: "{{ value_json.state_bottom_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/bottom_left/set"
     json_attributes: 
+      - "linkquality"
       - "button_bottom_left"
 
 switch:
@@ -1046,6 +1125,7 @@ switch:
     value_template: "{{ value_json.state_bottom_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/bottom_right/set"
     json_attributes: 
+      - "linkquality"
       - "button_bottom_right"
 
 switch:
@@ -1057,6 +1137,7 @@ switch:
     value_template: "{{ value_json.state_top_left }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/top_left/set"
     json_attributes: 
+      - "linkquality"
       - "button_top_left"
 
 switch:
@@ -1068,6 +1149,7 @@ switch:
     value_template: "{{ value_json.state_top_right }}"
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/top_right/set"
     json_attributes: 
+      - "linkquality"
       - "button_top_right"
 ```
 
@@ -1151,7 +1233,28 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 4058075816794
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AC03641
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 4052899926158
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1185,6 +1288,18 @@ switch:
 ```
 
 ### 4052899926110
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 4058075036185
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1231,6 +1346,18 @@ light:
 ```
 
 ### RB 185 C
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    color_temp: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### RB 285 C
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1500,7 +1627,7 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
-### E11-G23
+### E11-G23/E11-G33
 ```yaml
 light:
   - platform: "mqtt_json"
@@ -1563,6 +1690,7 @@ sensor:
     icon: "mdi:flash"
     value_template: "{{ value_json.power }}"
     json_attributes: 
+      - "linkquality"
       - "voltage"
       - "temperature"
       - "consumption"
@@ -1592,6 +1720,33 @@ switch:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### MG-AUWS01
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_left }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/left/set"
+    json_attributes: 
+      - "linkquality"
+      - "button_left"
+
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state_right }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/right/set"
+    json_attributes: 
+      - "linkquality"
+      - "button_right"
+```
+
 ### GL-C-008
 ```yaml
 light:
@@ -1615,8 +1770,25 @@ binary_sensor:
     value_template: "{{ value_json.contact }}"
     device_class: "door"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
+```
+
+### STS-PRS-251
+```yaml
+binary_sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_on: true
+    payload_off: false
+    value_template: "{{ value_json.presence }}"
+    device_class: "presence"
+    json_attributes: 
+      - "battery"
+      - "voltage"
+      - "action"
 ```
 
 ### ZLED-2709
@@ -1639,6 +1811,17 @@ light:
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
 ```
 
+### 50049
+```yaml
+light:
+  - platform: "mqtt_json"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    brightness: true
+    xy: true
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
 ### AV2010/22
 ```yaml
 binary_sensor:
@@ -1650,6 +1833,7 @@ binary_sensor:
     value_template: "{{ value_json.occupancy }}"
     device_class: "motion"
     json_attributes: 
+      - "linkquality"
       - "battery"
       - "voltage"
 ```
@@ -1687,5 +1871,32 @@ light:
     brightness: true
     color_temp: true
     command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+```
+
+### 4256251-RZHAC
+```yaml
+switch:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    payload_off: "OFF"
+    payload_on: "ON"
+    value_template: "{{ value_json.state }}"
+    command_topic: "zigbee2mqtt/<FRIENDLY_NAME>/set"
+
+sensor:
+  - platform: "mqtt"
+    state_topic: "zigbee2mqtt/<FRIENDLY_NAME>"
+    availability_topic: "zigbee2mqtt/bridge/state"
+    unit_of_measurement: "Watt"
+    icon: "mdi:flash"
+    value_template: "{{ value_json.power }}"
+    json_attributes: 
+      - "linkquality"
+      - "voltage"
+      - "temperature"
+      - "consumption"
+      - "current"
+      - "power_factor"
 ```
 

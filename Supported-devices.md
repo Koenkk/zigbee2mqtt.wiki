@@ -12,6 +12,11 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | ------------- | ------------- | -------------------------- |
 | AV2010/22 | Bitron Home Wireless motion detector (occupancy) | ![AV2010-22](images/devices/AV2010-22.jpg) |
 
+### Centralite
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| 4256251-RZHAC | Centralite White Swiss power outlet switch with power meter (switch and power meter) | ![4256251-RZHAC](images/devices/4256251-RZHAC.jpg) |
+
 ### Commercial Electric
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
@@ -58,7 +63,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | LED1650R5 | IKEA TRADFRI LED bulb GU10 400 lumen, dimmable (on/off, brightness) | ![LED1650R5](images/devices/LED1650R5.jpg) |
 | LED1536G5 | IKEA TRADFRI LED bulb E12/E14 400 lumen, dimmable, white spectrum, opal white (on/off, brightness, color temperature) | ![LED1536G5](images/devices/LED1536G5.jpg) |
 | LED1622G12 | IKEA TRADFRI LED bulb E26 1000 lumen, dimmable, opal white (on/off, brightness) | ![LED1622G12](images/devices/LED1622G12.jpg) |
-| LED1624G9 | IKEA TRADFRI LED bulb E27 600 lumen, dimmable, color, opal white (on/off, brightness, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) |
+| LED1624G9 | IKEA TRADFRI LED bulb E27/E26 600 lumen, dimmable, color, opal white (on/off, brightness, color temperature, color xy) | ![LED1624G9](images/devices/LED1624G9.jpg) |
 | LED1649C5 | IKEA TRADFRI LED bulb E14 400 lumen, dimmable warm white, chandelier opal (on/off, brightness) | ![LED1649C5](images/devices/LED1649C5.jpg) |
 | ICTC-G-1 | IKEA TRADFRI wireless dimmer (brightness [0-255], quick rotate for instant 0/255) | ![ICTC-G-1](images/devices/ICTC-G-1.jpg) |
 | ICPSHC24-10EU-IL-1 | IKEA TRADFRI driver for wireless control (10 watt) (on/off, brightness) | ![ICPSHC24-10EU-IL-1](images/devices/ICPSHC24-10EU-IL-1.jpg) |
@@ -72,6 +77,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | RB 185 C | Innr E27 Bulb RGBW (on/off, brightness, color temperature, color xy) | ![RB-185-C](images/devices/RB-185-C.jpg) |
+| RB 285 C | Innr E27 Bulb RGBW (on/off, brightness, color temperature, color xy) | ![RB-285-C](images/devices/RB-285-C.jpg) |
 | RB 165 | Innr E27 Bulb (on/off, brightness) | ![RB-165](images/devices/RB-165.jpg) |
 | RB 175 W | Innr E27 Bulb warm dimming (on/off, brightness) | ![RB-175-W](images/devices/RB-175-W.jpg) |
 | RS 125 | Innr GU10 Spot (on/off, brightness) | ![RS-125](images/devices/RS-125.jpg) |
@@ -116,6 +122,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | FB56+ZSW05HG1.2 | Nue ZigBee one gang smart switch (on/off) | ![FB56+ZSW05HG1.2](images/devices/FB56+ZSW05HG1.2.jpg) |
+| MG-AUWS01 | Nue ZigBee Double GPO (on/off) | ![MG-AUWS01](images/devices/MG-AUWS01.jpg) |
 
 ### OSRAM
 | Model | Description | Picture |
@@ -127,10 +134,13 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | AA70155 | OSRAM LIGHTIFY LED A19 tunable white / Classic A60 TW (on/off, brightness, color temperature) | ![AA70155](images/devices/AA70155.jpg) |
 | AA68199 | OSRAM LIGHTIFY LED PAR16 50 GU10 tunable white (on/off, brightness, color temperature) | ![AA68199](images/devices/AA68199.jpg) |
 | AB32840 | OSRAM LIGHTIFY LED Classic B40 tunable white (on/off, brightness, color temperature) | ![AB32840](images/devices/AB32840.jpg) |
+| 4058075816794 | OSRAM Smart+ Ceiling TW (on/off, brightness, color temperature) | ![4058075816794](images/devices/4058075816794.jpg) |
 | AC03641 | OSRAM LIGHTIFY LED Classic A60 clear (on/off, brightness) | ![AC03641](images/devices/AC03641.jpg) |
+| 4052899926158 | OSRAM LIGHTIFY Surface Light TW (on/off, brightness) | ![4052899926158](images/devices/4052899926158.jpg) |
 | AB401130055 | OSRAM LIGHTIFY Surface Light LED Tunable White (on/off, brightness, color temperature) | ![AB401130055](images/devices/AB401130055.jpg) |
 | AB3257001NJ | OSRAM Smart+ plug (on/off) | ![AB3257001NJ](images/devices/AB3257001NJ.jpg) |
 | 4052899926110 | OSRAM Flex RGBW (on/off, brightness, color temperature, color xy) | ![4052899926110](images/devices/4052899926110.jpg) |
+| 4058075036185 | OSRAM Outdoor Flex RGBW (on/off, brightness, color temperature, color xy) | ![4058075036185](images/devices/4058075036185.jpg) |
 | 4058075036147 | OSRAM Smart+ Gardenpole RGBW (on/off, brightness, color temperature, color xy) | ![4058075036147](images/devices/4058075036147.jpg) |
 | AB35996 | OSRAM Smart+ Spot GU10 Multicolor (on/off, brightness, color temperature, color xy) | ![AB35996](images/devices/AB35996.jpg) |
 
@@ -138,6 +148,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | 50045 | Paulmann SmartHome Zigbee LED-stripe (on/off, brightness) | ![50045](images/devices/50045.jpg) |
+| 50049 | Paulmann SmartHome Yourled RGB Controller (on/off, brightness, color xy) | ![50049](images/devices/50049.jpg) |
 
 ### Philips
 | Model | Description | Picture |
@@ -150,11 +161,14 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | 7299355PH | Philips Hue white and color ambiance LightStrip (on/off, brightness, color xy) | ![7299355PH](images/devices/7299355PH.jpg) |
 | 915005106701 | Philips Hue white and color ambiance LightStrip plus (on/off, brightness, color temperature, color xy) | ![915005106701](images/devices/915005106701.jpg) |
 | 9290012573A | Philips Hue white and color ambiance E26/E27/E14 (on/off, brightness, color temperature, color xy) | ![9290012573A](images/devices/9290012573A.jpg) |
+| 9290002579A | Philips Hue white and color ambiance BR30 (on/off, brightness, color temperature, color xy) | ![9290002579A](images/devices/9290002579A.jpg) |
 | 8718696485880 | Philips Hue white and color ambiance GU10 (on/off, brightness, color temperature, color xy) | ![8718696485880](images/devices/8718696485880.jpg) |
+| 915005733701 | Philips Hue White and color ambiance Play Lightbar (on/off, brightness, color temperature, color xy) | ![915005733701](images/devices/915005733701.jpg) |
 | 8718696695203 | Philips Hue white ambiance E14 (on/off, brightness, color temperature) | ![8718696695203](images/devices/8718696695203.jpg) |
 | 8718696598283 | Philips Hue white ambiance GU10 (on/off, brightness, color temperature) | ![8718696598283](images/devices/8718696598283.jpg) |
 | 8718696548738 | Philips Hue white ambiance E26/E27 (on/off, brightness, color temperature) | ![8718696548738](images/devices/8718696548738.jpg) |
 | 3261030P7 | Philips Hue Being (on/off, brightness, color temperature) | ![3261030P7](images/devices/3261030P7.jpg) |
+| 3216331P5 | Philips Philips Hue White ambiance Aurelle Rectangle Panel Light (on/off, brightness, color temperature) | ![3216331P5](images/devices/3216331P5.jpg) |
 | 7199960PH | Philips Hue Iris (on/off, brightness, color xy) | ![7199960PH](images/devices/7199960PH.jpg) |
 | 324131092621 | Philips Hue dimmer switch (on/off) | ![324131092621](images/devices/324131092621.jpg) |
 | 9290012607 | Philips Hue motion sensor (occupancy, temperature, illuminance) | ![9290012607](images/devices/9290012607.jpg) |
@@ -163,7 +177,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | E11-G13 | Sengled Element Classic (A19) (on/off, brightness) | ![E11-G13](images/devices/E11-G13.jpg) |
-| E11-G23 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23](images/devices/E11-G23.jpg) |
+| E11-G23/E11-G33 | Sengled Element Classic (A60) (on/off, brightness) | ![E11-G23-E11-G33](images/devices/E11-G23-E11-G33.jpg) |
 | Z01-CIA19NAE26 | Sengled Element Touch (A19) (on/off, brightness) | ![Z01-CIA19NAE26](images/devices/Z01-CIA19NAE26.jpg) |
 | E11-N1EA | Sengled Element Plus Color (A19) (on/off, brightness, color temperature, color xy) | ![E11-N1EA](images/devices/E11-N1EA.jpg) |
 
@@ -171,6 +185,7 @@ In case you own a Zigbee device which is **NOT** listed here, please see [How to
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
 | STSS-MULT-001 | SmartThings SmartSense multi sensor (contact) | ![STSS-MULT-001](images/devices/STSS-MULT-001.jpg) |
+| STS-PRS-251 | SmartThings SmartThings arrival sensor (presence) | ![STS-PRS-251](images/devices/STS-PRS-251.jpg) |
 
 ### Sylvania
 | Model | Description | Picture |
