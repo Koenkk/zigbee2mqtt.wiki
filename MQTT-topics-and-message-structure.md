@@ -67,6 +67,13 @@ Where `<DEVICE_ID>` is E.G. `0x00158d0001b79111`. Message published to this topi
 }
 ```
 
+```json
+{
+  "state": "TOGGLE"
+}
+```
+
+
 ### `zigbee2mqtt/<DEVICE_ID>/set`
 Publishing messages to this topic allows you to control your Zigbee devices via MQTT. Only accepts JSON messages. An example to control a Philips Hue Go (7146060PH).
 
