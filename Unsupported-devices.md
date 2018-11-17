@@ -1,4 +1,6 @@
-These devices are not supported (yet)
+These devices are not supported (yet).
+
+[Supported Devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices)
 
 ### IKEA
 | Model | Description | Picture |
