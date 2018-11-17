@@ -46,7 +46,9 @@ Follow instruction from [Manual reset](http://belkin.force.com/Articles/articles
 ### OSRAM Smart+ Plug
 For the OSRAM Smart+ plug (AB3257001NJ) hold the on/off button until your hear a click (+- 10 seconds).
 ### OSRAM Smart+ Switch Mini
-Hold the Middle and Arrow Down Buttons for 10 Seconds to Reset the Device. Hold the Middle and Arrow Up Buttons for 3 Seconds to connect. If the Switch is connected hold Middle and Arrow Up Buttons for 3 Seconds to disconnect.
+For the OSRAM Smart+ Switch Mini (AC0251100NJ) hold the Middle and Arrow Down Buttons for 10 Seconds to Reset the Device. Hold the Middle and Arrow Up Buttons for 3 Seconds to connect. If the Switch is connected hold Middle and Arrow Up Buttons for 3 Seconds to disconnect.
+### OSRAM Switch 4x-LIGHTIFY
+For the OSRAM Switch 4x-LIGHTIFY (AB371860055) hold the Bottom Left and Top Right Button for 3 Seconds to connect.
 
 ## PLUG EDP RE:DY
 Factory reset the plug (hold the switch button for >10sec). After resetting the switch will automatically connect.
