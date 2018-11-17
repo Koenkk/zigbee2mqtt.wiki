@@ -2,6 +2,11 @@ These devices are not supported (yet).
 
 [Supported Devices](https://github.com/Koenkk/zigbee2mqtt/wiki/Supported-devices)
 
+### Busch Jaeger
+| Model | Description | Picture |
+| ------------- | ------------- | -------------------------- |
+| RM01 | Busch Jaeger RM01 ZLL Switch. See [Issue #418](https://github.com/Koenkk/zigbee2mqtt/issues/418) | - |
+
 ### IKEA
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
