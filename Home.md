@@ -25,3 +25,4 @@ Welcome to the zigbee2mqtt :bridge_at_night: :honeybee: wiki!
 * [How to support new devices using Hass.io](https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices-on-Hass.io)
 * [How to debug](https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-debug)
 * [Devices that are not supported (yet)](https://github.com/Koenkk/zigbee2mqtt/wiki/Unsupported-devices)
+* [zigbeer/zigbee-shepherd WIKI](https://github.com/zigbeer/zigbee-shepherd/wiki)
