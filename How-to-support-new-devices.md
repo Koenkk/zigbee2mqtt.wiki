@@ -93,3 +93,6 @@ In order to automatically discover this device in home assistant your device nee
 
 ## 5. Done!
 Now it's time to submit a pull request to [zigbee-shepherd-converters](https://github.com/Koenkk/zigbee-shepherd-converters) so this device is supported out of the box by zigbee2mqtt. :smiley:
+
+## NOTE: Some IAS Devices need to be enrolled to get them working
+https://github.com/zigbeer/zigbee-shepherd/issues/8
