@@ -17,3 +17,4 @@ These devices are not supported (yet).
 | ------------- | ------------- | -------------------------- |
 | AB371860055 | Osram Switch 4x-LIGHTIFY Switch. See [Issue #159](https://github.com/Koenkk/zigbee2mqtt/issues/159) | - |
 | AC0251100NJ | Osram Smart+ Mini Switch. See [Issue #532](https://github.com/Koenkk/zigbee2mqtt/issues/532) | ![Osram Smart+ Mini Switch](https://user-images.githubusercontent.com/376715/48650774-e3a16800-e9f7-11e8-9e01-170df33b325b.png) |
+| AC01353010G | Osram Smart+ Motion Sensor. See [Issue #507](https://github.com/Koenkk/zigbee2mqtt/issues/507) | - |
