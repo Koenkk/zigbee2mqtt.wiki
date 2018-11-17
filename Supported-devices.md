@@ -2,6 +2,8 @@
 
 In case you own a Zigbee device which is **NOT** listed here, please see [How to support new devices](https://github.com/Koenkk/zigbee2mqtt/wiki/How-to-support-new-devices).
 
+[These devices are not supported (yet)](https://github.com/Koenkk/zigbee2mqtt/wiki/Unsupported-devices).
+
 ### Belkin
 | Model | Description | Picture |
 | ------------- | ------------- | -------------------------- |
