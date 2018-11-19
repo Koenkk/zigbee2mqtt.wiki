@@ -28,15 +28,16 @@ The CC2531 USB stick needs to be flashed with a custom firmware. The following i
 Credits to [@Frans-Willem](https://github.com/frans-Willem) for majority of instructions. 
 
 1. Install prerequisites for [CC-Tool](https://github.com/dashesy/cc-tool) using a package manager (ex. brew for MacOS)
-> Ubuntu: libusb-1.0, libboost-all-dev  
-> Fedora: boost-devel, libusb1-devel  
-> Archlinux: libusb boost  
-> Mac OS: libusb boost pkgconfig  
+> Ubuntu: dh-autoreconf, libusb-1.0, libboost-all-dev  
+> Fedora: dh-autoreconf, boost-devel, libusb1-devel  
+> Archlinux: dh-autoreconf, libusb boost  
+> Mac OS: autoconf, libusb boost pkgconfig  
 
 2. Build your cc-tool
 ```
 git clone https://github.com/dashesy/cc-tool.git
 cd cc-tool
+./bootstrap
 ./configure
 make
 ```
