@@ -22,6 +22,8 @@ Different devices require different pairing methods. In case you get an `Error [
 The factory reset procedure differs between TRADFRI components:
 
 * Factory reset the light bulb ([video](https://www.youtube.com/watch?v=npxOrPxVfe0)). After resetting the bulb will automatically connect. While pairing, keep the bulb close the the CC2531 USB sniffer.
+What works for me every time is using (very) short “on’s” and a little bit longer “off’s”…
+I start with bulb on, then off, and then 6 “on’s”, where I kill the light as soon as the bulb shows signs of turning on… Hope that make sense…?
 
 * To factory reset the TRADFRI wireless dimmer (ICTC-G-1) press the button 4 times (so the red lights starts blinking).
 
