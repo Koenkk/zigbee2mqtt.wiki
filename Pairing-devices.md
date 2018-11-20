@@ -36,6 +36,10 @@ Factory reset the light bulb see [HOWTO: Factory reset a Hue bulb](https://www.y
 * Philips Hue Lightstrip Plus V2 have been successfully reset using the [Hue Dimmer Switch](https://www2.meethue.com/en-us/support/dimmer-switch) by holding the On and Off buttons at the same time for 10 seconds while holding next to the Lightstrip controller, afterwards the Lightstrips can join Zigbee2MQTT.
 * For the 7146060PH (Philips Hue Go), **the power cord has to be connected**, after the blinking light (**INSTEAD** of step four in the video), press and keep holding the button on the bottom until the device is paired (+- 60 seconds). While holding the button the Hue Go will give you a nice light show :smile:.
 
+### Philips Living Colors IRIS (Friends of HUE)
+Philips Living Colors IRIS comes with Philips HUE Remote Gen 3 (round Click Wheel).
+To Pair hold Hold ON and Bottom Left Key (Favorit 1) in Front of the LED until the Light Blinks and turns Orange. If connection was succesfull the Light will turn Green.
+
 ## Innr
 Factory reset using [Innr manual reset instructions](https://www.youtube.com/watch?v=4zkpZSv84H4). After resetting the bulb will automatically connect.
 
