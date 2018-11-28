@@ -31,7 +31,7 @@ Credits to [@Frans-Willem](https://github.com/frans-Willem) for majority of inst
 > Ubuntu: dh-autoreconf, libusb-1.0, libboost-all-dev  
 > Fedora: dh-autoreconf, boost-devel, libusb1-devel  
 > Archlinux: dh-autoreconf, libusb, boost  
-> macOS: autoconf, automake, libusb, boost, pkgconfig  
+> macOS: autoconf, automake, libusb, boost, pkgconfig, libtool  
 
 2. Build your cc-tool
 ```
