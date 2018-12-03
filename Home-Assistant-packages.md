@@ -158,7 +158,7 @@ automation:
 # How Generate zigbee2mqtt graphviz map in .png format
 #######################################################
 1. sudo apt-get install graphviz
-2. 
+2. Type
 ``` mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/map.$(date +%Y%m%d%H%M%S).png
 ```
 3. open new ssh session
