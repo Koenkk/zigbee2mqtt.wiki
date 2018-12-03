@@ -151,12 +151,9 @@ automation:
 #####################################################
 ```
 
-#zigbee2mqtt map
 
+## How Generate zigbee2mqtt graphviz map in .png format
 
-######################################################
-# How Generate zigbee2mqtt graphviz map in .png format
-#######################################################
 1. Install graphviz
 ```bash
 sudo apt-get install graphviz
@@ -169,18 +166,16 @@ mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbe
 ```bash
    mosquitto_pub -V mqttv311 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -m "graphviz" -t zigbee2mqtt/bridge/networkmap
 ```
-   File is created in /tmp/ make sure this path is whitelisted in Home assistant .
-#
-###########################################################
-# Add this to Secrets
+   File is created in /tmp/ make sure this path is whitelisted in Home assistant else change this path .
+
+Add this to Secrets.yaml
 ```.yaml
 cmd_ready_to_get_create_zigbee2mqt_map: mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/map.$(date +%Y%m%d%H%M%S).png
 
 cmd_generate_zigbee2mqtt_map: mosquitto_pub -V mqttv311 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -m "graphviz" -t zigbee2mqtt/bridge/networkmap
 ```
-######################
-# zigbee2mqt_camera
-######################
+# Zigbee2mqt_camera
+
 Install imagemagic
 ```bash 
 sudo apt-get install imagemagic 
