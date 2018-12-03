@@ -158,7 +158,7 @@ automation:
 ```bash
 sudo apt-get install graphviz
 ```
-2. Enter
+2. Note! dont close the Window and continue to 3.
 ```bash
 mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/map.$(date +%Y%m%d%H%M%S).png
 ```
