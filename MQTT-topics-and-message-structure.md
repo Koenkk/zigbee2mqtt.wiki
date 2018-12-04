@@ -106,7 +106,7 @@ Remove attributes which are not supported for your device. E.G. in case of a Xia
 Only used when `homeassistant: true` in `configuration.yaml`. Required for [Home Assistant MQTT discovery](https://www.home-assistant.io/docs/mqtt/discovery/).
 
 ## Device specific
-Device specific commands are always send to the topic: `zigbee2mqtt/<DEVICE_ID>/set`. Below you will find the possible payloads.
+Device specific commands are send to either the set (to manipulate): `zigbee2mqtt/<DEVICE_ID>/set` or get topic (to read): `zigbee2mqtt/<DEVICE_ID>/get` of the device. Below you will find the possible payloads.
 
 ### Xiaomi Aqara vibration sensor (DJT11LM)
 Set the sensitivity of the sensor. **NOTE:** As this device is sleeping most of the time, right before sending this command press the button on the device.
@@ -138,3 +138,20 @@ Let the device beep.
   "beep": 5
 }
 ```
+
+### eCozy Thermostat
+Set/get the occupied heating setpoint.
+```json
+{
+  "occupiedHeatingSetpoint": "19" // Possible values: decimal numbers; to read: ""
+}
+```
+
+Increase/Decrease setpoint
+```json
+{
+  "setpointRaiseLower": "2"
+}
+```
+
+
