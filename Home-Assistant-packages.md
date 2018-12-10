@@ -170,11 +170,11 @@ mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbe
 
 Add this to Secrets.yaml
 ```.yaml
-cmd_ready_to_get_create_zigbee2mqt_map: mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/map.$(date +%Y%m%d%H%M%S).png
+cmd_ready_to_get_create_zigbee2mqtt_map: mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/map.$(date +%Y%m%d%H%M%S).png
 
 cmd_generate_zigbee2mqtt_map: mosquitto_pub -V mqttv311 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -m "graphviz" -t zigbee2mqtt/bridge/networkmap
 ```
-# Zigbee2mqt_camera
+# Zigbee2mqtt_camera
 
 Install imagemagic
 ```bash 
@@ -182,7 +182,7 @@ sudo apt-get install imagemagic
 ```
 Add this to secrets.yaml
 ```.yaml
-cmd_ready_to_get_zigbee2mqt_camera: mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/zigbee2mqtt_map.png
+cmd_ready_to_get_zigbee2mqtt_camera: mosquitto_sub -V mqttv311 -C 1 -u 'USERNAME' -P 'PASSWORD' -h 127.0.0.1 -t zigbee2mqtt/bridge/networkmap/graphviz | sed -e 's/|EndDevice//' -e 's/|[^|]\+(.*)|/|/' -e 's/No [^|]\+|//' | sfdp -Tpng > /tmp/zigbee2mqtt_map.png
 ```
 ## zigbee2mqtt_map.yaml
 ``` .yaml
@@ -193,14 +193,14 @@ script:
 #
   zigbee2mqtt_generate_map:
     sequence:
-      - service: shell_command.ready_to_get_create_zigbee2mqt_map
+      - service: shell_command.ready_to_get_create_zigbee2mqtt_map
       - delay:
             seconds: 2
       - service: shell_command.generate_zigbee2mqtt_map
 #
   zigbee2mqtt_generate_camera:
     sequence:
-      - service: shell_command.ready_to_get_create_zigbee2mqt_map_camera
+      - service: shell_command.ready_to_get_create_zigbee2mqtt_map_camera
       - delay:
             seconds: 2
       - service: shell_command.generate_zigbee2mqtt_map
@@ -211,13 +211,13 @@ script:
 #shell_command                                           #
 ##########################################################
 shell_command:
-  ready_to_get_create_zigbee2mqt_map: !secret cmd_ready_to_get_zigbee2mqt
+  ready_to_get_create_zigbee2mqtt_map: !secret cmd_ready_to_get_zigbee2mqtt
 #
   generate_zigbee2mqtt_map: !secret cmd_generate_zigbee2mqtt_map
 ###################
 ## Camera version
 ####################
-  ready_to_get_create_zigbee2mqt_map_camera: !secret cmd_ready_to_get_zigbee2mqt_camera
+  ready_to_get_create_zigbee2mqtt_map_camera: !secret cmd_ready_to_get_zigbee2mqtt_camera
 #
   convertimage_to_jpeg: convert /tmp/zigbee2mqtt_map.png /tmp/zigbee2mqtt_map.jpg
 ##################################################################
